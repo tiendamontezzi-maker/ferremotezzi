@@ -4,7 +4,7 @@ import { useCart, FREE_SHIPPING_THRESHOLD } from '../context/CartContext';
 import { useProducts } from '../context/ProductContext';
 import { useAuth } from '../context/AuthContext';
 import { GoldenDivider } from '../components/ui/GoldenDivider';
-import { openBoldCheckout, isBoldConfigured } from '../lib/bold';
+import { openBoldCheckout, isBoldConfigured, generateBoldCheckoutUrl, redirectToBold } from '../lib/bold';
 import {
   ShoppingBag, Trash2, Plus, Minus, ArrowRight, Truck, CheckCircle2,
   Building, CreditCard, Banknote, ShieldCheck, ArrowLeft, Zap, ExternalLink,
@@ -35,6 +35,22 @@ export const Cart: React.FC = () => {
   const [isOpeningBold, setIsOpeningBold] = useState(false);
   const [createdOrder, setCreatedOrder] = useState<any>(null);
   const [boldPaymentFeedback, setBoldPaymentFeedback] = useState<'approved' | 'rejected' | null>(null);
+  const [boldPaymentUrl, setBoldPaymentUrl] = useState<string>('');
+
+  // Pre-generate direct Bold payment URL whenever an order is created or active
+  useEffect(() => {
+    if (createdOrder && (createdOrder.payment_method === 'bold' || createdOrder.payment_gateway === 'bold')) {
+      generateBoldCheckoutUrl({
+        orderId: createdOrder.order_ref || createdOrder.id,
+        amount: createdOrder.total_amount,
+        description: `Montezzi · Pedido ${createdOrder.order_ref || createdOrder.id}`
+      }).then(url => {
+        setBoldPaymentUrl(url);
+      }).catch(err => {
+        console.error('Error generating direct Bold URL:', err);
+      });
+    }
+  }, [createdOrder]);
 
   // Coupon State
   const [couponCode, setCouponCode] = useState('');
@@ -129,14 +145,15 @@ export const Cart: React.FC = () => {
     if (!ord) return;
     setIsOpeningBold(true);
     try {
-      await openBoldCheckout({
+      await redirectToBold({
         orderId: ord.order_ref || ord.id,
         amount: ord.total_amount,
         description: `Montezzi · Pedido ${ord.order_ref || ord.id}`,
         redirectionUrl: `${window.location.origin}/carrito?bold-order-id=${encodeURIComponent(ord.order_ref || ord.id)}`
       });
-    } catch (err) {
-      console.error('Error re-opening Bold checkout:', err);
+    } catch (err: any) {
+      console.error('Error redirecting to Bold checkout:', err);
+      alert('Error al redirigir a Bold: ' + (err?.message || 'Intenta de nuevo'));
     } finally {
       setIsOpeningBold(false);
     }
@@ -182,15 +199,17 @@ export const Cart: React.FC = () => {
       clearCart();
       setStep('success');
 
-      // If user selected Bold, open the checkout modal right away
-      if (isBold && isBoldConfigured()) {
+      // If user selected Bold, redirect to Bold checkout URL immediately
+      if (isBold) {
         try {
-          await openBoldCheckout({
+          const directUrl = await generateBoldCheckoutUrl({
             orderId: order.order_ref || order.id,
             amount: finalTotal,
-            description: `Montezzi · Pedido ${order.order_ref || order.id}`,
-            redirectionUrl: `${window.location.origin}/carrito?bold-order-id=${encodeURIComponent(order.order_ref || order.id)}`
+            description: `Montezzi · Pedido ${order.order_ref || order.id}`
           });
+          setBoldPaymentUrl(directUrl);
+          window.location.href = directUrl;
+          return;
         } catch (bErr) {
           console.warn('Bold automatic launch notice:', bErr);
         }
@@ -266,24 +285,29 @@ export const Cart: React.FC = () => {
               Para pagar tu orden mediante <strong>PSE</strong> (cualquier banco de Colombia), <strong>Tarjetas de Crédito / Débito</strong>, <strong>Nequi</strong> o <strong>Daviplata</strong>, haz clic en el siguiente botón:
             </p>
 
-            <button
-              type="button"
-              onClick={() => handleLaunchBold(createdOrder)}
-              disabled={isOpeningBold}
-              className="w-full py-4 px-6 bg-[#121316] hover:bg-black text-white font-sans font-bold text-xs uppercase tracking-[0.16em] rounded-xl transition-all flex items-center justify-center gap-2.5 shadow-lg cursor-pointer disabled:opacity-50"
+            <a
+              href={boldPaymentUrl || '#'}
+              onClick={(e) => {
+                if (!boldPaymentUrl) {
+                  e.preventDefault();
+                  handleLaunchBold(createdOrder);
+                }
+              }}
+              className="w-full py-4 px-6 bg-[#121316] hover:bg-black text-white font-sans font-bold text-xs uppercase tracking-[0.16em] rounded-xl transition-all flex items-center justify-center gap-2.5 shadow-lg cursor-pointer text-center group"
             >
               {isOpeningBold ? (
                 <>
                   <RefreshCw className="w-4 h-4 animate-spin text-[#C89D54]" />
-                  <span>Abriendo pasarela de pagos...</span>
+                  <span>Redirigiendo a Bold...</span>
                 </>
               ) : (
                 <>
-                  <Zap className="w-4 h-4 fill-[#C89D54] text-[#C89D54]" />
+                  <Zap className="w-4 h-4 fill-[#C89D54] text-[#C89D54] shrink-0 group-hover:scale-110 transition-transform" />
                   <span>Pagar ${createdOrder.total_amount.toLocaleString('es-CO')} COP con Bold</span>
+                  <ExternalLink className="w-3.5 h-3.5 text-white/70 ml-1 shrink-0" />
                 </>
               )}
-            </button>
+            </a>
 
             <div className="flex items-center justify-between text-[10px] text-obsidian/50 pt-2 border-t border-black/[0.06] font-sans">
               <span>Pagos protegidos por Bold.co</span>
