@@ -1,12 +1,14 @@
-import React, { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import React, { useState, useEffect } from 'react';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useCart, FREE_SHIPPING_THRESHOLD } from '../context/CartContext';
 import { useProducts } from '../context/ProductContext';
 import { useAuth } from '../context/AuthContext';
 import { GoldenDivider } from '../components/ui/GoldenDivider';
+import { openBoldCheckout, isBoldConfigured } from '../lib/bold';
 import {
   ShoppingBag, Trash2, Plus, Minus, ArrowRight, Truck, CheckCircle2,
-  Building, CreditCard, Banknote, ShieldCheck, ArrowLeft
+  Building, CreditCard, Banknote, ShieldCheck, ArrowLeft, Zap, ExternalLink,
+  AlertTriangle, RefreshCw
 } from 'lucide-react';
 
 export const Cart: React.FC = () => {
@@ -23,13 +25,16 @@ export const Cart: React.FC = () => {
     freeShippingProgress
   } = useCart();
 
-  const { createOrder, validateCoupon } = useProducts();
+  const { createOrder, validateCoupon, updateOrderPaymentStatus, orders } = useProducts();
   const { user } = useAuth();
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
 
   const [step, setStep] = useState<'cart' | 'checkout' | 'success'>('cart');
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isOpeningBold, setIsOpeningBold] = useState(false);
   const [createdOrder, setCreatedOrder] = useState<any>(null);
+  const [boldPaymentFeedback, setBoldPaymentFeedback] = useState<'approved' | 'rejected' | null>(null);
 
   // Coupon State
   const [couponCode, setCouponCode] = useState('');
@@ -51,8 +56,41 @@ export const Cart: React.FC = () => {
     department: 'Antioquia',
     carrier: 'Servientrega',
     notes: '',
-    payment_method: 'transferencia' as 'transferencia' | 'tarjeta' | 'efectivo_showroom'
+    payment_method: 'bold' as 'bold' | 'transferencia' | 'tarjeta' | 'efectivo_showroom'
   });
+
+  // Handle Bold payment redirection returns
+  useEffect(() => {
+    const boldOrderId = searchParams.get('bold-order-id');
+    const boldStatus = searchParams.get('bold-tx-status');
+
+    if (boldOrderId) {
+      const found = orders.find(o => o.order_ref === boldOrderId || o.id === boldOrderId);
+      if (found) {
+        if (boldStatus === 'approved') {
+          updateOrderPaymentStatus(found.id, 'acreditado', 'bold');
+          setCreatedOrder({
+            ...found,
+            payment_status: 'acreditado',
+            payment_gateway: 'bold',
+            status: 'aprobado'
+          });
+          setBoldPaymentFeedback('approved');
+        } else if (boldStatus === 'rejected') {
+          updateOrderPaymentStatus(found.id, 'rechazado', 'bold');
+          setCreatedOrder({
+            ...found,
+            payment_status: 'rechazado',
+            payment_gateway: 'bold'
+          });
+          setBoldPaymentFeedback('rejected');
+        } else {
+          setCreatedOrder(found);
+        }
+        setStep('success');
+      }
+    }
+  }, [searchParams, orders, updateOrderPaymentStatus]);
 
   const handleApplyCoupon = (e: React.FormEvent) => {
     e.preventDefault();
@@ -86,6 +124,24 @@ export const Cart: React.FC = () => {
     setFormData(prev => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
+  const handleLaunchBold = async (targetOrder?: any) => {
+    const ord = targetOrder || createdOrder;
+    if (!ord) return;
+    setIsOpeningBold(true);
+    try {
+      await openBoldCheckout({
+        orderId: ord.order_ref || ord.id,
+        amount: ord.total_amount,
+        description: `Montezzi · Pedido ${ord.order_ref || ord.id}`,
+        redirectionUrl: `${window.location.origin}/carrito?bold-order-id=${encodeURIComponent(ord.order_ref || ord.id)}`
+      });
+    } catch (err) {
+      console.error('Error re-opening Bold checkout:', err);
+    } finally {
+      setIsOpeningBold(false);
+    }
+  };
+
   const handleSubmitOrder = async (e: React.FormEvent) => {
     e.preventDefault();
     if (items.length === 0) return;
@@ -93,6 +149,7 @@ export const Cart: React.FC = () => {
     setIsSubmitting(true);
     try {
       const orderRef = `DT-${Math.floor(100000 + Math.random() * 900000)}`;
+      const isBold = formData.payment_method === 'bold' || formData.payment_method === 'tarjeta';
       const order = await createOrder({
         order_ref: orderRef,
         user_id: user?.user_id,
@@ -117,12 +174,27 @@ export const Cart: React.FC = () => {
         items_count: items.reduce((s, i) => s + i.quantity, 0),
         items: [...items],
         payment_method: formData.payment_method,
+        payment_gateway: isBold ? 'bold' : 'manual_transfer',
         payment_status: 'pendiente_verificacion'
       });
 
       setCreatedOrder(order);
       clearCart();
       setStep('success');
+
+      // If user selected Bold, open the checkout modal right away
+      if (isBold && isBoldConfigured()) {
+        try {
+          await openBoldCheckout({
+            orderId: order.order_ref || order.id,
+            amount: finalTotal,
+            description: `Montezzi · Pedido ${order.order_ref || order.id}`,
+            redirectionUrl: `${window.location.origin}/carrito?bold-order-id=${encodeURIComponent(order.order_ref || order.id)}`
+          });
+        } catch (bErr) {
+          console.warn('Bold automatic launch notice:', bErr);
+        }
+      }
     } catch (err) {
       console.error('Error creating order:', err);
       alert('Hubo un error al procesar el pedido. Por favor intenta nuevamente.');
@@ -132,26 +204,96 @@ export const Cart: React.FC = () => {
   };
 
   if (step === 'success' && createdOrder) {
+    const isBoldOrder = createdOrder.payment_method === 'bold' || createdOrder.payment_gateway === 'bold';
+    const isAccredited = createdOrder.payment_status === 'acreditado';
+
     return (
       <div className="py-20 max-w-3xl mx-auto px-4 sm:px-6 text-center space-y-8 bg-white">
-        <div className="w-20 h-20 rounded-full bg-white border border-black/20 flex items-center justify-center mx-auto text-black shadow-md">
+        <div className={`w-20 h-20 rounded-full border flex items-center justify-center mx-auto shadow-md ${
+          isAccredited
+            ? 'bg-emerald-50 border-emerald-300 text-emerald-600'
+            : 'bg-white border-black/20 text-black'
+        }`}>
           <CheckCircle2 className="w-10 h-10" />
         </div>
 
         <div className="space-y-3">
           <span className="text-xs font-mono tracking-widest text-black/60 uppercase font-bold">
-            Orden Confirmada: {createdOrder.id}
+            Orden Confirmada: {createdOrder.order_ref || createdOrder.id}
           </span>
           <h1 className="font-sans text-2xl sm:text-3xl lg:text-4xl text-obsidian uppercase font-bold tracking-wider">
-            Gracias por elegir Montezzi
+            {isAccredited ? '¡Pago Recibido y Orden Confirmada!' : 'Gracias por elegir Montezzi'}
           </h1>
           <p className="text-sm text-obsidian/70 font-sans max-w-lg mx-auto">
-            Hemos registrado tu pedido exitosamente. Un asesor de cuenta se pondrá en contacto contigo para coordinar el despacho.
+            {isAccredited
+              ? 'Hemos confirmado la acreditación de tu pago a través de Bold. Tu pedido pasa a alistamiento y despacho con factura electrónica.'
+              : 'Hemos registrado tu pedido exitosamente. Por favor verifica las instrucciones de pago a continuación.'}
           </p>
         </div>
 
+        {/* Dynamic Payment Feedback Alerts */}
+        {boldPaymentFeedback === 'approved' && (
+          <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-emerald-900 text-xs font-sans max-w-md mx-auto flex items-start gap-3 text-left">
+            <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="block font-bold">¡Transacción Aprobada por Bold!</strong>
+              <span>Tu pago ha sido acreditado en línea de forma segura. Se ha emitido la confirmación a tu correo.</span>
+            </div>
+          </div>
+        )}
+
+        {boldPaymentFeedback === 'rejected' && (
+          <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl text-rose-900 text-xs font-sans max-w-md mx-auto flex items-start gap-3 text-left">
+            <AlertTriangle className="w-5 h-5 text-rose-600 shrink-0 mt-0.5" />
+            <div>
+              <strong className="block font-bold">Transacción no completada en Bold</strong>
+              <span>La entidad bancaria o pasarela declinó el intento. Puedes reintentar con el botón de pago oficial o pagar vía transferencia bancaria.</span>
+            </div>
+          </div>
+        )}
+
+        {/* Bold Checkout Action Box (if not yet accredited) */}
+        {isBoldOrder && !isAccredited && (
+          <div className="max-w-md mx-auto p-6 border-2 border-black/15 rounded-2xl bg-[#FAFAFA] space-y-4 shadow-sm text-left">
+            <div className="flex items-center justify-between">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#121316] text-[#C89D54] font-mono text-[11px] font-bold tracking-wider uppercase">
+                <Zap className="w-3.5 h-3.5 fill-[#C89D54]" /> Pasarela Bold Oficial
+              </span>
+              <span className="text-[10px] text-obsidian/50 font-sans font-medium">Acreditación Inmediata</span>
+            </div>
+
+            <p className="text-xs text-obsidian/80 font-sans leading-relaxed">
+              Para pagar tu orden mediante <strong>PSE</strong> (cualquier banco de Colombia), <strong>Tarjetas de Crédito / Débito</strong>, <strong>Nequi</strong> o <strong>Daviplata</strong>, haz clic en el siguiente botón:
+            </p>
+
+            <button
+              type="button"
+              onClick={() => handleLaunchBold(createdOrder)}
+              disabled={isOpeningBold}
+              className="w-full py-4 px-6 bg-[#121316] hover:bg-black text-white font-sans font-bold text-xs uppercase tracking-[0.16em] rounded-xl transition-all flex items-center justify-center gap-2.5 shadow-lg cursor-pointer disabled:opacity-50"
+            >
+              {isOpeningBold ? (
+                <>
+                  <RefreshCw className="w-4 h-4 animate-spin text-[#C89D54]" />
+                  <span>Abriendo pasarela de pagos...</span>
+                </>
+              ) : (
+                <>
+                  <Zap className="w-4 h-4 fill-[#C89D54] text-[#C89D54]" />
+                  <span>Pagar ${createdOrder.total_amount.toLocaleString('es-CO')} COP con Bold</span>
+                </>
+              )}
+            </button>
+
+            <div className="flex items-center justify-between text-[10px] text-obsidian/50 pt-2 border-t border-black/[0.06] font-sans">
+              <span>Pagos protegidos por Bold.co</span>
+              <span>Cifrado TLS 256-bit</span>
+            </div>
+          </div>
+        )}
+
         {/* Order Summary Card */}
-        <div className="glass-card rounded-sm p-6 text-left space-y-4 max-w-md mx-auto">
+        <div className="glass-card rounded-2xl p-6 text-left space-y-4 max-w-md mx-auto border border-[#EAE7E1]">
           <div className="flex justify-between text-xs pb-3 border-b border-black/[0.06]">
             <span className="text-obsidian/60">Destinatario:</span>
             <span className="text-obsidian font-medium">{createdOrder.customer_name}</span>
@@ -162,10 +304,30 @@ export const Cart: React.FC = () => {
           </div>
           <div className="flex justify-between text-xs pb-3 border-b border-black/[0.06]">
             <span className="text-obsidian/60">Método de pago:</span>
-            <span className="text-obsidian font-medium capitalize">{createdOrder.payment_method.replace('_', ' ')}</span>
+            <span className="text-obsidian font-semibold capitalize">
+              {createdOrder.payment_method === 'bold'
+                ? 'Bold · Pagos en Línea (PSE, Tarjetas, Nequi)'
+                : createdOrder.payment_method.replace('_', ' ')}
+            </span>
+          </div>
+          <div className="flex justify-between text-xs pb-3 border-b border-black/[0.06] items-center">
+            <span className="text-obsidian/60">Estado de pago:</span>
+            <span className={`text-[11px] font-mono font-bold px-2.5 py-0.5 rounded-full ${
+              isAccredited
+                ? 'bg-emerald-100 text-emerald-800'
+                : createdOrder.payment_status === 'rechazado'
+                ? 'bg-rose-100 text-rose-800'
+                : 'bg-amber-100 text-amber-800'
+            }`}>
+              {isAccredited
+                ? '✓ Acreditado'
+                : createdOrder.payment_status === 'rechazado'
+                ? 'Rechazado'
+                : 'Pendiente de Pago'}
+            </span>
           </div>
           <div className="flex justify-between text-sm pt-2 font-semibold">
-            <span className="text-obsidian">Total a cancelar:</span>
+            <span className="text-obsidian">Total:</span>
             <span className="text-black font-mono font-bold">${createdOrder.total_amount.toLocaleString('es-CO')} COP</span>
           </div>
         </div>
@@ -498,21 +660,48 @@ export const Cart: React.FC = () => {
 
               {/* Payment Method Selector */}
               <div className="space-y-3 pt-4 border-t border-black/[0.08]">
-                <h4 className="font-sans text-sm uppercase font-bold text-obsidian tracking-wider">Método de Pago Preferido</h4>
+                <div className="flex items-center justify-between">
+                  <h4 className="font-sans text-sm uppercase font-bold text-obsidian tracking-wider">Método de Pago Preferido</h4>
+                  <span className="text-[11px] font-mono text-[#059669] font-bold bg-[#ECFDF5] px-2.5 py-0.5 rounded-full flex items-center gap-1 border border-[#A7F3D0]">
+                    <ShieldCheck className="w-3.5 h-3.5" /> Pasarela Bold Activa
+                  </span>
+                </div>
+
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   {[
-                    { id: 'transferencia', label: 'Transferencia Bancaria', icon: Building, desc: 'Bancolombia / Nequi' },
-                    { id: 'tarjeta', label: 'Tarjeta Débito/Crédito', icon: CreditCard, desc: 'Pasarela Segura' },
-                    { id: 'efectivo_showroom', label: 'Pago en Showroom', icon: Banknote, desc: 'Medellín' },
+                    {
+                      id: 'bold',
+                      label: 'Bold · Pagos en Línea',
+                      icon: Zap,
+                      desc: 'PSE, Tarjetas, Nequi, Daviplata',
+                      tag: 'Recomendado'
+                    },
+                    {
+                      id: 'transferencia',
+                      label: 'Transferencia Bancaria',
+                      icon: Building,
+                      desc: 'Bancolombia / Nequi directo'
+                    },
+                    {
+                      id: 'efectivo_showroom',
+                      label: 'Pago en Showroom',
+                      icon: Banknote,
+                      desc: 'Medellín (Efectivo / Datáfono)'
+                    },
                   ].map(m => (
                     <label
                       key={m.id}
-                      className={`p-3 border rounded-sm cursor-pointer transition-all flex flex-col justify-between ${
+                      className={`p-3.5 border rounded-xl cursor-pointer transition-all flex flex-col justify-between relative ${
                         formData.payment_method === m.id
-                          ? 'border-black bg-black/[0.04] shadow-xs'
+                          ? 'border-black bg-black/[0.04] shadow-sm'
                           : 'border-black/[0.08] bg-white hover:border-black/30'
                       }`}
                     >
+                      {m.tag && (
+                        <span className="absolute -top-2 right-2 px-1.5 py-0.5 rounded-md bg-[#121316] text-[#C89D54] font-mono text-[9px] font-bold uppercase tracking-wider">
+                          {m.tag}
+                        </span>
+                      )}
                       <div className="flex items-center justify-between mb-2">
                         <m.icon className={`w-4 h-4 ${formData.payment_method === m.id ? 'text-black' : 'text-obsidian/60'}`} />
                         <input
@@ -526,11 +715,21 @@ export const Cart: React.FC = () => {
                       </div>
                       <div>
                         <span className="text-xs font-semibold text-obsidian block">{m.label}</span>
-                        <span className="text-[10px] text-obsidian/50 font-mono">{m.desc}</span>
+                        <span className="text-[10px] text-obsidian/60 font-sans leading-tight block mt-0.5">{m.desc}</span>
                       </div>
                     </label>
                   ))}
                 </div>
+
+                {formData.payment_method === 'bold' && (
+                  <div className="p-3.5 bg-[#FAF9F7] border border-[#EAE7E1] rounded-xl text-[11px] text-[#71717A] flex items-start gap-2.5">
+                    <Zap className="w-4 h-4 text-[#B68A48] shrink-0 mt-0.5 fill-[#B68A48]" />
+                    <div>
+                      <strong className="text-[#18181B] font-semibold block">Pagos protegidos por Bold.co</strong>
+                      <span>Acepta transferencias bancarias por <strong>PSE</strong> (cualquier banco de Colombia), <strong>Tarjetas de Crédito y Débito</strong> (Visa, Mastercard, Amex, Diners) y billeteras <strong>Nequi</strong> y <strong>Daviplata</strong> con confirmación inmediata.</span>
+                    </div>
+                  </div>
+                )}
               </div>
             </form>
           )}

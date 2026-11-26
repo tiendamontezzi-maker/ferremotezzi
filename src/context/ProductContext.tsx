@@ -48,6 +48,7 @@ interface ProductContextType {
   deleteProduct: (productId: string) => Promise<void>;
   createOrder: (orderData: Omit<Order, 'id' | 'created_at'>) => Promise<Order>;
   updateOrderStatus: (orderId: string, status: OrderStatus) => Promise<void>;
+  updateOrderPaymentStatus: (orderId: string, payment_status: Order['payment_status'], payment_gateway?: string) => Promise<void>;
   submitWholesaleLead: (lead: Omit<WholesaleLead, 'id' | 'created_at' | 'status'>) => Promise<void>;
   updateAbandonedCartStatus: (id: string, status: 'abandonado' | 'contactado' | 'recuperado', notes?: string) => void;
   recordProductClick: (productId: string) => void;
@@ -758,6 +759,43 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
     }
   };
 
+  const updateOrderPaymentStatus = async (
+    orderId: string,
+    payment_status: Order['payment_status'],
+    payment_gateway: string = 'bold'
+  ) => {
+    setOrders(prev =>
+      prev.map(o =>
+        o.id === orderId || o.order_ref === orderId
+          ? {
+              ...o,
+              payment_status,
+              payment_gateway: payment_gateway as any,
+              deposit_amount: payment_status === 'acreditado' ? o.total_amount : o.deposit_amount,
+              pending_balance: payment_status === 'acreditado' ? 0 : o.pending_balance,
+              status: payment_status === 'acreditado' && o.status === 'pendiente' ? 'aprobado' : o.status
+            }
+          : o
+      )
+    );
+
+    if (isSupabaseConfigured && supabase) {
+      try {
+        await supabase
+          .from('orders')
+          .update({
+            payment_status,
+            payment_gateway,
+            deposit_amount: payment_status === 'acreditado' ? undefined : undefined,
+            status: payment_status === 'acreditado' ? 'aprobado' : undefined
+          })
+          .or(`id.eq.${orderId},order_ref.eq.${orderId}`);
+      } catch (err) {
+        console.error('Error updating order payment status in Supabase:', err);
+      }
+    }
+  };
+
   const submitWholesaleLead = async (leadData: Omit<WholesaleLead, 'id' | 'created_at' | 'status'>) => {
     const newLead: WholesaleLead = {
       ...leadData,
@@ -920,6 +958,7 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
         deleteProduct,
         createOrder,
         updateOrderStatus,
+        updateOrderPaymentStatus,
         submitWholesaleLead,
         updateAbandonedCartStatus,
         recordProductClick,
