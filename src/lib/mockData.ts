@@ -106,7 +106,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "2 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -147,7 +148,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Acero plano + base antideslizante + MDF; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 185616,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -172,7 +173,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "2 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -213,7 +215,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Acero al carbono + base antideslizante + MDF; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 229372,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -238,7 +240,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "3 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -279,7 +282,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Vidrio templado + aluminio con borde oxidado + acero inoxidable 201 + base de madera; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 240683,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -304,7 +307,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "3 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -345,7 +349,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Vidrio templado + aluminio con borde oxidado + acero inoxidable 201 + base de madera; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 327954,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -370,7 +374,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Cromado",
       "configuracion": "2 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -411,7 +416,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Canasta en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 140805,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -436,7 +441,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Cromado",
       "configuracion": "2 niveles",
       "mecanismo": "Corredera de balineras con cierre suave",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -477,7 +483,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Canasta en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 124542,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -502,7 +508,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Cromado",
       "configuracion": "3 niveles",
       "mecanismo": "Corredera de balineras con cierre suave",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -543,7 +550,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Canasta en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 121832,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -568,7 +575,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Cromado",
       "configuracion": "3 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -609,7 +617,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Canasta de alambre redondo en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 285491,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -634,7 +642,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Canastas cromadas; estructura con pintura electrostática",
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -675,7 +684,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Canastas de alambre redondo en hierro; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 552921,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -700,7 +709,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -741,7 +751,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Acero al carbono + base antideslizante + MDF; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 752136,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -766,7 +776,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -807,7 +818,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Vidrio templado + aluminio + base en acero inoxidable 201 + MDF; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 910694,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -832,7 +843,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -873,7 +885,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Vidrio templado + aluminio + base antideslizante + MDF; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 758912,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -898,7 +910,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Canastas cromadas; estructura con pintura electrostática",
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -939,7 +952,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Canastas de alambre redondo en hierro; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 664048,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -964,7 +977,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1005,7 +1019,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Acero al carbono + base antideslizante + MDF; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 798212,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -1030,7 +1044,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "Esquinero universal",
       "mecanismo": "Sistema extraíble para esquina",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1071,7 +1086,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Vidrio templado + aluminio + base en acero inoxidable 201 + MDF; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 668113,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -1096,7 +1111,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Canasta cromada; estructura con pintura electrostática",
       "configuracion": "Esquinero universal",
       "mecanismo": "Sistema extraíble para esquina",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1137,7 +1153,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Canasta en hierro; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 558748,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -1162,7 +1178,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "Esquinero universal",
       "mecanismo": "Sistema extraíble para esquina",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1203,7 +1220,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Acero al carbono + base antideslizante + MDF; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 669276,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -1228,7 +1245,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "Giro a derecha o izquierda",
       "mecanismo": "Sistema extraíble/giratorio para esquina",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1269,7 +1287,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Acero al carbono + base antideslizante + MDF; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 772356,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -1294,7 +1312,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Pulido",
       "configuracion": "Juego de 2 canastas: plana + portaplatos",
       "mecanismo": "Canastas extraíbles",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1335,7 +1354,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Acero inoxidable 201"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 346660,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -1360,7 +1379,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Pulido",
       "configuracion": "Juego de 2 canastas: plana + portaplatos",
       "mecanismo": "Canastas extraíbles",
-      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha."
+      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1401,7 +1421,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Acero inoxidable 201"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 377423,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -1426,7 +1446,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Pulido",
       "configuracion": "Juego de 2 canastas: plana + portaplatos",
       "mecanismo": "Canastas extraíbles",
-      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha."
+      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1467,7 +1488,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Acero inoxidable 201"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 4104900,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -1492,7 +1513,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "No especificado",
       "configuracion": "2 recipientes: 20 L + 20 L, con tapa",
       "mecanismo": "Corredera de balineras con cierre suave",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1533,7 +1555,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "ABS"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 233094,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -1558,7 +1580,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Gris",
       "configuracion": "2 recipientes: 10 L + 20 L",
       "mecanismo": "Sistema extraíble; tipo de corredera no especificado",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1599,7 +1622,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "ABS + hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 290012,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -1624,7 +1647,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Gris",
       "configuracion": "2 recipientes: 20 L + 20 L",
       "mecanismo": "Sistema extraíble; tipo de corredera no especificado",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1665,7 +1689,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "ABS + hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 358800,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -1690,7 +1714,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Acero inoxidable pulido",
       "configuracion": "Capacidad 14 L",
       "mecanismo": "Sistema extraíble",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1731,7 +1756,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Plástico + acero inoxidable SUS304"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 132809,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -1756,7 +1781,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "Condimentero elevable",
       "mecanismo": "Sistema mecánico elevable",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1797,7 +1823,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 583204,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -1822,7 +1848,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "Condimentero elevable",
       "mecanismo": "Sistema mecánico elevable",
-      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha."
+      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1863,7 +1890,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 637612,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -1888,7 +1915,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura con pintura electrostática",
       "configuracion": "Condimentero elevable",
       "mecanismo": "Sistema mecánico elevable",
-      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha."
+      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1929,7 +1957,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 692088,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -1954,7 +1982,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura gris con pintura electrostática",
       "configuracion": "Canasta plana + portaplatos + caja para cubiertos/palillos",
       "mecanismo": "Sistema mecánico elevable",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -1995,7 +2024,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Canasta en acero inoxidable 304; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 649506,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -2020,7 +2049,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura gris con pintura electrostática",
       "configuracion": "Canasta plana + portaplatos + caja para cubiertos/palillos",
       "mecanismo": "Sistema mecánico elevable",
-      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha."
+      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2061,7 +2091,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Canasta en acero inoxidable 304; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 700556,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -2086,7 +2116,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Estructura gris con pintura electrostática",
       "configuracion": "Canasta plana + portaplatos + caja para cubiertos/palillos",
       "mecanismo": "Sistema mecánico elevable",
-      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha."
+      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2127,7 +2158,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Canasta en acero inoxidable 304; estructura en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 753544,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -2152,7 +2183,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Laterales con pintura electrostática",
       "configuracion": "Condimentero elevable",
       "mecanismo": "Control táctil; elevación y descenso motorizados; sin control por voz",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2193,7 +2225,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Acero plano 304 con tratamiento por electrólisis; laterales en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 1765106,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -2218,7 +2250,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Laterales con pintura electrostática",
       "configuracion": "Condimentero elevable",
       "mecanismo": "Control táctil; elevación y descenso motorizados; sin control por voz",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2259,7 +2292,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Vidrio templado + aluminio; laterales en hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 1827103,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -2284,7 +2317,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Plateado; superficie con liner",
       "configuracion": "Cubertero",
       "mecanismo": "Instalación interior de cajón",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2325,7 +2359,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "ABS"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 29136,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -2350,7 +2384,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Plateado; superficie con liner",
       "configuracion": "Cubertero",
       "mecanismo": "Instalación interior de cajón",
-      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha."
+      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2391,7 +2426,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "ABS"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 34286,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -2417,7 +2452,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Joyero extraíble",
       "mecanismo": "Sistema amortiguado / cierre suave",
       "nota_tecnica": "La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2458,7 +2494,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Aluminio + cuero"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 299350,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -2484,7 +2520,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Joyero extraíble",
       "mecanismo": "Sistema amortiguado / cierre suave",
       "nota_tecnica": "La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2525,7 +2562,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Aluminio + cuero"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 307505,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -2550,7 +2587,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Gris oscuro / Mocha",
       "configuracion": "Pantalonero extraíble",
       "mecanismo": "Sistema extraíble",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2591,7 +2629,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Marco de aluminio"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 186516,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -2616,7 +2654,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Gris oscuro",
       "configuracion": "Lateral derecho",
       "mecanismo": "Sistema extraíble amortiguado",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2657,7 +2696,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Aluminio + hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 154677,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -2682,7 +2721,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Gris oscuro",
       "configuracion": "Lateral izquierdo",
       "mecanismo": "Sistema extraíble amortiguado",
-      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha."
+      "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2723,7 +2763,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Aluminio + hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 154677,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -2748,7 +2788,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Gris oscuro",
       "configuracion": "Montaje superior",
       "mecanismo": "Sistema extraíble amortiguado",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2789,7 +2830,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Aluminio + hierro"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 198098,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -2814,7 +2855,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Mocha",
       "configuracion": "Elevador de ropa",
       "mecanismo": "Doble cierre suave",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2855,7 +2897,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Aluminio + plástico"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 160124,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -2880,7 +2922,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Gris oscuro",
       "configuracion": "Canasta de almacenamiento extraíble",
       "mecanismo": "Sistema amortiguado",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2921,7 +2964,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Aluminio + ratán"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 304985,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -2947,7 +2990,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "12 niveles",
       "mecanismo": "Sistema giratorio",
       "nota_tecnica": "El documento de origen registra la altura como \"H18575-1945\"; el dato presenta una inconsistencia tipográfica y debe confirmarse antes de fabricación o instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -2988,7 +3032,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Hierro + MDF"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 1043504,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -3013,7 +3057,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Gris",
       "configuracion": "Cajón con clave",
       "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -3054,7 +3099,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Cuero"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 1070608,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -3079,7 +3124,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Blanco",
       "configuracion": "Cajón con clave",
       "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -3120,7 +3166,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Cuero"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 1070608,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
@@ -3145,7 +3191,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "acabado": "Naranja",
       "configuracion": "Cajón con clave",
       "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -3186,7 +3233,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "Cuero"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 1070608,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
@@ -3212,7 +3259,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "2 niveles",
       "mecanismo": "Cajón con clave y mecanismo para relojes",
       "nota_tecnica": "KDJ-103 confirmado por Daniel. Altura del conjunto: 40.1 cm según la importación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
-      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi."
+      "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+      "garantia": "2 meses por defectos de fabricación"
     },
     "benefits": [
       {
@@ -3253,7 +3301,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "No especificado en el documento de origen"
     ],
     "boxes_count": 1,
-    "warranty": "2 meses por defectos de fabricación oficial Montezzi",
+    "warranty": "2 meses por defectos de fabricación",
     "wholesale_price": 4168595,
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,

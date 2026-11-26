@@ -33,7 +33,7 @@ export const FAQ: React.FC = () => {
     },
     {
       q: '¿Cómo solicito una garantía?',
-      a: 'Comuníquese por los canales oficiales y suministre factura o pedido, referencia, descripción de la falla y fotos o videos. La solicitud será evaluada técnicamente y no implica aprobación automática.'
+      a: 'Todos los productos cuentan con 2 meses de garantía oficial por defectos de fabricación. Para solicitarla, comuníquese por nuestros canales oficiales y suministre factura o pedido, referencia, descripción de la falla y fotos o videos. La solicitud será evaluada técnicamente conforme a nuestra política oficial.'
     },
     {
       q: '¿Puedo cambiar una referencia o medida?',

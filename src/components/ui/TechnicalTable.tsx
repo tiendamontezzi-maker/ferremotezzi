@@ -37,7 +37,14 @@ export const TechnicalTable: React.FC<TechnicalTableProps> = ({
     { label: 'ACABADO / COLOR', value: specs.acabado },
     specs.configuracion ? { label: 'CONFIGURACIÓN', value: specs.configuracion } : null,
     { label: 'SISTEMA / MECANISMO', value: specs.mecanismo },
-    { label: 'GARANTÍA OFICIAL', value: warranty || specs.garantia || '2 meses por defectos de fabricación' }
+    {
+      label: 'GARANTÍA OFICIAL',
+      value: (warranty && !warranty.includes('1 año'))
+        ? warranty
+        : (specs.garantia && !specs.garantia.includes('1 año'))
+          ? specs.garantia
+          : '2 meses por defectos de fabricación'
+    }
   ].filter(Boolean) as { label: string; value: string }[];
 
   return (

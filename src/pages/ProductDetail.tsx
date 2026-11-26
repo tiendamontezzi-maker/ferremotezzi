@@ -382,7 +382,11 @@ export const ProductDetail: React.FC = () => {
               specs={product.technical_specs}
               description={product.short_description}
               sku={product.sku}
-              warranty={product.warranty || '2 meses por defectos de fabricación'}
+              warranty={
+                product.warranty && !product.warranty.includes('1 año')
+                  ? product.warranty
+                  : '2 meses por defectos de fabricación'
+              }
             />
           </div>
 

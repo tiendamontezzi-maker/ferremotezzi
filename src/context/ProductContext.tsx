@@ -276,13 +276,13 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
               full_description: official?.full_description || p.full_description,
               description: official?.description || p.description,
               benefits: official?.benefits || p.benefits,
-              warranty: p.warranty || '2 meses por defectos de fabricación',
+              warranty: '2 meses por defectos de fabricación',
               technical_specs: {
                 ...p.technical_specs,
                 modulo: official?.technical_specs?.modulo || p.technical_specs?.modulo,
                 ancho_modulo: official?.technical_specs?.ancho_modulo || p.technical_specs?.ancho_modulo,
                 dimensiones: official?.technical_specs?.dimensiones || p.technical_specs?.dimensiones,
-                garantia: p.technical_specs?.garantia || '2 meses por defectos de fabricación'
+                garantia: '2 meses por defectos de fabricación'
               }
             };
           });
