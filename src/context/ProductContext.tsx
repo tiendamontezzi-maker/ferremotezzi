@@ -91,6 +91,7 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
                 ...p.technical_specs,
                 modulo: official?.technical_specs?.modulo || p.technical_specs?.modulo,
                 ancho_modulo: official?.technical_specs?.ancho_modulo || p.technical_specs?.ancho_modulo,
+                modulo_interno: official?.technical_specs?.modulo_interno || p.technical_specs?.modulo_interno,
                 dimensiones: official?.technical_specs?.dimensiones || p.technical_specs?.dimensiones,
                 garantia: '2 meses por defectos de fabricación'
               }
@@ -282,6 +283,7 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
                 ...p.technical_specs,
                 modulo: official?.technical_specs?.modulo || p.technical_specs?.modulo,
                 ancho_modulo: official?.technical_specs?.ancho_modulo || p.technical_specs?.ancho_modulo,
+                modulo_interno: official?.technical_specs?.modulo_interno || p.technical_specs?.modulo_interno,
                 dimensiones: official?.technical_specs?.dimensiones || p.technical_specs?.dimensiones,
                 garantia: '2 meses por defectos de fabricación'
               }

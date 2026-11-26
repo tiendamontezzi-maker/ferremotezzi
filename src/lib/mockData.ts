@@ -107,7 +107,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "2 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "17 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -174,7 +175,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "2 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "27 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -241,7 +243,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "3 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "17 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -308,7 +311,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "3 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "32 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -375,7 +379,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "2 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "12 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -442,7 +447,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "2 niveles",
       "mecanismo": "Corredera de balineras con cierre suave",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "12 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -509,7 +515,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "3 niveles",
       "mecanismo": "Corredera de balineras con cierre suave",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "12 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -576,7 +583,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "3 niveles",
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "27 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -643,7 +651,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "42 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -710,7 +719,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "42 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -777,7 +787,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "42 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -844,7 +855,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "17 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -911,7 +923,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "17 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -978,7 +991,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "6 niveles",
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "27 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1045,7 +1059,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Esquinero universal",
       "mecanismo": "Sistema extraíble para esquina",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "77-87 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1112,7 +1127,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Esquinero universal",
       "mecanismo": "Sistema extraíble para esquina",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "77-87 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1179,7 +1195,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Esquinero universal",
       "mecanismo": "Sistema extraíble para esquina",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "77-87 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1246,7 +1263,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Giro a derecha o izquierda",
       "mecanismo": "Sistema extraíble/giratorio para esquina",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "87-97 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1313,7 +1331,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Juego de 2 canastas: plana + portaplatos",
       "mecanismo": "Canastas extraíbles",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1380,7 +1399,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Juego de 2 canastas: plana + portaplatos",
       "mecanismo": "Canastas extraíbles",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "67 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1447,7 +1467,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Juego de 2 canastas: plana + portaplatos",
       "mecanismo": "Canastas extraíbles",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "77 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1514,7 +1535,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "2 recipientes: 20 L + 20 L, con tapa",
       "mecanismo": "Corredera de balineras con cierre suave",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "37 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1581,7 +1603,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "2 recipientes: 10 L + 20 L",
       "mecanismo": "Sistema extraíble; tipo de corredera no especificado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "27 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1648,7 +1671,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "2 recipientes: 20 L + 20 L",
       "mecanismo": "Sistema extraíble; tipo de corredera no especificado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "37 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1715,7 +1739,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Capacidad 14 L",
       "mecanismo": "Sistema extraíble",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "37 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1782,7 +1807,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Condimentero elevable",
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1849,7 +1875,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Condimentero elevable",
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "67 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1916,7 +1943,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Condimentero elevable",
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "77 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -1983,7 +2011,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Canasta plana + portaplatos + caja para cubiertos/palillos",
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2050,7 +2079,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Canasta plana + portaplatos + caja para cubiertos/palillos",
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "67 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2117,7 +2147,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Canasta plana + portaplatos + caja para cubiertos/palillos",
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "77 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2184,7 +2215,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Condimentero elevable",
       "mecanismo": "Control táctil; elevación y descenso motorizados; sin control por voz",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "67 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2251,7 +2283,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Condimentero elevable",
       "mecanismo": "Control táctil; elevación y descenso motorizados; sin control por voz",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2318,7 +2351,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Cubertero",
       "mecanismo": "Instalación interior de cajón",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2385,7 +2419,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Cubertero",
       "mecanismo": "Instalación interior de cajón",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "67 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2453,7 +2488,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema amortiguado / cierre suave",
       "nota_tecnica": "La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2521,7 +2557,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema amortiguado / cierre suave",
       "nota_tecnica": "La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2588,7 +2625,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Pantalonero extraíble",
       "mecanismo": "Sistema extraíble",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2655,7 +2693,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Lateral derecho",
       "mecanismo": "Sistema extraíble amortiguado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "37 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2722,7 +2761,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Lateral izquierdo",
       "mecanismo": "Sistema extraíble amortiguado",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "37 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2789,7 +2829,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Montaje superior",
       "mecanismo": "Sistema extraíble amortiguado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "77 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2856,7 +2897,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Elevador de ropa",
       "mecanismo": "Doble cierre suave",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "48-63 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2923,7 +2965,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Canasta de almacenamiento extraíble",
       "mecanismo": "Sistema amortiguado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -2991,7 +3034,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema giratorio",
       "nota_tecnica": "El documento de origen registra la altura como \"H18575-1945\"; el dato presenta una inconsistencia tipográfica y debe confirmarse antes de fabricación o instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "73 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -3058,7 +3102,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Cajón con clave",
       "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -3125,7 +3170,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Cajón con clave",
       "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -3192,7 +3238,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "configuracion": "Cajón con clave",
       "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "57 cm (Medida interna)"
     },
     "benefits": [
       {
@@ -3260,7 +3307,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Cajón con clave y mecanismo para relojes",
       "nota_tecnica": "KDJ-103 confirmado por Daniel. Altura del conjunto: 40.1 cm según la importación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
-      "garantia": "2 meses por defectos de fabricación"
+      "garantia": "2 meses por defectos de fabricación",
+      "modulo_interno": "77 cm (Medida interna)"
     },
     "benefits": [
       {

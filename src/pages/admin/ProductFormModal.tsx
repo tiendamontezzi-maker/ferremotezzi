@@ -3,6 +3,7 @@ import { X, Save, CheckCircle2, Loader2 } from 'lucide-react';
 import { Product, MainCollection } from '../../types/database';
 import { useProducts } from '../../context/ProductContext';
 import { ImageUploadDropzone } from '../../components/ui/ImageUploadDropzone';
+import { calculateInternalModule } from '../../components/ui/TechnicalTable';
 
 interface ProductFormModalProps {
   isOpen: boolean;
@@ -146,6 +147,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
         ref_fabricante: refFabricante || code,
         aplicacion: aplicacionLabel,
         modulo,
+        modulo_interno: calculateInternalModule(modulo) ? `${calculateInternalModule(modulo)} (Medida interna)` : undefined,
         dimensiones,
         material,
         acabado,

@@ -10,6 +10,23 @@ interface TechnicalTableProps {
   className?: string;
 }
 
+export function calculateInternalModule(moduloStr?: string): string | null {
+  if (!moduloStr) return null;
+  const clean = moduloStr.split('(')[0].trim();
+  const rangeMatch = clean.match(/^(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*(cm|mm)?/i);
+  if (rangeMatch) {
+    const min = parseFloat(rangeMatch[1]);
+    const max = parseFloat(rangeMatch[2]);
+    return `${min - 3}-${max - 3} cm`;
+  }
+  const singleMatch = clean.match(/^(\d+(?:\.\d+)?)\s*(cm|mm)?/i);
+  if (singleMatch) {
+    const val = parseFloat(singleMatch[1]);
+    return `${val - 3} cm`;
+  }
+  return null;
+}
+
 export const TechnicalTable: React.FC<TechnicalTableProps> = ({
   specs,
   description,
@@ -18,6 +35,13 @@ export const TechnicalTable: React.FC<TechnicalTableProps> = ({
   warranty,
   className = ''
 }) => {
+  const rawModuloClean = specs.modulo ? specs.modulo.split('(')[0].trim() : '';
+  const internalModuloValue = specs.modulo_interno
+    ? (specs.modulo_interno.includes('(Medida interna)') ? specs.modulo_interno : `${specs.modulo_interno} (Medida interna)`)
+    : calculateInternalModule(rawModuloClean)
+      ? `${calculateInternalModule(rawModuloClean)} (Medida interna)`
+      : null;
+
   const rows = [
     code ? { label: 'SKU MONTEZZI', value: code } : null,
     specs.ref_fabricante || sku
@@ -27,9 +51,7 @@ export const TechnicalTable: React.FC<TechnicalTableProps> = ({
     specs.modulo
       ? {
           label: 'MÓDULO COMPATIBLE',
-          value: specs.modulo.includes('Aglomerado')
-            ? specs.modulo
-            : `${specs.modulo} (Medida externa · Aglomerado 1.5 cm)`
+          value: `${rawModuloClean} (Medida externa · Aglomerado 1.5 cm)`
         }
       : null,
     { label: 'DIMENSIONES', value: specs.dimensiones },
@@ -74,9 +96,22 @@ export const TechnicalTable: React.FC<TechnicalTableProps> = ({
               <span className="block font-sans text-[10px] font-semibold tracking-[0.08em] text-[#71717A] uppercase">
                 {row.label}
               </span>
-              <span className="block font-sans text-xs sm:text-[13px] text-[#18181B] font-medium leading-snug">
-                {row.value}
-              </span>
+              {row.label === 'MÓDULO COMPATIBLE' ? (
+                <div className="space-y-0.5">
+                  <span className="block font-sans text-xs sm:text-[13px] text-[#18181B] font-medium leading-snug">
+                    {row.value}
+                  </span>
+                  {internalModuloValue && (
+                    <span className="block font-sans text-xs sm:text-[13px] text-[#18181B] font-medium leading-snug">
+                      {internalModuloValue}
+                    </span>
+                  )}
+                </div>
+              ) : (
+                <span className="block font-sans text-xs sm:text-[13px] text-[#18181B] font-medium leading-snug">
+                  {row.value}
+                </span>
+              )}
             </div>
           ))}
         </div>

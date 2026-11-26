@@ -30,6 +30,7 @@ export interface TechnicalSpecs {
   aplicacion?: string; // Cocina | Clóset
   modulo?: string; // e.g. 20 cm, 60 cm, 80-90 cm
   ancho_modulo?: string;
+  modulo_interno?: string; // e.g. 27 cm (Medida interna)
   dimensiones: string; // W x D x H (cm)
   material: string;
   acabado: string;
