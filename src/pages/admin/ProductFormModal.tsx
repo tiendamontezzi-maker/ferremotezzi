@@ -280,7 +280,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
             </div>
 
             <div className="space-y-1.5">
-              <label className="text-[#52525B] font-semibold">Ref. Fabricante (Importación)</label>
+              <label className="text-[#52525B] font-semibold">SKU Fabricante / Ref. Importación</label>
               <input
                 type="text"
                 value={refFabricante}

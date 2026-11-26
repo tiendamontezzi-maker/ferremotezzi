@@ -245,9 +245,12 @@ export const ProductDetail: React.FC = () => {
               <span className="text-xs font-sans tracking-[0.25em] text-black/60 uppercase font-bold">
                 {product.category_name}
               </span>
+              <span className="text-[11px] font-mono font-bold tracking-wider text-black bg-black/[0.05] border border-black/10 px-2.5 py-0.5 rounded-full">
+                SKU: {product.code}
+              </span>
               {(product.sku || product.technical_specs?.ref_fabricante) && (
                 <span className="text-[11px] font-mono font-bold tracking-wider text-[#B68A48] bg-[#FAF6F0] border border-[#E5D8C8] px-2.5 py-0.5 rounded-full">
-                  REF. FABRICANTE {product.technical_specs?.ref_fabricante || product.sku}
+                  REF. FABRICANTE / SKU IMPORTACIÓN: {product.technical_specs?.ref_fabricante || product.sku}
                 </span>
               )}
               <span className="text-[11px] font-sans font-semibold tracking-wider text-[#18181B] bg-black/[0.04] border border-black/10 px-2.5 py-0.5 rounded-full">
@@ -375,6 +378,7 @@ export const ProductDetail: React.FC = () => {
           {/* Official Technical Table */}
           <div className="pt-4">
             <TechnicalTable
+              code={product.code}
               specs={product.technical_specs}
               description={product.short_description}
               sku={product.sku}

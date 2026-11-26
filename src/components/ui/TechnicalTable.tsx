@@ -5,6 +5,7 @@ interface TechnicalTableProps {
   specs: TechnicalSpecs;
   description?: string;
   sku?: string;
+  code?: string;
   warranty?: string;
   className?: string;
 }
@@ -13,12 +14,14 @@ export const TechnicalTable: React.FC<TechnicalTableProps> = ({
   specs,
   description,
   sku,
+  code,
   warranty,
   className = ''
 }) => {
   const rows = [
+    code ? { label: 'SKU MONTEZZI', value: code } : null,
     specs.ref_fabricante || sku
-      ? { label: 'REF. FABRICANTE', value: specs.ref_fabricante || sku || '' }
+      ? { label: 'REF. FABRICANTE / SKU IMPORTACIÓN', value: specs.ref_fabricante || sku || '' }
       : null,
     { label: 'APLICACIÓN', value: specs.aplicacion || 'Cocina / Clóset' },
     specs.modulo

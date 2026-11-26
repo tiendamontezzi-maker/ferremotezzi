@@ -134,8 +134,14 @@ export const ProductCard: React.FC<ProductCardProps> = React.memo(({
 
         {/* Price & Code */}
         <div className="flex items-center justify-between">
-          <div className="text-xs font-sans font-bold text-[#18181B]">
-            ${formattedPrice} <span className="text-[10px] text-[#71717A] font-normal">COP</span>
+          <div className="flex items-baseline gap-1.5">
+            <span className="font-mono text-[10px] font-bold text-obsidian/60 tracking-wider">
+              {product.code}
+            </span>
+            <span className="text-[10px] text-obsidian/30">•</span>
+            <div className="text-xs font-sans font-bold text-[#18181B]">
+              ${formattedPrice} <span className="text-[10px] text-[#71717A] font-normal">COP</span>
+            </div>
           </div>
 
           {/* Color swatch dots */}
