@@ -41,6 +41,7 @@ export interface TechnicalSpecs {
   nota_imagen?: string;
   capacidad_carga?: string;
   tolerancia?: string;
+  alias_busqueda?: string;
   compatibilidad?: string;
   origen_norma?: string;
   unidades_empaque?: string;

@@ -59,21 +59,24 @@ export const SmartSearchModal: React.FC = () => {
   // Lógica de filtrado inteligente (solo se ejecuta cuando el buscador está abierto)
   const filteredResults = useMemo(() => {
     if (!isSearchOpen) return [];
-    const q = searchQuery.trim().toLowerCase();
+    const normalizeText = (str: string) =>
+      str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const q = normalizeText(searchQuery.trim());
 
     return products.filter(product => {
-      // 1. Coincidencia de texto (Código, Nombre, Categoría, Descripción, Especificaciones)
+      // 1. Coincidencia de texto (Código, Nombre, Sinónimos, Categoría, Descripción, Especificaciones)
       if (q) {
-        const codeMatch = product.code.toLowerCase().includes(q);
-        const nameMatch = product.name.toLowerCase().includes(q);
-        const catMatch = (product.category_name || product.category || '').toLowerCase().includes(q);
-        const descMatch = (product.short_description || '').toLowerCase().includes(q);
-        const finishSpec = (product.technical_specs?.acabado || '').toLowerCase();
-        const matSpec = (product.technical_specs?.material || '').toLowerCase();
-        const modSpec = (product.technical_specs?.modulo || '').toLowerCase();
+        const codeMatch = normalizeText(product.code).includes(q);
+        const nameMatch = normalizeText(product.name).includes(q);
+        const aliasMatch = normalizeText(product.technical_specs?.alias_busqueda || '').includes(q);
+        const catMatch = normalizeText(product.category_name || product.category || '').includes(q);
+        const descMatch = normalizeText(product.short_description || '').includes(q);
+        const finishSpec = normalizeText(product.technical_specs?.acabado || '');
+        const matSpec = normalizeText(product.technical_specs?.material || '');
+        const modSpec = normalizeText(product.technical_specs?.modulo || '');
         const finishMatch = finishSpec.includes(q) || matSpec.includes(q) || modSpec.includes(q);
 
-        if (!codeMatch && !nameMatch && !catMatch && !descMatch && !finishMatch) {
+        if (!codeMatch && !nameMatch && !aliasMatch && !catMatch && !descMatch && !finishMatch) {
           return false;
         }
       }

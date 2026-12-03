@@ -260,6 +260,11 @@ export const ProductDetail: React.FC = () => {
             <h1 className="font-sans text-2xl sm:text-3xl lg:text-4xl text-obsidian mt-1.5 leading-snug font-bold uppercase tracking-wider">
               {product.name}
             </h1>
+            {product.technical_specs?.alias_busqueda && (
+              <p className="text-[11px] font-sans font-medium text-obsidian/55 uppercase tracking-[0.12em] mt-1">
+                También conocido como: {product.technical_specs.alias_busqueda}
+              </p>
+            )}
             <p className="text-sm text-obsidian/75 font-sans mt-3 leading-relaxed">
               {product.short_description}
             </p>

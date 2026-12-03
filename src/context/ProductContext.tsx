@@ -93,6 +93,7 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
                 ancho_modulo: official?.technical_specs?.ancho_modulo || p.technical_specs?.ancho_modulo,
                 modulo_interno: official?.technical_specs?.modulo_interno || p.technical_specs?.modulo_interno,
                 tolerancia: official?.technical_specs?.tolerancia || p.technical_specs?.tolerancia,
+                alias_busqueda: official?.technical_specs?.alias_busqueda || p.technical_specs?.alias_busqueda,
                 dimensiones: official?.technical_specs?.dimensiones || p.technical_specs?.dimensiones,
                 garantia: '2 meses por defectos de fabricación'
               }
@@ -286,6 +287,7 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
                 ancho_modulo: official?.technical_specs?.ancho_modulo || p.technical_specs?.ancho_modulo,
                 modulo_interno: official?.technical_specs?.modulo_interno || p.technical_specs?.modulo_interno,
                 tolerancia: official?.technical_specs?.tolerancia || p.technical_specs?.tolerancia,
+                alias_busqueda: official?.technical_specs?.alias_busqueda || p.technical_specs?.alias_busqueda,
                 dimensiones: official?.technical_specs?.dimensiones || p.technical_specs?.dimensiones,
                 garantia: '2 meses por defectos de fabricación'
               }
@@ -333,7 +335,10 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
   }, []);
 
   const filteredProducts = useMemo(() => {
-    const q = filters.searchQuery.trim().toLowerCase();
+    const normalizeText = (str: string) =>
+      str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+    const q = normalizeText(filters.searchQuery.trim());
     const f = filters.finish !== 'all' ? filters.finish.toLowerCase() : '';
     const selectedCategory =
       filters.categorySlug !== 'all'
@@ -341,14 +346,15 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
         : undefined;
 
     return products.filter(p => {
-      // Search query: by code (KDJ-X), name, category, or short description
+      // Search query: by code (KDJ-X), name, aliases, category, or short description
       if (q) {
-        const matchCode = p.code.toLowerCase().includes(q);
-        const matchName = p.name.toLowerCase().includes(q);
-        const matchCat = (p.category_name || '').toLowerCase().includes(q);
-        const matchDesc = (p.short_description || '').toLowerCase().includes(q);
-        const matchMaterial = p.technical_specs?.material?.toLowerCase().includes(q);
-        if (!matchCode && !matchName && !matchCat && !matchDesc && !matchMaterial) {
+        const matchCode = normalizeText(p.code).includes(q);
+        const matchName = normalizeText(p.name).includes(q);
+        const matchAlias = normalizeText(p.technical_specs?.alias_busqueda || '').includes(q);
+        const matchCat = normalizeText(p.category_name || '').includes(q);
+        const matchDesc = normalizeText(p.short_description || '').includes(q);
+        const matchMaterial = normalizeText(p.technical_specs?.material || '').includes(q);
+        if (!matchCode && !matchName && !matchAlias && !matchCat && !matchDesc && !matchMaterial) {
           return false;
         }
       }

@@ -109,7 +109,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "17 cm (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Condimentero · Especiero · Organizador"
     },
     "benefits": [
       {
@@ -178,7 +179,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "27 cm (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Condimentero · Especiero · Organizador"
     },
     "benefits": [
       {
@@ -247,7 +249,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "17 cm (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Condimentero · Especiero · Organizador"
     },
     "benefits": [
       {
@@ -316,7 +319,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "32 cm (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Condimentero · Especiero · Organizador"
     },
     "benefits": [
       {
@@ -385,7 +389,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "12 cm (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Condimentero · Especiero · Organizador"
     },
     "benefits": [
       {
@@ -454,7 +459,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "12 cm (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Condimentero · Especiero · Organizador"
     },
     "benefits": [
       {
@@ -523,7 +529,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "12 cm (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Condimentero · Especiero · Organizador"
     },
     "benefits": [
       {
@@ -592,7 +599,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "27 cm (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Condimentero · Especiero · Organizador"
     },
     "benefits": [
       {
@@ -661,7 +669,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "42 cm ancho · 217 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Alacena · Despensa · Torre"
     },
     "benefits": [
       {
@@ -730,7 +739,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "42 cm ancho · 217 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Alacena · Despensa · Torre"
     },
     "benefits": [
       {
@@ -799,7 +809,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "42 cm ancho · 217 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Alacena · Despensa · Torre"
     },
     "benefits": [
       {
@@ -868,7 +879,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "17 cm ancho · 217 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Alacena · Despensa · Torre"
     },
     "benefits": [
       {
@@ -937,7 +949,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "17 cm ancho · 217 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Alacena · Despensa · Torre"
     },
     "benefits": [
       {
@@ -1006,7 +1019,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "27 cm ancho · 217 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Alacena · Despensa · Torre"
     },
     "benefits": [
       {
@@ -1075,7 +1089,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "40 cm ancho de la puerta donde se extrae el herraje",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Esquina Mágica · Esquinero Universal"
     },
     "benefits": [
       {
@@ -1144,7 +1159,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "41 cm ancho de la puerta donde se extrae el herraje",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Esquina Mágica · Esquinero Universal"
     },
     "benefits": [
       {
@@ -1213,7 +1229,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "42 cm ancho de la puerta donde se extrae el herraje",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Esquina Mágica · Esquinero Universal"
     },
     "benefits": [
       {
@@ -1281,7 +1298,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble/giratorio para esquina",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "38 cm ancho de la puerta donde se extrae el herraje"
+      "modulo_interno": "38 cm ancho de la puerta donde se extrae el herraje",
+      "alias_busqueda": "Esquina Mágica · Esquinero Universal"
     },
     "benefits": [
       {
@@ -1349,7 +1367,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Canastas extraíbles",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm ancho (Medida interna)"
+      "modulo_interno": "57 cm ancho (Medida interna)",
+      "alias_busqueda": "Locero para Mueble Bajo 60 cm"
     },
     "benefits": [
       {
@@ -1417,7 +1436,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Canastas extraíbles",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "67 cm ancho (Medida interna)"
+      "modulo_interno": "67 cm ancho (Medida interna)",
+      "alias_busqueda": "Locero para Mueble Bajo 70 cm"
     },
     "benefits": [
       {
@@ -1485,7 +1505,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Canastas extraíbles",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "77 cm ancho (Medida interna)"
+      "modulo_interno": "77 cm ancho (Medida interna)",
+      "alias_busqueda": "Locero para Mueble Bajo 80 cm"
     },
     "benefits": [
       {
@@ -1554,7 +1575,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "37 cm ancho (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Basurera Doble 40 Litros"
     },
     "benefits": [
       {
@@ -1623,7 +1645,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "27 cm ancho (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Basurera Doble 30 Litros"
     },
     "benefits": [
       {
@@ -1692,7 +1715,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "37 cm ancho (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Basurera Doble 40 Litros"
     },
     "benefits": [
       {
@@ -1761,7 +1785,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "37 cm ancho (Medida interna)",
-      "tolerancia": "5 cm de más en ancho"
+      "tolerancia": "5 cm de más en ancho",
+      "alias_busqueda": "Basurera Redonda 14 Litros"
     },
     "benefits": [
       {
@@ -1830,7 +1855,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "57 cm ancho (Medida interna)",
-      "tolerancia": "Al límite de medida"
+      "tolerancia": "Al límite de medida",
+      "alias_busqueda": "Condimentero u Organizador 60 cm"
     },
     "benefits": [
       {
@@ -1899,7 +1925,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "67 cm ancho (Medida interna)",
-      "tolerancia": "Al límite de medida"
+      "tolerancia": "Al límite de medida",
+      "alias_busqueda": "Condimentero u Organizador 70 cm"
     },
     "benefits": [
       {
@@ -1968,7 +1995,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "77 cm ancho (Medida interna)",
-      "tolerancia": "Al límite de medida"
+      "tolerancia": "Al límite de medida",
+      "alias_busqueda": "Condimentero u Organizador 80 cm"
     },
     "benefits": [
       {
@@ -2037,7 +2065,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "57 cm ancho (Medida interna)",
-      "tolerancia": "Al límite de medida"
+      "tolerancia": "Al límite de medida",
+      "alias_busqueda": "Locero Elevable 60 cm"
     },
     "benefits": [
       {
@@ -2106,7 +2135,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "67 cm ancho (Medida interna)",
-      "tolerancia": "Al límite de medida"
+      "tolerancia": "Al límite de medida",
+      "alias_busqueda": "Locero Elevable 70 cm"
     },
     "benefits": [
       {
@@ -2175,7 +2205,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "77 cm ancho (Medida interna)",
-      "tolerancia": "Al límite de medida"
+      "tolerancia": "Al límite de medida",
+      "alias_busqueda": "Locero Elevable 80 cm"
     },
     "benefits": [
       {
@@ -2244,7 +2275,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "67 cm ancho · 71 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en alto"
+      "tolerancia": "5 cm de más en alto",
+      "alias_busqueda": "Locero Elevable Eléctrico 70 cm"
     },
     "benefits": [
       {
@@ -2313,7 +2345,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "57 cm ancho · 71 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en alto"
+      "tolerancia": "5 cm de más en alto",
+      "alias_busqueda": "Organizador o Condimentero Eléctrico"
     },
     "benefits": [
       {
@@ -2381,7 +2414,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Instalación interior de cajón",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm (Medida interna)",
+      "alias_busqueda": "Cubertero 60 cm"
     },
     "benefits": [
       {
@@ -2449,7 +2483,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Instalación interior de cajón",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "67 cm (Medida interna)"
+      "modulo_interno": "67 cm (Medida interna)",
+      "alias_busqueda": "Cubertero 70 cm"
     },
     "benefits": [
       {
@@ -2519,7 +2554,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "57 cm ancho · 10 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en alto"
+      "tolerancia": "5 cm de más en alto",
+      "alias_busqueda": "Joyero Extraíble 60 cm"
     },
     "benefits": [
       {
@@ -2589,7 +2625,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "57 cm ancho · 10 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en alto"
+      "tolerancia": "5 cm de más en alto",
+      "alias_busqueda": "Joyero Extraíble 60 cm"
     },
     "benefits": [
       {
@@ -2657,7 +2694,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm ancho (Medida interna)"
+      "modulo_interno": "57 cm ancho (Medida interna)",
+      "alias_busqueda": "Pantalonero Extraíble"
     },
     "benefits": [
       {
@@ -2725,7 +2763,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble amortiguado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "37 cm ancho (Medida interna)"
+      "modulo_interno": "37 cm ancho (Medida interna)",
+      "alias_busqueda": "Pantalonero Extraíble Lateral Izquierdo"
     },
     "benefits": [
       {
@@ -2793,7 +2832,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble amortiguado",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "37 cm ancho (Medida interna)"
+      "modulo_interno": "37 cm ancho (Medida interna)",
+      "alias_busqueda": "Pantalonero Extraíble Lateral Derecho"
     },
     "benefits": [
       {
@@ -2861,7 +2901,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble amortiguado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "77 cm ancho (Medida interna)"
+      "modulo_interno": "77 cm ancho (Medida interna)",
+      "alias_busqueda": "Pantalonero Doble Extraíble"
     },
     "benefits": [
       {
@@ -2930,7 +2971,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "48-63 cm ancho · 85 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en alto"
+      "tolerancia": "5 cm de más en alto",
+      "alias_busqueda": "Colgador de Ropa Elevable"
     },
     "benefits": [
       {
@@ -2999,7 +3041,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "57 cm ancho · 21 cm alto (Medida interna)",
-      "tolerancia": "10 cm de más en alto"
+      "tolerancia": "10 cm de más en alto",
+      "alias_busqueda": "Canasta para Ropa Extraíble"
     },
     "benefits": [
       {
@@ -3069,7 +3112,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "73 cm ancho · 186 cm alto (Medida interna)",
-      "tolerancia": "15 cm de más en ancho"
+      "tolerancia": "15 cm de más en ancho",
+      "alias_busqueda": "Zapatero Giratorio o Extraíble"
     },
     "benefits": [
       {
@@ -3138,7 +3182,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "57 cm ancho · 16 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en alto"
+      "tolerancia": "5 cm de más en alto",
+      "alias_busqueda": "Joyero Gris con Clave o Huella"
     },
     "benefits": [
       {
@@ -3207,7 +3252,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "57 cm ancho · 16 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en alto"
+      "tolerancia": "5 cm de más en alto",
+      "alias_busqueda": "Joyero con Clave y Huella"
     },
     "benefits": [
       {
@@ -3276,7 +3322,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "57 cm ancho · 16 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en alto"
+      "tolerancia": "5 cm de más en alto",
+      "alias_busqueda": "Joyero Naranja con Clave y Huella"
     },
     "benefits": [
       {
@@ -3346,7 +3393,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
       "modulo_interno": "77 cm ancho · 41 cm alto (Medida interna)",
-      "tolerancia": "5 cm de más en alto"
+      "tolerancia": "5 cm de más en alto",
+      "alias_busqueda": "Relojero y Joyero con Clave y Huella"
     },
     "benefits": [
       {
