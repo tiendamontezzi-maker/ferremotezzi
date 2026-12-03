@@ -69,6 +69,7 @@ export const SmartSearchModal: React.FC = () => {
         const codeMatch = normalizeText(product.code).includes(q);
         const nameMatch = normalizeText(product.name).includes(q);
         const aliasMatch = normalizeText(product.technical_specs?.alias_busqueda || '').includes(q);
+        const tagsMatch = (product.tags || []).some(t => normalizeText(t).includes(q));
         const catMatch = normalizeText(product.category_name || product.category || '').includes(q);
         const descMatch = normalizeText(product.short_description || '').includes(q);
         const finishSpec = normalizeText(product.technical_specs?.acabado || '');
@@ -76,7 +77,7 @@ export const SmartSearchModal: React.FC = () => {
         const modSpec = normalizeText(product.technical_specs?.modulo || '');
         const finishMatch = finishSpec.includes(q) || matSpec.includes(q) || modSpec.includes(q);
 
-        if (!codeMatch && !nameMatch && !aliasMatch && !catMatch && !descMatch && !finishMatch) {
+        if (!codeMatch && !nameMatch && !aliasMatch && !tagsMatch && !catMatch && !descMatch && !finishMatch) {
           return false;
         }
       }

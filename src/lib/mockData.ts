@@ -156,7 +156,25 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Condimentero lateral extraíble para módulo angosto, con base de madera/MDF y sistema amortiguado. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Condimentero lateral extraíble para módulo angosto, con base de madera/MDF y sistema amortiguado. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Condimentero lateral de 2 niveles con base de madera · Módulo 20 cm (17 cm int.) | Montezzi KDJ-60",
+    "seo_description": "Condimentero lateral de 2 niveles con base de madera · Módulo 20 cm. También conocido como: Condimentero · Especiero · Organizador. Módulo externo: 20 cm (aglomerado 1.5 cm). Medida interna: 17 cm (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $210.928 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "base madera",
+      "botellero extraible",
+      "canasta lateral",
+      "cierre suave",
+      "cocina",
+      "condimentero",
+      "especiero",
+      "herrajes para cocina",
+      "interno 17 cm",
+      "kdj-60",
+      "modulo 20 cm",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador"
+    ]
   },
   {
     "id": "prod-kdj-61",
@@ -226,7 +244,24 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Condimentero lateral extraíble en acero al carbono para organización vertical de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Condimentero lateral extraíble en acero al carbono para organización vertical de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Condimentero lateral de 2 niveles en acero al carbono · Módulo 30 cm (27 cm int.) | Montezzi KDJ-61",
+    "seo_description": "Condimentero lateral de 2 niveles en acero al carbono · Módulo 30 cm. También conocido como: Condimentero · Especiero · Organizador. Módulo externo: 30 cm (aglomerado 1.5 cm). Medida interna: 27 cm (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $260.650 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "botellero extraible",
+      "canasta lateral",
+      "cierre suave",
+      "cocina",
+      "condimentero",
+      "especiero",
+      "herrajes para cocina",
+      "interno 27 cm",
+      "kdj-61",
+      "modulo 30 cm",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador"
+    ]
   },
   {
     "id": "prod-kdj-62",
@@ -296,7 +331,27 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Condimentero lateral de vidrio para organización de botellas, especias y accesorios de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Condimentero lateral de vidrio para organización de botellas, especias y accesorios de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Condimentero lateral de vidrio de 3 niveles · Módulo 20 cm (17 cm int.) | Montezzi KDJ-62",
+    "seo_description": "Condimentero lateral de vidrio de 3 niveles · Módulo 20 cm. También conocido como: Condimentero · Especiero · Organizador. Módulo externo: 20 cm (aglomerado 1.5 cm). Medida interna: 17 cm (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $273.504 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "acero inoxidable 201",
+      "base madera",
+      "botellero extraible",
+      "canasta lateral",
+      "cierre suave",
+      "cocina",
+      "condimentero",
+      "especiero",
+      "herrajes para cocina",
+      "interno 17 cm",
+      "kdj-62",
+      "modulo 20 cm",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador",
+      "vidrio templado"
+    ]
   },
   {
     "id": "prod-kdj-63",
@@ -366,7 +421,27 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Sistema extraíble de vidrio para organización de botellas, especias y accesorios de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Sistema extraíble de vidrio para organización de botellas, especias y accesorios de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Especiero multifunción de vidrio de 3 niveles · Módulo 35 cm (32 cm int.) | Montezzi KDJ-63",
+    "seo_description": "Especiero multifunción de vidrio de 3 niveles · Módulo 35 cm. También conocido como: Condimentero · Especiero · Organizador. Módulo externo: 35 cm (aglomerado 1.5 cm). Medida interna: 32 cm (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $372.676 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "acero inoxidable 201",
+      "base madera",
+      "botellero extraible",
+      "canasta lateral",
+      "cierre suave",
+      "cocina",
+      "condimentero",
+      "especiero",
+      "herrajes para cocina",
+      "interno 32 cm",
+      "kdj-63",
+      "modulo 35 cm",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador",
+      "vidrio templado"
+    ]
   },
   {
     "id": "prod-kdj-64",
@@ -436,7 +511,24 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Condimentero estrecho extraíble tipo A para módulos de 15 cm. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Condimentero estrecho extraíble tipo A para módulos de 15 cm. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Condimentero estrecho tipo A de 2 niveles · Módulo 15 cm (12 cm int.) | Montezzi KDJ-64",
+    "seo_description": "Condimentero estrecho tipo A de 2 niveles · Módulo 15 cm. También conocido como: Condimentero · Especiero · Organizador. Módulo externo: 15 cm (aglomerado 1.5 cm). Medida interna: 12 cm (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $160.006 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "botellero extraible",
+      "canasta lateral",
+      "cierre suave",
+      "cocina",
+      "condimentero",
+      "especiero",
+      "herrajes para cocina",
+      "interno 12 cm",
+      "kdj-64",
+      "modulo 15 cm",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador"
+    ]
   },
   {
     "id": "prod-kdj-65",
@@ -506,7 +598,24 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Condimentero estrecho extraíble para módulos de 15 cm con cierre suave. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Condimentero estrecho extraíble para módulos de 15 cm con cierre suave. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Condimentero estrecho tipo B de 2 niveles · Módulo 15 cm (12 cm int.) | Montezzi KDJ-65",
+    "seo_description": "Condimentero estrecho tipo B de 2 niveles · Módulo 15 cm. También conocido como: Condimentero · Especiero · Organizador. Módulo externo: 15 cm (aglomerado 1.5 cm). Medida interna: 12 cm (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $141.526 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "botellero extraible",
+      "canasta lateral",
+      "cierre suave",
+      "cocina",
+      "condimentero",
+      "especiero",
+      "herrajes para cocina",
+      "interno 12 cm",
+      "kdj-65",
+      "modulo 15 cm",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador"
+    ]
   },
   {
     "id": "prod-kdj-66",
@@ -576,7 +685,24 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Condimentero estrecho extraíble para módulos de 15 cm con cierre suave. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Condimentero estrecho extraíble para módulos de 15 cm con cierre suave. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Condimentero estrecho tipo C de 3 niveles · Módulo 15 cm (12 cm int.) | Montezzi KDJ-66",
+    "seo_description": "Condimentero estrecho tipo C de 3 niveles · Módulo 15 cm. También conocido como: Condimentero · Especiero · Organizador. Módulo externo: 15 cm (aglomerado 1.5 cm). Medida interna: 12 cm (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $138.446 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "botellero extraible",
+      "canasta lateral",
+      "cierre suave",
+      "cocina",
+      "condimentero",
+      "especiero",
+      "herrajes para cocina",
+      "interno 12 cm",
+      "kdj-66",
+      "modulo 15 cm",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador"
+    ]
   },
   {
     "id": "prod-kdj-67",
@@ -646,7 +772,25 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Especiero extraíble de alambre para módulo de 30 cm. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Especiero extraíble de alambre para módulo de 30 cm. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Especiero de alambre de 3 niveles · Módulo 30 cm (27 cm int.) | Montezzi KDJ-67",
+    "seo_description": "Especiero de alambre de 3 niveles · Módulo 30 cm. También conocido como: Condimentero · Especiero · Organizador. Módulo externo: 30 cm (aglomerado 1.5 cm). Medida interna: 27 cm (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $324.422 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "alambre cromado",
+      "botellero extraible",
+      "canasta lateral",
+      "cierre suave",
+      "cocina",
+      "condimentero",
+      "especiero",
+      "herrajes para cocina",
+      "interno 27 cm",
+      "kdj-67",
+      "modulo 30 cm",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador"
+    ]
   },
   {
     "id": "prod-kdj-68",
@@ -716,7 +860,27 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Sistema tipo despensa/torre con seis niveles de almacenamiento. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Sistema tipo despensa/torre con seis niveles de almacenamiento. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Despensa de alambre de 6 niveles · Módulo 45 cm (42 cm ancho · 217 cm alto int.) | Montezzi KDJ-68",
+    "seo_description": "Despensa de alambre de 6 niveles · Módulo 45 cm. También conocido como: Alacena · Despensa · Torre. Módulo externo: 45 cm ancho · 190-220 cm alto (aglomerado 1.5 cm). Medida interna: 42 cm ancho · 217 cm alto (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $628.320 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "6 niveles",
+      "alacena",
+      "alambre cromado",
+      "cocina",
+      "columna despensera",
+      "despensa",
+      "herrajes para cocina",
+      "interno 217 cm",
+      "interno 42 cm",
+      "kdj-68",
+      "modulo 190 cm",
+      "modulo 220 cm",
+      "modulo 45 cm",
+      "mueble alto",
+      "organizacion cocina",
+      "torre extraible"
+    ]
   },
   {
     "id": "prod-kdj-69",
@@ -786,7 +950,27 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Sistema tipo despensa/torre con seis niveles y bases de madera/MDF. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Sistema tipo despensa/torre con seis niveles y bases de madera/MDF. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Despensa en acero al carbono y madera de 6 niveles · Módulo 45 cm (42 cm ancho · 217 cm alto int.) | Montezzi KDJ-69",
+    "seo_description": "Despensa en acero al carbono y madera de 6 niveles · Módulo 45 cm. También conocido como: Alacena · Despensa · Torre. Módulo externo: 45 cm ancho · 190-220 cm alto (aglomerado 1.5 cm). Medida interna: 42 cm ancho · 217 cm alto (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $854.700 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "6 niveles",
+      "alacena",
+      "base madera",
+      "cocina",
+      "columna despensera",
+      "despensa",
+      "herrajes para cocina",
+      "interno 217 cm",
+      "interno 42 cm",
+      "kdj-69",
+      "modulo 190 cm",
+      "modulo 220 cm",
+      "modulo 45 cm",
+      "mueble alto",
+      "organizacion cocina",
+      "torre extraible"
+    ]
   },
   {
     "id": "prod-kdj-70",
@@ -856,7 +1040,28 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Despensa extraíble premium de seis niveles con canastas en vidrio templado. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Despensa extraíble premium de seis niveles con canastas en vidrio templado. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Despensa de vidrio de 6 niveles · Módulo 45 cm (42 cm ancho · 217 cm alto int.) | Montezzi KDJ-70",
+    "seo_description": "Despensa de vidrio de 6 niveles · Módulo 45 cm. También conocido como: Alacena · Despensa · Torre. Módulo externo: 45 cm ancho · 190-220 cm alto (aglomerado 1.5 cm). Medida interna: 42 cm ancho · 217 cm alto (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $1.034.880 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "6 niveles",
+      "acero inoxidable 201",
+      "alacena",
+      "cocina",
+      "columna despensera",
+      "despensa",
+      "herrajes para cocina",
+      "interno 217 cm",
+      "interno 42 cm",
+      "kdj-70",
+      "modulo 190 cm",
+      "modulo 220 cm",
+      "modulo 45 cm",
+      "mueble alto",
+      "organizacion cocina",
+      "torre extraible",
+      "vidrio templado"
+    ]
   },
   {
     "id": "prod-kdj-71",
@@ -926,7 +1131,27 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Torre extraíble de seis niveles para módulo angosto. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Torre extraíble de seis niveles para módulo angosto. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Torre extraíble de vidrio de 6 niveles · Módulo 20 cm (17 cm ancho · 217 cm alto int.) | Montezzi KDJ-71",
+    "seo_description": "Torre extraíble de vidrio de 6 niveles · Módulo 20 cm. También conocido como: Alacena · Despensa · Torre. Módulo externo: 20 cm ancho · 190-220 cm alto (aglomerado 1.5 cm). Medida interna: 17 cm ancho · 217 cm alto (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $862.400 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "6 niveles",
+      "alacena",
+      "cocina",
+      "columna despensera",
+      "despensa",
+      "herrajes para cocina",
+      "interno 17 cm",
+      "interno 217 cm",
+      "kdj-71",
+      "modulo 190 cm",
+      "modulo 20 cm",
+      "modulo 220 cm",
+      "mueble alto",
+      "organizacion cocina",
+      "torre extraible",
+      "vidrio templado"
+    ]
   },
   {
     "id": "prod-kdj-72",
@@ -996,7 +1221,27 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Sistema tipo despensa/torre con seis niveles de almacenamiento. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Sistema tipo despensa/torre con seis niveles de almacenamiento. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Torre extraíble de alambre de 6 niveles · Módulo 20 cm (17 cm ancho · 217 cm alto int.) | Montezzi KDJ-72",
+    "seo_description": "Torre extraíble de alambre de 6 niveles · Módulo 20 cm. También conocido como: Alacena · Despensa · Torre. Módulo externo: 20 cm ancho · 190-220 cm alto (aglomerado 1.5 cm). Medida interna: 17 cm ancho · 217 cm alto (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $754.600 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "6 niveles",
+      "alacena",
+      "alambre cromado",
+      "cocina",
+      "columna despensera",
+      "despensa",
+      "herrajes para cocina",
+      "interno 17 cm",
+      "interno 217 cm",
+      "kdj-72",
+      "modulo 190 cm",
+      "modulo 20 cm",
+      "modulo 220 cm",
+      "mueble alto",
+      "organizacion cocina",
+      "torre extraible"
+    ]
   },
   {
     "id": "prod-kdj-73",
@@ -1066,7 +1311,27 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Sistema tipo despensa/torre con seis niveles y bases de madera/MDF. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Sistema tipo despensa/torre con seis niveles y bases de madera/MDF. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Torre extraíble en acero al carbono y madera de 6 niveles · Módulo 30 cm (27 cm ancho · 217 cm alto int.) | Montezzi KDJ-73",
+    "seo_description": "Torre extraíble en acero al carbono y madera de 6 niveles · Módulo 30 cm. También conocido como: Alacena · Despensa · Torre. Módulo externo: 30 cm ancho · 190-220 cm alto (aglomerado 1.5 cm). Medida interna: 27 cm ancho · 217 cm alto (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $907.060 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "6 niveles",
+      "alacena",
+      "base madera",
+      "cocina",
+      "columna despensera",
+      "despensa",
+      "herrajes para cocina",
+      "interno 217 cm",
+      "interno 27 cm",
+      "kdj-73",
+      "modulo 190 cm",
+      "modulo 220 cm",
+      "modulo 30 cm",
+      "mueble alto",
+      "organizacion cocina",
+      "torre extraible"
+    ]
   },
   {
     "id": "prod-kdj-74",
@@ -1136,7 +1401,26 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Esquinero universal de vidrio para aprovechar módulos de esquina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Esquinero universal de vidrio para aprovechar módulos de esquina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Esquinero universal de vidrio · Módulo 80-90 cm (Puerta 40 cm) | Montezzi KDJ-74",
+    "seo_description": "Esquinero universal de vidrio · Módulo 80-90 cm. También conocido como: Esquina Mágica · Esquinero Universal. Módulo externo: 80-90 cm ancho (aglomerado 1.5 cm). Medida interna: 40 cm ancho de la puerta donde se extrae el herraje. Tolerancia: 5 cm de más en ancho. Precio $759.220 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "acero inoxidable 201",
+      "cocina",
+      "esquina ciega",
+      "esquina magica",
+      "esquinero universal",
+      "herrajes para cocina",
+      "interno 40 cm",
+      "kdj-74",
+      "modulo 80 cm",
+      "modulo 90 cm",
+      "mueble en L",
+      "mueble esquinero",
+      "organizacion cocina",
+      "puerta 40 cm",
+      "vidrio templado"
+    ]
   },
   {
     "id": "prod-kdj-75",
@@ -1206,7 +1490,25 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Esquinero universal de alambre para módulos de esquina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Esquinero universal de alambre para módulos de esquina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Esquinero universal de alambre · Módulo 80-90 cm (Puerta 41 cm) | Montezzi KDJ-75",
+    "seo_description": "Esquinero universal de alambre · Módulo 80-90 cm. También conocido como: Esquina Mágica · Esquinero Universal. Módulo externo: 80-90 cm ancho (aglomerado 1.5 cm). Medida interna: 41 cm ancho de la puerta donde se extrae el herraje. Tolerancia: 5 cm de más en ancho. Precio $634.942 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "alambre cromado",
+      "cocina",
+      "esquina ciega",
+      "esquina magica",
+      "esquinero universal",
+      "herrajes para cocina",
+      "interno 41 cm",
+      "kdj-75",
+      "modulo 80 cm",
+      "modulo 90 cm",
+      "mueble en L",
+      "mueble esquinero",
+      "organizacion cocina",
+      "puerta 41 cm"
+    ]
   },
   {
     "id": "prod-kdj-76",
@@ -1276,7 +1578,25 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Esquinero universal con base de madera/MDF y estructura metálica. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Esquinero universal con base de madera/MDF y estructura metálica. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Esquinero universal en acero al carbono y madera · Módulo 80-90 cm (Puerta 42 cm) | Montezzi KDJ-76",
+    "seo_description": "Esquinero universal en acero al carbono y madera · Módulo 80-90 cm. También conocido como: Esquina Mágica · Esquinero Universal. Módulo externo: 80-90 cm ancho (aglomerado 1.5 cm). Medida interna: 42 cm ancho de la puerta donde se extrae el herraje. Tolerancia: 5 cm de más en ancho. Precio $760.541 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "base madera",
+      "cocina",
+      "esquina ciega",
+      "esquina magica",
+      "esquinero universal",
+      "herrajes para cocina",
+      "interno 42 cm",
+      "kdj-76",
+      "modulo 80 cm",
+      "modulo 90 cm",
+      "mueble en L",
+      "mueble esquinero",
+      "organizacion cocina",
+      "puerta 42 cm"
+    ]
   },
   {
     "id": "prod-kdj-77",
@@ -1345,7 +1665,25 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Magic corner reversible para apertura hacia derecha o izquierda. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Magic corner reversible para apertura hacia derecha o izquierda. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Esquinero giratorio derecho o izquierdo · Módulo 90-100 cm (Puerta 38 cm) | Montezzi KDJ-77",
+    "seo_description": "Esquinero giratorio derecho o izquierdo · Módulo 90-100 cm. También conocido como: Esquina Mágica · Esquinero Universal. Módulo externo: 91-100 cm ancho (aglomerado 1.5 cm). Medida interna: 38 cm ancho de la puerta donde se extrae el herraje. Precio $877.678 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "cocina",
+      "esquina ciega",
+      "esquina magica",
+      "esquinero universal",
+      "giratorio 360",
+      "herrajes para cocina",
+      "interno 38 cm",
+      "kdj-77",
+      "modulo 100 cm",
+      "modulo 91 cm",
+      "mueble en L",
+      "mueble esquinero",
+      "organizacion cocina",
+      "puerta 38 cm"
+    ]
   },
   {
     "id": "prod-kdj-198",
@@ -1414,7 +1752,22 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Juego de canastas extraíbles SS201: plana y portaplatos · Módulo 60 cm (57 cm ancho int.) | Montezzi KDJ-198",
+    "seo_description": "Juego de canastas extraíbles SS201: plana y portaplatos · Módulo 60 cm. También conocido como: Locero para Mueble Bajo 60 cm. Módulo externo: 60 cm ancho (aglomerado 1.5 cm). Medida interna: 57 cm ancho (Medida interna). Precio $393.932 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "acero inoxidable 201",
+      "cocina",
+      "escurridor de platos",
+      "herrajes para cocina",
+      "interno 57 cm",
+      "kdj-198",
+      "locero",
+      "modulo 60 cm",
+      "organizacion cocina",
+      "platera",
+      "portaplatos"
+    ]
   },
   {
     "id": "prod-kdj-199",
@@ -1483,7 +1836,22 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Juego de canastas extraíbles SS201: plana y portaplatos · Módulo 70 cm (67 cm ancho int.) | Montezzi KDJ-199",
+    "seo_description": "Juego de canastas extraíbles SS201: plana y portaplatos · Módulo 70 cm. También conocido como: Locero para Mueble Bajo 70 cm. Módulo externo: 70 cm ancho (aglomerado 1.5 cm). Medida interna: 67 cm ancho (Medida interna). Precio $428.890 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "acero inoxidable 201",
+      "cocina",
+      "escurridor de platos",
+      "herrajes para cocina",
+      "interno 67 cm",
+      "kdj-199",
+      "locero",
+      "modulo 70 cm",
+      "organizacion cocina",
+      "platera",
+      "portaplatos"
+    ]
   },
   {
     "id": "prod-kdj-200",
@@ -1552,7 +1920,22 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Juego de canastas extraíbles SS201: plana y portaplatos · Módulo 80 cm (77 cm ancho int.) | Montezzi KDJ-200",
+    "seo_description": "Juego de canastas extraíbles SS201: plana y portaplatos · Módulo 80 cm. También conocido como: Locero para Mueble Bajo 80 cm. Módulo externo: 80 cm ancho (aglomerado 1.5 cm). Medida interna: 77 cm ancho (Medida interna). Precio $4.664.660 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "acero inoxidable 201",
+      "cocina",
+      "escurridor de platos",
+      "herrajes para cocina",
+      "interno 77 cm",
+      "kdj-200",
+      "locero",
+      "modulo 80 cm",
+      "organizacion cocina",
+      "platera",
+      "portaplatos"
+    ]
   },
   {
     "id": "prod-kdj-78",
@@ -1622,7 +2005,23 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Basurero doble extraíble con tapa para módulo de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Basurero doble extraíble con tapa para módulo de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Basurero doble con tapa de 20 + 20 litros · Módulo 40 cm (37 cm ancho int.) | Montezzi KDJ-78",
+    "seo_description": "Basurero doble con tapa de 20 + 20 litros · Módulo 40 cm. También conocido como: Basurera Doble 40 Litros. Módulo externo: 40 cm ancho (aglomerado 1.5 cm). Medida interna: 37 cm ancho (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $264.880 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "basurera",
+      "basurero",
+      "basurero extraible",
+      "caneca bajo meson",
+      "caneca reciclaje",
+      "cierre suave",
+      "cocina",
+      "herrajes para cocina",
+      "interno 37 cm",
+      "kdj-78",
+      "modulo 40 cm",
+      "organizacion cocina"
+    ]
   },
   {
     "id": "prod-kdj-79",
@@ -1692,7 +2091,23 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Basurero doble extraíble para clasificación de residuos. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Basurero doble extraíble para clasificación de residuos. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Basurero doble gris de 10 + 20 litros · Módulo 30 cm (27 cm ancho int.) | Montezzi KDJ-79",
+    "seo_description": "Basurero doble gris de 10 + 20 litros · Módulo 30 cm. También conocido como: Basurera Doble 30 Litros. Módulo externo: 30 cm ancho (aglomerado 1.5 cm). Medida interna: 27 cm ancho (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $329.560 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "basurera",
+      "basurero",
+      "basurero extraible",
+      "caneca bajo meson",
+      "caneca reciclaje",
+      "cocina",
+      "gris",
+      "herrajes para cocina",
+      "interno 27 cm",
+      "kdj-79",
+      "modulo 30 cm",
+      "organizacion cocina"
+    ]
   },
   {
     "id": "prod-kdj-80",
@@ -1762,7 +2177,23 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Basurero doble extraíble para módulo de 40 cm. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Basurero doble extraíble para módulo de 40 cm. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Basurero doble gris de 20 + 20 litros · Módulo 40 cm (37 cm ancho int.) | Montezzi KDJ-80",
+    "seo_description": "Basurero doble gris de 20 + 20 litros · Módulo 40 cm. También conocido como: Basurera Doble 40 Litros. Módulo externo: 40 cm ancho (aglomerado 1.5 cm). Medida interna: 37 cm ancho (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $407.728 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "basurera",
+      "basurero",
+      "basurero extraible",
+      "caneca bajo meson",
+      "caneca reciclaje",
+      "cocina",
+      "gris",
+      "herrajes para cocina",
+      "interno 37 cm",
+      "kdj-80",
+      "modulo 40 cm",
+      "organizacion cocina"
+    ]
   },
   {
     "id": "prod-kdj-81",
@@ -1832,7 +2263,23 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Basurero compacto de 14 litros con componentes en acero inoxidable 304. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Basurero compacto de 14 litros con componentes en acero inoxidable 304. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Basurero de 14 litros en inoxidable 304 · Módulo 40 cm (37 cm ancho int.) | Montezzi KDJ-81",
+    "seo_description": "Basurero de 14 litros en inoxidable 304 · Módulo 40 cm. También conocido como: Basurera Redonda 14 Litros. Módulo externo: 40 cm ancho (aglomerado 1.5 cm). Medida interna: 37 cm ancho (Medida interna). Tolerancia: 5 cm de más en ancho. Precio $150.920 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "acero inoxidable 304",
+      "basurera",
+      "basurero",
+      "basurero extraible",
+      "caneca bajo meson",
+      "caneca reciclaje",
+      "cocina",
+      "herrajes para cocina",
+      "interno 37 cm",
+      "kdj-81",
+      "modulo 40 cm",
+      "organizacion cocina"
+    ]
   },
   {
     "id": "prod-kdj-83",
@@ -1902,7 +2349,30 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Condimentero elevable de vidrio para módulos superiores de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Condimentero elevable de vidrio para módulos superiores de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Condimentero elevable de vidrio · Módulo 60 cm (57 cm ancho int.) | Montezzi KDJ-83",
+    "seo_description": "Condimentero elevable de vidrio · Módulo 60 cm. También conocido como: Condimentero u Organizador 60 cm. Módulo externo: 60 cm ancho · 60 cm alto (aglomerado 1.5 cm). Medida interna: 57 cm ancho (Medida interna). Tolerancia: Al límite de medida. Precio $662.732 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "abatible",
+      "acero inoxidable 201",
+      "base madera",
+      "botellero extraible",
+      "canasta lateral",
+      "cocina",
+      "condimentero",
+      "elevable",
+      "especiero",
+      "herrajes para cocina",
+      "interno 57 cm",
+      "kdj-83",
+      "modulo 60 cm",
+      "mueble aereo",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador",
+      "sistema elevable",
+      "vidrio templado"
+    ]
   },
   {
     "id": "prod-kdj-84",
@@ -1972,7 +2442,31 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Condimentero elevable de vidrio para módulos superiores de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Condimentero elevable de vidrio para módulos superiores de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Condimentero elevable de vidrio · Módulo 70 cm (67 cm ancho int.) | Montezzi KDJ-84",
+    "seo_description": "Condimentero elevable de vidrio · Módulo 70 cm. También conocido como: Condimentero u Organizador 70 cm. Módulo externo: 70 cm ancho · 60 cm alto (aglomerado 1.5 cm). Medida interna: 67 cm ancho (Medida interna). Tolerancia: Al límite de medida. Precio $724.560 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "abatible",
+      "acero inoxidable 201",
+      "base madera",
+      "botellero extraible",
+      "canasta lateral",
+      "cocina",
+      "condimentero",
+      "elevable",
+      "especiero",
+      "herrajes para cocina",
+      "interno 67 cm",
+      "kdj-84",
+      "modulo 60 cm",
+      "modulo 70 cm",
+      "mueble aereo",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador",
+      "sistema elevable",
+      "vidrio templado"
+    ]
   },
   {
     "id": "prod-kdj-85",
@@ -2042,7 +2536,31 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Condimentero elevable de vidrio para módulos superiores de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Condimentero elevable de vidrio para módulos superiores de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Condimentero elevable de vidrio · Módulo 80 cm (77 cm ancho int.) | Montezzi KDJ-85",
+    "seo_description": "Condimentero elevable de vidrio · Módulo 80 cm. También conocido como: Condimentero u Organizador 80 cm. Módulo externo: 80 cm ancho · 60 cm alto (aglomerado 1.5 cm). Medida interna: 77 cm ancho (Medida interna). Tolerancia: Al límite de medida. Precio $786.464 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "abatible",
+      "acero inoxidable 201",
+      "base madera",
+      "botellero extraible",
+      "canasta lateral",
+      "cocina",
+      "condimentero",
+      "elevable",
+      "especiero",
+      "herrajes para cocina",
+      "interno 77 cm",
+      "kdj-85",
+      "modulo 60 cm",
+      "modulo 80 cm",
+      "mueble aereo",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador",
+      "sistema elevable",
+      "vidrio templado"
+    ]
   },
   {
     "id": "prod-kdj-86",
@@ -2112,7 +2630,27 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Locero elevable SS304 con portacubiertos · Módulo 60 cm (57 cm ancho int.) | Montezzi KDJ-86",
+    "seo_description": "Locero elevable SS304 con portacubiertos · Módulo 60 cm. También conocido como: Locero Elevable 60 cm. Módulo externo: 60 cm ancho · 60 cm alto (aglomerado 1.5 cm). Medida interna: 57 cm ancho (Medida interna). Tolerancia: Al límite de medida. Precio $738.075 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "abatible",
+      "acero inoxidable 304",
+      "cocina",
+      "elevable",
+      "escurridor de platos",
+      "gris",
+      "herrajes para cocina",
+      "interno 57 cm",
+      "kdj-86",
+      "locero",
+      "modulo 60 cm",
+      "mueble aereo",
+      "organizacion cocina",
+      "platera",
+      "portaplatos",
+      "sistema elevable"
+    ]
   },
   {
     "id": "prod-kdj-87",
@@ -2182,7 +2720,28 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Locero elevable SS304 con portacubiertos · Módulo 70 cm (67 cm ancho int.) | Montezzi KDJ-87",
+    "seo_description": "Locero elevable SS304 con portacubiertos · Módulo 70 cm. También conocido como: Locero Elevable 70 cm. Módulo externo: 70 cm ancho · 60 cm alto (aglomerado 1.5 cm). Medida interna: 67 cm ancho (Medida interna). Tolerancia: Al límite de medida. Precio $796.087 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "abatible",
+      "acero inoxidable 304",
+      "cocina",
+      "elevable",
+      "escurridor de platos",
+      "gris",
+      "herrajes para cocina",
+      "interno 67 cm",
+      "kdj-87",
+      "locero",
+      "modulo 60 cm",
+      "modulo 70 cm",
+      "mueble aereo",
+      "organizacion cocina",
+      "platera",
+      "portaplatos",
+      "sistema elevable"
+    ]
   },
   {
     "id": "prod-kdj-88",
@@ -2252,7 +2811,28 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Locero elevable SS304 con portacubiertos · Módulo 80 cm (77 cm ancho int.) | Montezzi KDJ-88",
+    "seo_description": "Locero elevable SS304 con portacubiertos · Módulo 80 cm. También conocido como: Locero Elevable 80 cm. Módulo externo: 80 cm ancho · 60 cm alto (aglomerado 1.5 cm). Medida interna: 77 cm ancho (Medida interna). Tolerancia: Al límite de medida. Precio $856.301 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "abatible",
+      "acero inoxidable 304",
+      "cocina",
+      "elevable",
+      "escurridor de platos",
+      "gris",
+      "herrajes para cocina",
+      "interno 77 cm",
+      "kdj-88",
+      "locero",
+      "modulo 60 cm",
+      "modulo 80 cm",
+      "mueble aereo",
+      "organizacion cocina",
+      "platera",
+      "portaplatos",
+      "sistema elevable"
+    ]
   },
   {
     "id": "prod-kdj-89",
@@ -2322,7 +2902,39 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Condimentero elevable eléctrico de alambre para módulo superior de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Condimentero elevable eléctrico de alambre para módulo superior de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Condimentero elevable eléctrico de alambre · Módulo 70 cm (67 cm ancho · 71 cm alto int.) | Montezzi KDJ-89",
+    "seo_description": "Condimentero elevable eléctrico de alambre · Módulo 70 cm. También conocido como: Locero Elevable Eléctrico 70 cm. Módulo externo: 70 cm ancho · 74 cm alto (aglomerado 1.5 cm). Medida interna: 67 cm ancho · 71 cm alto (Medida interna). Tolerancia: 5 cm de más en alto. Precio $2.005.803 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "abatible",
+      "acero inoxidable 304",
+      "alambre cromado",
+      "automatico",
+      "botellero extraible",
+      "canasta lateral",
+      "cocina",
+      "condimentero",
+      "electrico",
+      "elevable",
+      "escurridor de platos",
+      "especiero",
+      "herrajes para cocina",
+      "interno 67 cm",
+      "interno 71 cm",
+      "kdj-89",
+      "locero",
+      "modulo 70 cm",
+      "modulo 74 cm",
+      "motorizado",
+      "mueble aereo",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador",
+      "platera",
+      "portaplatos",
+      "sistema elevable",
+      "tactil"
+    ]
   },
   {
     "id": "prod-kdj-90",
@@ -2392,7 +3004,34 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Condimentero elevable eléctrico de vidrio para módulo superior de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Condimentero elevable eléctrico de vidrio para módulo superior de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Condimentero elevable eléctrico de vidrio · Módulo 60 cm (57 cm ancho · 71 cm alto int.) | Montezzi KDJ-90",
+    "seo_description": "Condimentero elevable eléctrico de vidrio · Módulo 60 cm. También conocido como: Organizador o Condimentero Eléctrico. Módulo externo: 60 cm ancho · 74 cm alto (aglomerado 1.5 cm). Medida interna: 57 cm ancho · 71 cm alto (Medida interna). Tolerancia: 5 cm de más en alto. Precio $2.076.254 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "abatible",
+      "automatico",
+      "botellero extraible",
+      "canasta lateral",
+      "cocina",
+      "condimentero",
+      "electrico",
+      "elevable",
+      "especiero",
+      "herrajes para cocina",
+      "interno 57 cm",
+      "interno 71 cm",
+      "kdj-90",
+      "modulo 60 cm",
+      "modulo 74 cm",
+      "motorizado",
+      "mueble aereo",
+      "mueble bajo",
+      "organizacion cocina",
+      "organizador",
+      "sistema elevable",
+      "tactil",
+      "vidrio templado"
+    ]
   },
   {
     "id": "prod-kdj-201",
@@ -2461,7 +3100,22 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Organizador de cubiertos en ABS para cajones de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Organizador de cubiertos en ABS para cajones de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Cubertero ABS plateado · Módulo 60 cm (57 cm int.) | Montezzi KDJ-201",
+    "seo_description": "Cubertero ABS plateado · Módulo 60 cm. También conocido como: Cubertero 60 cm. Módulo externo: 60 cm ancho (aglomerado 1.5 cm). Medida interna: 57 cm (Medida interna). Precio $33.110 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "bandeja cubiertos",
+      "cocina",
+      "cubertero",
+      "gaveta",
+      "herrajes para cocina",
+      "interno 57 cm",
+      "kdj-201",
+      "modulo 60 cm",
+      "organizacion cocina",
+      "organizador de cubiertos",
+      "plateado"
+    ]
   },
   {
     "id": "prod-kdj-202",
@@ -2530,7 +3184,22 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Organizador de cubiertos en ABS para cajones de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Organizador de cubiertos en ABS para cajones de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Cubertero ABS plateado · Módulo 70 cm (67 cm int.) | Montezzi KDJ-202",
+    "seo_description": "Cubertero ABS plateado · Módulo 70 cm. También conocido como: Cubertero 70 cm. Módulo externo: 70 cm ancho (aglomerado 1.5 cm). Medida interna: 67 cm (Medida interna). Precio $38.962 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "bandeja cubiertos",
+      "cocina",
+      "cubertero",
+      "gaveta",
+      "herrajes para cocina",
+      "interno 67 cm",
+      "kdj-202",
+      "modulo 70 cm",
+      "organizacion cocina",
+      "organizador de cubiertos",
+      "plateado"
+    ]
   },
   {
     "id": "prod-kdj-91",
@@ -2601,7 +3270,25 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Joyero extraíble revestido en cuero para organización de accesorios. Nota: La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Joyero extraíble revestido en cuero para organización de accesorios. Nota: La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Joyero extraíble con cierre suave · Módulo 60 cm · Variante 1 (57 cm ancho · 10 cm alto int.) | Montezzi KDJ-91",
+    "seo_description": "Joyero extraíble con cierre suave · Módulo 60 cm · Variante 1. También conocido como: Joyero Extraíble 60 cm. Módulo externo: 60 cm ancho · 13 cm alto (aglomerado 1.5 cm). Medida interna: 57 cm ancho · 10 cm alto (Medida interna). Tolerancia: 5 cm de más en alto. Precio $340.171 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "cierre suave",
+      "closet",
+      "gaveta joyero",
+      "herrajes para closet",
+      "interno 10 cm",
+      "interno 57 cm",
+      "joyero",
+      "kdj-91",
+      "modulo 13 cm",
+      "modulo 60 cm",
+      "organizacion closet",
+      "organizador joyas",
+      "revestido en cuero",
+      "vestier"
+    ]
   },
   {
     "id": "prod-kdj-92",
@@ -2672,7 +3359,25 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Joyero extraíble revestido en cuero para organización de accesorios. Nota: La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Joyero extraíble revestido en cuero para organización de accesorios. Nota: La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Joyero extraíble con cierre suave · Módulo 60 cm · Variante 2 (57 cm ancho · 10 cm alto int.) | Montezzi KDJ-92",
+    "seo_description": "Joyero extraíble con cierre suave · Módulo 60 cm · Variante 2. También conocido como: Joyero Extraíble 60 cm. Módulo externo: 60 cm ancho · 13 cm alto (aglomerado 1.5 cm). Medida interna: 57 cm ancho · 10 cm alto (Medida interna). Tolerancia: 5 cm de más en alto. Precio $349.438 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "cierre suave",
+      "closet",
+      "gaveta joyero",
+      "herrajes para closet",
+      "interno 10 cm",
+      "interno 57 cm",
+      "joyero",
+      "kdj-92",
+      "modulo 13 cm",
+      "modulo 60 cm",
+      "organizacion closet",
+      "organizador joyas",
+      "revestido en cuero",
+      "vestier"
+    ]
   },
   {
     "id": "prod-kdj-93",
@@ -2741,7 +3446,22 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Pantalonero de marco de aluminio para módulo de clóset. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Pantalonero de marco de aluminio para módulo de clóset. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Pantalonero extraíble con marco de aluminio · Módulo 60 cm (57 cm ancho int.) | Montezzi KDJ-93",
+    "seo_description": "Pantalonero extraíble con marco de aluminio · Módulo 60 cm. También conocido como: Pantalonero Extraíble. Módulo externo: 60 cm ancho (aglomerado 1.5 cm). Medida interna: 57 cm ancho (Medida interna). Precio $211.950 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "closet",
+      "extraible closet",
+      "gris",
+      "herrajes para closet",
+      "interno 57 cm",
+      "kdj-93",
+      "modulo 60 cm",
+      "organizacion closet",
+      "organizador pantalones",
+      "pantalonero",
+      "vestier"
+    ]
   },
   {
     "id": "prod-kdj-94",
@@ -2810,7 +3530,23 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Pantalonero lateral extraíble con amortiguación. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Pantalonero lateral extraíble con amortiguación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Pantalonero lateral derecho con cierre suave · Módulo 40 cm (37 cm ancho int.) | Montezzi KDJ-94",
+    "seo_description": "Pantalonero lateral derecho con cierre suave · Módulo 40 cm. También conocido como: Pantalonero Extraíble Lateral Izquierdo. Módulo externo: 40 cm ancho (aglomerado 1.5 cm). Medida interna: 37 cm ancho (Medida interna). Precio $175.770 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "cierre suave",
+      "closet",
+      "extraible closet",
+      "gris",
+      "herrajes para closet",
+      "interno 37 cm",
+      "kdj-94",
+      "modulo 40 cm",
+      "organizacion closet",
+      "organizador pantalones",
+      "pantalonero",
+      "vestier"
+    ]
   },
   {
     "id": "prod-kdj-95",
@@ -2879,7 +3615,23 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Pantalonero lateral extraíble con amortiguación. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Pantalonero lateral extraíble con amortiguación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Pantalonero lateral izquierdo con cierre suave · Módulo 40 cm (37 cm ancho int.) | Montezzi KDJ-95",
+    "seo_description": "Pantalonero lateral izquierdo con cierre suave · Módulo 40 cm. También conocido como: Pantalonero Extraíble Lateral Derecho. Módulo externo: 40 cm ancho (aglomerado 1.5 cm). Medida interna: 37 cm ancho (Medida interna). Precio $175.770 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "cierre suave",
+      "closet",
+      "extraible closet",
+      "gris",
+      "herrajes para closet",
+      "interno 37 cm",
+      "kdj-95",
+      "modulo 40 cm",
+      "organizacion closet",
+      "organizador pantalones",
+      "pantalonero",
+      "vestier"
+    ]
   },
   {
     "id": "prod-kdj-96",
@@ -2948,7 +3700,23 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Pantalonero superior con sistema amortiguado. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Pantalonero superior con sistema amortiguado. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Pantalonero superior con cierre suave · Módulo 80 cm (77 cm ancho int.) | Montezzi KDJ-96",
+    "seo_description": "Pantalonero superior con cierre suave · Módulo 80 cm. También conocido como: Pantalonero Doble Extraíble. Módulo externo: 80 cm ancho (aglomerado 1.5 cm). Medida interna: 77 cm ancho (Medida interna). Precio $225.112 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "cierre suave",
+      "closet",
+      "extraible closet",
+      "gris",
+      "herrajes para closet",
+      "interno 77 cm",
+      "kdj-96",
+      "modulo 80 cm",
+      "organizacion closet",
+      "organizador pantalones",
+      "pantalonero",
+      "vestier"
+    ]
   },
   {
     "id": "prod-kdj-97",
@@ -3018,7 +3786,29 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Elevador de ropa para aprovechar zonas altas del clóset. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Elevador de ropa para aprovechar zonas altas del clóset. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Elevador de ropa con doble cierre suave · Módulo 51-66 cm · Mocha (48-63 cm ancho · 85 cm alto int.) | Montezzi KDJ-97",
+    "seo_description": "Elevador de ropa con doble cierre suave · Módulo 51-66 cm · Mocha. También conocido como: Colgador de Ropa Elevable. Módulo externo: 51-66 cm ancho (aglomerado 1.5 cm). Medida interna: 48-63 cm ancho · 85 cm alto (Medida interna). Tolerancia: 5 cm de más en alto. Precio $181.960 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "abatible",
+      "cierre suave",
+      "closet",
+      "colgador de ropa",
+      "elevable",
+      "elevador de ropa",
+      "herrajes para closet",
+      "interno 48 cm",
+      "interno 63 cm",
+      "interno 85 cm",
+      "kdj-97",
+      "modulo 51 cm",
+      "modulo 66 cm",
+      "mueble aereo",
+      "organizacion closet",
+      "sistema elevable",
+      "tubo abatible closet",
+      "vestier"
+    ]
   },
   {
     "id": "prod-kdj-98",
@@ -3088,7 +3878,25 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Canasta extraíble de ratán para almacenamiento en clóset. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Canasta extraíble de ratán para almacenamiento en clóset. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Canasta extraíble de ratán · Módulo 60 cm · Gris oscuro (57 cm ancho · 21 cm alto int.) | Montezzi KDJ-98",
+    "seo_description": "Canasta extraíble de ratán · Módulo 60 cm · Gris oscuro. También conocido como: Canasta para Ropa Extraíble. Módulo externo: 60 cm ancho · 24 cm alto (aglomerado 1.5 cm). Medida interna: 57 cm ancho · 21 cm alto (Medida interna). Tolerancia: 10 cm de más en alto. Precio $346.574 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "canasta ropa",
+      "cesto ratan",
+      "cierre suave",
+      "closet",
+      "gris",
+      "herrajes para closet",
+      "interno 21 cm",
+      "interno 57 cm",
+      "kdj-98",
+      "modulo 24 cm",
+      "modulo 60 cm",
+      "organizacion closet",
+      "ropa sucia extraible",
+      "vestier"
+    ]
   },
   {
     "id": "prod-kdj-99",
@@ -3159,7 +3967,26 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Zapatero giratorio de doce niveles para organización vertical. Nota: El documento de origen registra la altura como \"H18575-1945\"; el dato presenta una inconsistencia tipográfica y debe confirmarse antes de fabricación o instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Zapatero giratorio de doce niveles para organización vertical. Nota: El documento de origen registra la altura como \"H18575-1945\"; el dato presenta una inconsistencia tipográfica y debe confirmarse antes de fabricación o instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Zapatero giratorio de 12 niveles · Módulo 76 cm (73 cm ancho · 186 cm alto int.) | Montezzi KDJ-99",
+    "seo_description": "Zapatero giratorio de 12 niveles · Módulo 76 cm. También conocido como: Zapatero Giratorio o Extraíble. Módulo externo: 76 cm ancho · 189 cm alto (aglomerado 1.5 cm). Medida interna: 73 cm ancho · 186 cm alto (Medida interna). Tolerancia: 15 cm de más en ancho. Precio $1.185.800 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "12 niveles",
+      "closet",
+      "giratorio 360",
+      "gris",
+      "herrajes para closet",
+      "interno 186 cm",
+      "interno 73 cm",
+      "kdj-99",
+      "modulo 189 cm",
+      "modulo 76 cm",
+      "organizacion closet",
+      "organizador zapatos",
+      "vestier",
+      "zapatero",
+      "zapatero giratorio"
+    ]
   },
   {
     "id": "prod-kdj-100",
@@ -3229,7 +4056,30 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Cajón con clave revestido en cuero · Módulo 60 cm · Gris (57 cm ancho · 16 cm alto int.) | Montezzi KDJ-100",
+    "seo_description": "Cajón con clave revestido en cuero · Módulo 60 cm · Gris. También conocido como: Joyero Gris con Clave o Huella. Módulo externo: 60 cm ancho · 19 cm alto (aglomerado 1.5 cm). Medida interna: 57 cm ancho · 16 cm alto (Medida interna). Tolerancia: 5 cm de más en alto. Precio $1.216.600 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "biometrico",
+      "caja fuerte oculta",
+      "closet",
+      "con clave",
+      "con huella",
+      "gaveta joyero",
+      "gris",
+      "herrajes para closet",
+      "interno 16 cm",
+      "interno 57 cm",
+      "joyero",
+      "kdj-100",
+      "modulo 19 cm",
+      "modulo 60 cm",
+      "organizacion closet",
+      "organizador joyas",
+      "revestido en cuero",
+      "seguridad",
+      "vestier"
+    ]
   },
   {
     "id": "prod-kdj-101",
@@ -3299,7 +4149,30 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": false,
     "returns_policy_badge": true,
-    "description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Cajón con clave revestido en cuero · Módulo 60 cm · Blanco (57 cm ancho · 16 cm alto int.) | Montezzi KDJ-101",
+    "seo_description": "Cajón con clave revestido en cuero · Módulo 60 cm · Blanco. También conocido como: Joyero con Clave y Huella. Módulo externo: 60 cm ancho · 19 cm alto (aglomerado 1.5 cm). Medida interna: 57 cm ancho · 16 cm alto (Medida interna). Tolerancia: 5 cm de más en alto. Precio $1.216.600 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "biometrico",
+      "blanco",
+      "caja fuerte oculta",
+      "closet",
+      "con clave",
+      "con huella",
+      "gaveta joyero",
+      "herrajes para closet",
+      "interno 16 cm",
+      "interno 57 cm",
+      "joyero",
+      "kdj-101",
+      "modulo 19 cm",
+      "modulo 60 cm",
+      "organizacion closet",
+      "organizador joyas",
+      "revestido en cuero",
+      "seguridad",
+      "vestier"
+    ]
   },
   {
     "id": "prod-kdj-102",
@@ -3369,7 +4242,30 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Cajón con clave revestido en cuero · Módulo 60 cm · Naranja (57 cm ancho · 16 cm alto int.) | Montezzi KDJ-102",
+    "seo_description": "Cajón con clave revestido en cuero · Módulo 60 cm · Naranja. También conocido como: Joyero Naranja con Clave y Huella. Módulo externo: 60 cm ancho · 19 cm alto (aglomerado 1.5 cm). Medida interna: 57 cm ancho · 16 cm alto (Medida interna). Tolerancia: 5 cm de más en alto. Precio $1.216.600 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "biometrico",
+      "caja fuerte oculta",
+      "closet",
+      "con clave",
+      "con huella",
+      "gaveta joyero",
+      "herrajes para closet",
+      "interno 16 cm",
+      "interno 57 cm",
+      "joyero",
+      "kdj-102",
+      "modulo 19 cm",
+      "modulo 60 cm",
+      "naranja",
+      "organizacion closet",
+      "organizador joyas",
+      "revestido en cuero",
+      "seguridad",
+      "vestier"
+    ]
   },
   {
     "id": "prod-kdj-103",
@@ -3440,7 +4336,32 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "wholesale_min_qty": 3,
     "fast_shipping_badge": true,
     "returns_policy_badge": true,
-    "description": "Cajón con clave y mecanismo para relojes, dispuesto en dos niveles. Nota: KDJ-103 confirmado por Daniel. Altura del conjunto: 40.1 cm según la importación. Módulo de medida externa para muebles en aglomerado de 1.5 cm."
+    "description": "Cajón con clave y mecanismo para relojes, dispuesto en dos niveles. Nota: KDJ-103 confirmado por Daniel. Altura del conjunto: 40.1 cm según la importación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+    "seo_title": "Cajón con clave y mecanismo para relojes · Módulo 80 cm · 2 niveles, gris (77 cm ancho · 41 cm alto int.) | Montezzi KDJ-103",
+    "seo_description": "Cajón con clave y mecanismo para relojes · Módulo 80 cm · 2 niveles, gris. También conocido como: Relojero y Joyero con Clave y Huella. Módulo externo: 80 cm ancho · 44 cm alto (aglomerado 1.5 cm). Medida interna: 77 cm ancho · 41 cm alto (Medida interna). Tolerancia: 5 cm de más en alto. Precio $4.737.040 COP. Garantía de 2 meses y envío a toda Colombia.",
+    "tags": [
+      "biometrico",
+      "caja fuerte oculta",
+      "closet",
+      "con clave",
+      "con huella",
+      "estuche relojes",
+      "gaveta joyero",
+      "gris",
+      "herrajes para closet",
+      "interno 41 cm",
+      "interno 77 cm",
+      "joyero",
+      "kdj-103",
+      "modulo 44 cm",
+      "modulo 80 cm",
+      "organizacion closet",
+      "organizador joyas",
+      "relojero",
+      "relojero automatico",
+      "seguridad",
+      "vestier"
+    ]
   }
 ];
 

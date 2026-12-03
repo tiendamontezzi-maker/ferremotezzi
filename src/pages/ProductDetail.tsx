@@ -8,6 +8,7 @@ import { PreInstallationNotice } from '../components/ui/PreInstallationNotice';
 import { ProductCard } from '../components/catalog/ProductCard';
 import { GoldenDivider } from '../components/ui/GoldenDivider';
 import { OfficialWhatsAppIcon, buildWhatsAppUrl, WHATSAPP_NUMBER_DISPLAY } from '../components/ui/WhatsAppButton';
+import { applyProductSeo, resetDefaultSeo } from '../lib/seo';
 import { ShoppingBag, Plus, Minus, Check, ArrowLeft, Truck, ShieldCheck, Compass, Star, MessageSquare, Send, ChevronLeft, ChevronRight } from 'lucide-react';
 
 export const ProductDetail: React.FC = () => {
@@ -40,7 +41,11 @@ export const ProductDetail: React.FC = () => {
     if (product) {
       setSelectedImage(product.image_url);
       setQuantity(1);
+      applyProductSeo(product);
     }
+    return () => {
+      resetDefaultSeo();
+    };
   }, [product]);
 
   if (!product) {

@@ -66,6 +66,9 @@ export interface Product {
   short_description: string;
   full_description?: string;
   description?: string;
+  seo_title?: string;
+  seo_description?: string;
+  tags?: string[];
   technical_specs: TechnicalSpecs;
   benefits?: ProductBenefit[];
   price: number; // in COP (Colombian Pesos)

@@ -85,6 +85,9 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
               short_description: official?.short_description || p.short_description,
               full_description: official?.full_description || p.full_description,
               description: official?.description || p.description,
+              seo_title: official?.seo_title || p.seo_title,
+              seo_description: official?.seo_description || p.seo_description,
+              tags: official?.tags || p.tags,
               benefits: official?.benefits || p.benefits,
               warranty: '2 meses por defectos de fabricación',
               technical_specs: {
@@ -279,6 +282,9 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
               short_description: official?.short_description || p.short_description,
               full_description: official?.full_description || p.full_description,
               description: official?.description || p.description,
+              seo_title: official?.seo_title || p.seo_title,
+              seo_description: official?.seo_description || p.seo_description,
+              tags: official?.tags || p.tags,
               benefits: official?.benefits || p.benefits,
               warranty: '2 meses por defectos de fabricación',
               technical_specs: {
@@ -351,10 +357,11 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
         const matchCode = normalizeText(p.code).includes(q);
         const matchName = normalizeText(p.name).includes(q);
         const matchAlias = normalizeText(p.technical_specs?.alias_busqueda || '').includes(q);
+        const matchTags = (p.tags || []).some(t => normalizeText(t).includes(q));
         const matchCat = normalizeText(p.category_name || '').includes(q);
         const matchDesc = normalizeText(p.short_description || '').includes(q);
         const matchMaterial = normalizeText(p.technical_specs?.material || '').includes(q);
-        if (!matchCode && !matchName && !matchAlias && !matchCat && !matchDesc && !matchMaterial) {
+        if (!matchCode && !matchName && !matchAlias && !matchTags && !matchCat && !matchDesc && !matchMaterial) {
           return false;
         }
       }
