@@ -78,29 +78,30 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
         const parsed = JSON.parse(saved);
         if (Array.isArray(parsed) && parsed.length >= 45 && parsed[0]?.technical_specs?.ref_fabricante) {
           return parsed.map((p: Product) => {
+            // La base de datos es la fuente de verdad (la edita el panel y Zuhuy); la lista fija solo completa lo que falte
             const official = OFFICIAL_PRODUCTS.find(op => op.code === p.code || op.id === p.id);
             return {
               ...p,
-              name: official?.name || p.name,
-              short_description: official?.short_description || p.short_description,
-              full_description: official?.full_description || p.full_description,
-              description: official?.description || p.description,
-              seo_title: official?.seo_title || p.seo_title,
-              seo_description: official?.seo_description || p.seo_description,
-              tags: official?.tags || p.tags,
-              benefits: official?.benefits || p.benefits,
-              warranty: '2 meses por defectos de fabricación',
+              name: p.name || official?.name,
+              short_description: p.short_description || official?.short_description,
+              full_description: p.full_description || official?.full_description,
+              description: p.description || official?.description,
+              seo_title: p.seo_title || official?.seo_title,
+              seo_description: p.seo_description || official?.seo_description,
+              tags: p.tags || official?.tags,
+              benefits: p.benefits || official?.benefits,
+              warranty: p.warranty || '2 meses por defectos de fabricación',
               technical_specs: {
                 ...p.technical_specs,
-                modulo: official?.technical_specs?.modulo || p.technical_specs?.modulo,
-                ancho_modulo: official?.technical_specs?.ancho_modulo || p.technical_specs?.ancho_modulo,
-                modulo_interno: official?.technical_specs?.modulo_interno || p.technical_specs?.modulo_interno,
-                tolerancia: official?.technical_specs?.tolerancia || p.technical_specs?.tolerancia,
-                alias_busqueda: official?.technical_specs?.alias_busqueda || p.technical_specs?.alias_busqueda,
-                dimensiones: official?.technical_specs?.dimensiones || p.technical_specs?.dimensiones,
-                garantia: '2 meses por defectos de fabricación'
+                modulo: p.technical_specs?.modulo || official?.technical_specs?.modulo,
+                ancho_modulo: p.technical_specs?.ancho_modulo || official?.technical_specs?.ancho_modulo,
+                modulo_interno: p.technical_specs?.modulo_interno || official?.technical_specs?.modulo_interno,
+                tolerancia: p.technical_specs?.tolerancia || official?.technical_specs?.tolerancia,
+                alias_busqueda: p.technical_specs?.alias_busqueda || official?.technical_specs?.alias_busqueda,
+                dimensiones: p.technical_specs?.dimensiones || official?.technical_specs?.dimensiones,
+                garantia: p.technical_specs?.garantia || p.warranty || '2 meses por defectos de fabricación'
               }
-            };
+            } as Product;
           });
         }
       } catch (e) {
@@ -275,29 +276,30 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
         // React 18 automatically batches all state updates in a single render pass
         if (prodRes.data && prodRes.data.length > 0 && !prodRes.error) {
           const normalized = (prodRes.data as Product[]).map(p => {
+            // La base de datos es la fuente de verdad (la edita el panel y Zuhuy); la lista fija solo completa lo que falte
             const official = OFFICIAL_PRODUCTS.find(op => op.code === p.code || op.id === p.id);
             return {
               ...p,
-              name: official?.name || p.name,
-              short_description: official?.short_description || p.short_description,
-              full_description: official?.full_description || p.full_description,
-              description: official?.description || p.description,
-              seo_title: official?.seo_title || p.seo_title,
-              seo_description: official?.seo_description || p.seo_description,
-              tags: official?.tags || p.tags,
-              benefits: official?.benefits || p.benefits,
-              warranty: '2 meses por defectos de fabricación',
+              name: p.name || official?.name,
+              short_description: p.short_description || official?.short_description,
+              full_description: p.full_description || official?.full_description,
+              description: p.description || official?.description,
+              seo_title: p.seo_title || official?.seo_title,
+              seo_description: p.seo_description || official?.seo_description,
+              tags: p.tags || official?.tags,
+              benefits: p.benefits || official?.benefits,
+              warranty: p.warranty || '2 meses por defectos de fabricación',
               technical_specs: {
                 ...p.technical_specs,
-                modulo: official?.technical_specs?.modulo || p.technical_specs?.modulo,
-                ancho_modulo: official?.technical_specs?.ancho_modulo || p.technical_specs?.ancho_modulo,
-                modulo_interno: official?.technical_specs?.modulo_interno || p.technical_specs?.modulo_interno,
-                tolerancia: official?.technical_specs?.tolerancia || p.technical_specs?.tolerancia,
-                alias_busqueda: official?.technical_specs?.alias_busqueda || p.technical_specs?.alias_busqueda,
-                dimensiones: official?.technical_specs?.dimensiones || p.technical_specs?.dimensiones,
-                garantia: '2 meses por defectos de fabricación'
+                modulo: p.technical_specs?.modulo || official?.technical_specs?.modulo,
+                ancho_modulo: p.technical_specs?.ancho_modulo || official?.technical_specs?.ancho_modulo,
+                modulo_interno: p.technical_specs?.modulo_interno || official?.technical_specs?.modulo_interno,
+                tolerancia: p.technical_specs?.tolerancia || official?.technical_specs?.tolerancia,
+                alias_busqueda: p.technical_specs?.alias_busqueda || official?.technical_specs?.alias_busqueda,
+                dimensiones: p.technical_specs?.dimensiones || official?.technical_specs?.dimensiones,
+                garantia: p.technical_specs?.garantia || p.warranty || '2 meses por defectos de fabricación'
               }
-            };
+            } as Product;
           });
           setProducts(normalized);
         }
