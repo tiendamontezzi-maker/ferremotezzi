@@ -37,7 +37,9 @@ export const TechnicalTable: React.FC<TechnicalTableProps> = ({
 }) => {
   const rawModuloClean = specs.modulo ? specs.modulo.split('(')[0].trim() : '';
   const internalModuloValue = specs.modulo_interno
-    ? (specs.modulo_interno.includes('(Medida interna)') ? specs.modulo_interno : `${specs.modulo_interno} (Medida interna)`)
+    ? (specs.modulo_interno.includes('(Medida interna)') || specs.modulo_interno.toLowerCase().includes('puerta')
+        ? specs.modulo_interno
+        : `${specs.modulo_interno} (Medida interna)`)
     : calculateInternalModule(rawModuloClean)
       ? `${calculateInternalModule(rawModuloClean)} (Medida interna)`
       : null;
@@ -53,6 +55,9 @@ export const TechnicalTable: React.FC<TechnicalTableProps> = ({
           label: 'MÓDULO COMPATIBLE',
           value: `${rawModuloClean} (Medida externa · Aglomerado 1.5 cm)`
         }
+      : null,
+    specs.tolerancia
+      ? { label: 'RANGO DE TOLERANCIA ESTÉTICA', value: specs.tolerancia }
       : null,
     { label: 'DIMENSIONES', value: specs.dimensiones },
     { label: 'MATERIALES', value: specs.material },

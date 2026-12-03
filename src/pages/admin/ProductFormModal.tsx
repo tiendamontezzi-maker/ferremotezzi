@@ -34,6 +34,8 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
   const [imageUrl, setImageUrl] = useState('');
   const [galleryUrls, setGalleryUrls] = useState<string[]>([]);
   const [modulo, setModulo] = useState('60 cm');
+  const [moduloInterno, setModuloInterno] = useState('57 cm (Medida interna)');
+  const [tolerancia, setTolerancia] = useState('5 cm de más en ancho');
   const [dimensiones, setDimensiones] = useState('56.4 × 45 × 20 cm');
   const [material, setMaterial] = useState('Acero al carbono + base antideslizante + MDF; estructura en hierro');
   const [acabado, setAcabado] = useState('Estructura con pintura electrostática');
@@ -69,6 +71,8 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
           : [];
       setGalleryUrls(initialGallery);
       setModulo(productToEdit.technical_specs?.modulo || '');
+      setModuloInterno(productToEdit.technical_specs?.modulo_interno || '');
+      setTolerancia(productToEdit.technical_specs?.tolerancia || '');
       setDimensiones(productToEdit.technical_specs?.dimensiones || '');
       setMaterial(productToEdit.technical_specs?.material || '');
       setAcabado(productToEdit.technical_specs?.acabado || '');
@@ -147,7 +151,10 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
         ref_fabricante: refFabricante || code,
         aplicacion: aplicacionLabel,
         modulo,
-        modulo_interno: calculateInternalModule(modulo) ? `${calculateInternalModule(modulo)} (Medida interna)` : undefined,
+        modulo_interno: moduloInterno.trim()
+          ? moduloInterno.trim()
+          : (calculateInternalModule(modulo) ? `${calculateInternalModule(modulo)} (Medida interna)` : undefined),
+        ...(tolerancia.trim() ? { tolerancia: tolerancia.trim() } : {}),
         dimensiones,
         material,
         acabado,
@@ -465,12 +472,34 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
             </h4>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div className="space-y-1.5">
-                <label className="text-[#52525B] font-semibold">Módulo Compatible</label>
+                <label className="text-[#52525B] font-semibold">Módulo Compatible (Externo)</label>
                 <input
                   type="text"
                   value={modulo}
                   onChange={(e) => setModulo(e.target.value)}
-                  placeholder="Ej: 20 cm, 60 cm, 80-90 cm"
+                  placeholder="Ej: 20 cm, 60 cm ancho · 60 cm alto"
+                  className="w-full bg-[#F4F4F5] border border-transparent focus:border-black/20 focus:bg-white px-3.5 py-2.5 text-[#18181B] focus:outline-none rounded-xl transition-all"
+                />
+              </div>
+
+              <div className="space-y-1.5">
+                <label className="text-[#52525B] font-semibold">Medida Interna / Puerta</label>
+                <input
+                  type="text"
+                  value={moduloInterno}
+                  onChange={(e) => setModuloInterno(e.target.value)}
+                  placeholder="Ej: 57 cm (Medida interna)"
+                  className="w-full bg-[#F4F4F5] border border-transparent focus:border-black/20 focus:bg-white px-3.5 py-2.5 text-[#18181B] focus:outline-none rounded-xl transition-all"
+                />
+              </div>
+
+              <div className="space-y-1.5">
+                <label className="text-[#52525B] font-semibold">Tolerancia Estética</label>
+                <input
+                  type="text"
+                  value={tolerancia}
+                  onChange={(e) => setTolerancia(e.target.value)}
+                  placeholder="Ej: 5 cm de más en ancho / Al límite de medida"
                   className="w-full bg-[#F4F4F5] border border-transparent focus:border-black/20 focus:bg-white px-3.5 py-2.5 text-[#18181B] focus:outline-none rounded-xl transition-all"
                 />
               </div>

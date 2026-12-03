@@ -108,7 +108,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "17 cm (Medida interna)"
+      "modulo_interno": "17 cm (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -176,7 +177,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "27 cm (Medida interna)"
+      "modulo_interno": "27 cm (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -244,7 +246,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "17 cm (Medida interna)"
+      "modulo_interno": "17 cm (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -312,7 +315,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "32 cm (Medida interna)"
+      "modulo_interno": "32 cm (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -380,7 +384,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "12 cm (Medida interna)"
+      "modulo_interno": "12 cm (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -448,7 +453,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Corredera de balineras con cierre suave",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "12 cm (Medida interna)"
+      "modulo_interno": "12 cm (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -516,7 +522,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Corredera de balineras con cierre suave",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "12 cm (Medida interna)"
+      "modulo_interno": "12 cm (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -584,7 +591,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Correderas ocultas con amortiguación",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "27 cm (Medida interna)"
+      "modulo_interno": "27 cm (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -644,7 +652,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04PR-456",
       "aplicacion": "Cocina",
-      "modulo": "45 cm",
+      "modulo": "45 cm ancho · 190-220 cm alto",
       "dimensiones": "39.1 × 51.2 × (192-222) cm",
       "material": "Canastas de alambre redondo en hierro; estructura en hierro",
       "acabado": "Canastas cromadas; estructura con pintura electrostática",
@@ -652,7 +660,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "42 cm (Medida interna)"
+      "modulo_interno": "42 cm ancho · 217 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -712,7 +721,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04PB-456",
       "aplicacion": "Cocina",
-      "modulo": "45 cm",
+      "modulo": "45 cm ancho · 190-220 cm alto",
       "dimensiones": "39.1 × 51.2 × (192-222) cm",
       "material": "Acero al carbono + base antideslizante + MDF; estructura en hierro",
       "acabado": "Estructura con pintura electrostática",
@@ -720,7 +729,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "42 cm (Medida interna)"
+      "modulo_interno": "42 cm ancho · 217 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -780,7 +790,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04PG-456",
       "aplicacion": "Cocina",
-      "modulo": "45 cm",
+      "modulo": "45 cm ancho · 190-220 cm alto",
       "dimensiones": "39.1 × 51.2 × (192-222) cm",
       "material": "Vidrio templado + aluminio + base en acero inoxidable 201 + MDF; estructura en hierro",
       "acabado": "Estructura con pintura electrostática",
@@ -788,7 +798,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "42 cm (Medida interna)"
+      "modulo_interno": "42 cm ancho · 217 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -848,7 +859,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04TG-206",
       "aplicacion": "Cocina",
-      "modulo": "20 cm",
+      "modulo": "20 cm ancho · 190-220 cm alto",
       "dimensiones": "14 × 48.5 × (180-210) cm",
       "material": "Vidrio templado + aluminio + base antideslizante + MDF; estructura en hierro",
       "acabado": "Estructura con pintura electrostática",
@@ -856,7 +867,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "17 cm (Medida interna)"
+      "modulo_interno": "17 cm ancho · 217 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -916,7 +928,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04PR-206",
       "aplicacion": "Cocina",
-      "modulo": "20 cm",
+      "modulo": "20 cm ancho · 190-220 cm alto",
       "dimensiones": "14 × 48.5 × (180-210) cm",
       "material": "Canastas de alambre redondo en hierro; estructura en hierro",
       "acabado": "Canastas cromadas; estructura con pintura electrostática",
@@ -924,7 +936,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "17 cm (Medida interna)"
+      "modulo_interno": "17 cm ancho · 217 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -984,7 +997,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04TB-306",
       "aplicacion": "Cocina",
-      "modulo": "30 cm",
+      "modulo": "30 cm ancho · 190-220 cm alto",
       "dimensiones": "24 × 48.5 × (180-210) cm",
       "material": "Acero al carbono + base antideslizante + MDF; estructura en hierro",
       "acabado": "Estructura con pintura electrostática",
@@ -992,7 +1005,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble vertical",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "27 cm (Medida interna)"
+      "modulo_interno": "27 cm ancho · 217 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -1052,7 +1066,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04UG",
       "aplicacion": "Cocina",
-      "modulo": "80-90 cm",
+      "modulo": "80-90 cm ancho",
       "dimensiones": "64.8 × 46.2 × 58.5 cm",
       "material": "Vidrio templado + aluminio + base en acero inoxidable 201 + MDF; estructura en hierro",
       "acabado": "Estructura con pintura electrostática",
@@ -1060,7 +1074,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble para esquina",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "77-87 cm (Medida interna)"
+      "modulo_interno": "40 cm ancho de la puerta donde se extrae el herraje",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -1120,7 +1135,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04UR",
       "aplicacion": "Cocina",
-      "modulo": "80-90 cm",
+      "modulo": "80-90 cm ancho",
       "dimensiones": "64.8 × 46.2 × 58.5 cm",
       "material": "Canasta en hierro; estructura en hierro",
       "acabado": "Canasta cromada; estructura con pintura electrostática",
@@ -1128,7 +1143,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble para esquina",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "77-87 cm (Medida interna)"
+      "modulo_interno": "41 cm ancho de la puerta donde se extrae el herraje",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -1188,7 +1204,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04UB",
       "aplicacion": "Cocina",
-      "modulo": "80-90 cm",
+      "modulo": "80-90 cm ancho",
       "dimensiones": "64.8 × 46.2 × 58.5 cm",
       "material": "Acero al carbono + base antideslizante + MDF; estructura en hierro",
       "acabado": "Estructura con pintura electrostática",
@@ -1196,7 +1212,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble para esquina",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "77-87 cm (Medida interna)"
+      "modulo_interno": "42 cm ancho de la puerta donde se extrae el herraje",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -1256,7 +1273,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04MB",
       "aplicacion": "Cocina",
-      "modulo": "90-100 cm",
+      "modulo": "91-100 cm ancho",
       "dimensiones": "76 × 50 × 53 cm",
       "material": "Acero al carbono + base antideslizante + MDF; estructura en hierro",
       "acabado": "Estructura con pintura electrostática",
@@ -1264,7 +1281,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble/giratorio para esquina",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "87-97 cm (Medida interna)"
+      "modulo_interno": "38 cm ancho de la puerta donde se extrae el herraje"
     },
     "benefits": [
       {
@@ -1324,7 +1341,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "FS502601/FS502602",
       "aplicacion": "Cocina",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho",
       "dimensiones": "56.4 × 42.5 × 16.5 cm",
       "material": "Acero inoxidable 201",
       "acabado": "Pulido",
@@ -1332,7 +1349,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Canastas extraíbles",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm ancho (Medida interna)"
     },
     "benefits": [
       {
@@ -1392,7 +1409,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "FS502701/FS502702",
       "aplicacion": "Cocina",
-      "modulo": "70 cm",
+      "modulo": "70 cm ancho",
       "dimensiones": "66.4 × 42.5 × 16.5 cm",
       "material": "Acero inoxidable 201",
       "acabado": "Pulido",
@@ -1400,7 +1417,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Canastas extraíbles",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "67 cm (Medida interna)"
+      "modulo_interno": "67 cm ancho (Medida interna)"
     },
     "benefits": [
       {
@@ -1460,7 +1477,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "FS502801/FS502802",
       "aplicacion": "Cocina",
-      "modulo": "80 cm",
+      "modulo": "80 cm ancho",
       "dimensiones": "76.4 × 42.5 × 16.5 cm",
       "material": "Acero inoxidable 201",
       "acabado": "Pulido",
@@ -1468,7 +1485,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Canastas extraíbles",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "77 cm (Medida interna)"
+      "modulo_interno": "77 cm ancho (Medida interna)"
     },
     "benefits": [
       {
@@ -1528,7 +1545,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "06DD-220W",
       "aplicacion": "Cocina",
-      "modulo": "40 cm",
+      "modulo": "40 cm ancho",
       "dimensiones": "33.5 × 50 × 47 cm",
       "material": "ABS",
       "acabado": "No especificado",
@@ -1536,7 +1553,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Corredera de balineras con cierre suave",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "37 cm (Medida interna)"
+      "modulo_interno": "37 cm ancho (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -1596,7 +1614,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "06DD-1020",
       "aplicacion": "Cocina",
-      "modulo": "30 cm",
+      "modulo": "30 cm ancho",
       "dimensiones": "26.3 × 49 × 42.4 cm",
       "material": "ABS + hierro",
       "acabado": "Gris",
@@ -1604,7 +1622,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble; tipo de corredera no especificado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "27 cm (Medida interna)"
+      "modulo_interno": "27 cm ancho (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -1664,7 +1683,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "06DD-220",
       "aplicacion": "Cocina",
-      "modulo": "40 cm",
+      "modulo": "40 cm ancho",
       "dimensiones": "34.2 × 49 × 42.4 cm",
       "material": "ABS + hierro",
       "acabado": "Gris",
@@ -1672,7 +1691,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble; tipo de corredera no especificado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "37 cm (Medida interna)"
+      "modulo_interno": "37 cm ancho (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -1732,7 +1752,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "SWG1-430",
       "aplicacion": "Cocina",
-      "modulo": "40 cm",
+      "modulo": "40 cm ancho",
       "dimensiones": "36.5 × 28.9 × 37 cm",
       "material": "Plástico + acero inoxidable SUS304",
       "acabado": "Acero inoxidable pulido",
@@ -1740,7 +1760,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "37 cm (Medida interna)"
+      "modulo_interno": "37 cm ancho (Medida interna)",
+      "tolerancia": "5 cm de más en ancho"
     },
     "benefits": [
       {
@@ -1800,7 +1821,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04LG-600",
       "aplicacion": "Cocina",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho · 60 cm alto",
       "dimensiones": "56.4 × 26 × 54.2 cm",
       "material": "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro",
       "acabado": "Estructura con pintura electrostática",
@@ -1808,7 +1829,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm ancho (Medida interna)",
+      "tolerancia": "Al límite de medida"
     },
     "benefits": [
       {
@@ -1868,7 +1890,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04LG-700",
       "aplicacion": "Cocina",
-      "modulo": "70 cm",
+      "modulo": "70 cm ancho · 60 cm alto",
       "dimensiones": "66.4 × 26 × 54.2 cm",
       "material": "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro",
       "acabado": "Estructura con pintura electrostática",
@@ -1876,7 +1898,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "67 cm (Medida interna)"
+      "modulo_interno": "67 cm ancho (Medida interna)",
+      "tolerancia": "Al límite de medida"
     },
     "benefits": [
       {
@@ -1936,7 +1959,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04LG-800",
       "aplicacion": "Cocina",
-      "modulo": "80 cm",
+      "modulo": "80 cm ancho · 60 cm alto",
       "dimensiones": "76.4 × 26 × 54.2 cm",
       "material": "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro",
       "acabado": "Estructura con pintura electrostática",
@@ -1944,7 +1967,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "77 cm (Medida interna)"
+      "modulo_interno": "77 cm ancho (Medida interna)",
+      "tolerancia": "Al límite de medida"
     },
     "benefits": [
       {
@@ -2004,7 +2028,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04L3-600",
       "aplicacion": "Cocina",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho · 60 cm alto",
       "dimensiones": "56.4 × 26 × 54.2 cm",
       "material": "Canasta en acero inoxidable 304; estructura en hierro",
       "acabado": "Estructura gris con pintura electrostática",
@@ -2012,7 +2036,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm ancho (Medida interna)",
+      "tolerancia": "Al límite de medida"
     },
     "benefits": [
       {
@@ -2072,7 +2097,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04L3-700",
       "aplicacion": "Cocina",
-      "modulo": "70 cm",
+      "modulo": "70 cm ancho · 60 cm alto",
       "dimensiones": "66.4 × 26 × 54.2 cm",
       "material": "Canasta en acero inoxidable 304; estructura en hierro",
       "acabado": "Estructura gris con pintura electrostática",
@@ -2080,7 +2105,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "67 cm (Medida interna)"
+      "modulo_interno": "67 cm ancho (Medida interna)",
+      "tolerancia": "Al límite de medida"
     },
     "benefits": [
       {
@@ -2140,7 +2166,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04L3-800",
       "aplicacion": "Cocina",
-      "modulo": "80 cm",
+      "modulo": "80 cm ancho · 60 cm alto",
       "dimensiones": "76.4 × 26 × 54.2 cm",
       "material": "Canasta en acero inoxidable 304; estructura en hierro",
       "acabado": "Estructura gris con pintura electrostática",
@@ -2148,7 +2174,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema mecánico elevable",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "77 cm (Medida interna)"
+      "modulo_interno": "77 cm ancho (Medida interna)",
+      "tolerancia": "Al límite de medida"
     },
     "benefits": [
       {
@@ -2208,7 +2235,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04EF-700",
       "aplicacion": "Cocina",
-      "modulo": "70 cm",
+      "modulo": "70 cm ancho · 74 cm alto",
       "dimensiones": "70 × 25.6 × 70 cm",
       "material": "Acero plano 304 con tratamiento por electrólisis; laterales en hierro",
       "acabado": "Laterales con pintura electrostática",
@@ -2216,7 +2243,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Control táctil; elevación y descenso motorizados; sin control por voz",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "67 cm (Medida interna)"
+      "modulo_interno": "67 cm ancho · 71 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en alto"
     },
     "benefits": [
       {
@@ -2276,7 +2304,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "04EG-600",
       "aplicacion": "Cocina",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho · 74 cm alto",
       "dimensiones": "60 × 25.6 × 70 cm",
       "material": "Vidrio templado + aluminio; laterales en hierro",
       "acabado": "Laterales con pintura electrostática",
@@ -2284,7 +2312,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Control táctil; elevación y descenso motorizados; sin control por voz",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm ancho · 71 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en alto"
     },
     "benefits": [
       {
@@ -2344,7 +2373,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "K-600",
       "aplicacion": "Cocina",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho",
       "dimensiones": "53.5 × 48.5 × 6 cm",
       "material": "ABS",
       "acabado": "Plateado; superficie con liner",
@@ -2412,7 +2441,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "K-700",
       "aplicacion": "Cocina",
-      "modulo": "70 cm",
+      "modulo": "70 cm ancho",
       "dimensiones": "63.5 × 48.5 × 6 cm",
       "material": "ABS",
       "acabado": "Plateado; superficie con liner",
@@ -2480,7 +2509,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "YD-04D-JB600",
       "aplicacion": "Clóset",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho · 13 cm alto",
       "dimensiones": "(51-61.4) × 45 × 8 cm",
       "material": "Aluminio + cuero",
       "acabado": "Acabados de familia informados: Serenity Blue / Mocha",
@@ -2489,7 +2518,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_tecnica": "La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm ancho · 10 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en alto"
     },
     "benefits": [
       {
@@ -2549,7 +2579,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "YD-04D-JB600",
       "aplicacion": "Clóset",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho · 13 cm alto",
       "dimensiones": "(51-61.4) × 45 × 8 cm",
       "material": "Aluminio + cuero",
       "acabado": "Acabados de familia informados: Serenity Blue / Mocha",
@@ -2558,7 +2588,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_tecnica": "La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm ancho · 10 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en alto"
     },
     "benefits": [
       {
@@ -2618,7 +2649,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "YD-01-TR600",
       "aplicacion": "Clóset",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho",
       "dimensiones": "(51-61.4) × 45 × 6 cm",
       "material": "Marco de aluminio",
       "acabado": "Gris oscuro / Mocha",
@@ -2626,7 +2657,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm ancho (Medida interna)"
     },
     "benefits": [
       {
@@ -2686,7 +2717,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "YL-12B-R",
       "aplicacion": "Clóset",
-      "modulo": "40 cm",
+      "modulo": "40 cm ancho",
       "dimensiones": "36 × 45 × 12 cm",
       "material": "Aluminio + hierro",
       "acabado": "Gris oscuro",
@@ -2694,7 +2725,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble amortiguado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "37 cm (Medida interna)"
+      "modulo_interno": "37 cm ancho (Medida interna)"
     },
     "benefits": [
       {
@@ -2754,7 +2785,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "YL-12B-L",
       "aplicacion": "Clóset",
-      "modulo": "40 cm",
+      "modulo": "40 cm ancho",
       "dimensiones": "36 × 45 × 12 cm",
       "material": "Aluminio + hierro",
       "acabado": "Gris oscuro",
@@ -2762,7 +2793,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble amortiguado",
       "nota_imagen": "Imagen de referencia de la familia. Verificar variante/medida indicada en ficha.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "37 cm (Medida interna)"
+      "modulo_interno": "37 cm ancho (Medida interna)"
     },
     "benefits": [
       {
@@ -2822,7 +2853,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "YL-10",
       "aplicacion": "Clóset",
-      "modulo": "80 cm",
+      "modulo": "80 cm ancho",
       "dimensiones": "66 × 45 × 12 cm",
       "material": "Aluminio + hierro",
       "acabado": "Gris oscuro",
@@ -2830,7 +2861,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema extraíble amortiguado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "77 cm (Medida interna)"
+      "modulo_interno": "77 cm ancho (Medida interna)"
     },
     "benefits": [
       {
@@ -2890,7 +2921,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "YG-05-LCH550",
       "aplicacion": "Clóset",
-      "modulo": "51-66 cm",
+      "modulo": "51-66 cm ancho",
       "dimensiones": "45-60 cm",
       "material": "Aluminio + plástico",
       "acabado": "Mocha",
@@ -2898,7 +2929,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Doble cierre suave",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "48-63 cm (Medida interna)"
+      "modulo_interno": "48-63 cm ancho · 85 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en alto"
     },
     "benefits": [
       {
@@ -2958,7 +2990,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "XYH-06-RB600",
       "aplicacion": "Clóset",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho · 24 cm alto",
       "dimensiones": "56.4 × 45 × 20 cm",
       "material": "Aluminio + ratán",
       "acabado": "Gris oscuro",
@@ -2966,7 +2998,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema amortiguado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm ancho · 21 cm alto (Medida interna)",
+      "tolerancia": "10 cm de más en alto"
     },
     "benefits": [
       {
@@ -3026,7 +3059,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "YK-02-RSR12",
       "aplicacion": "Clóset",
-      "modulo": "76 cm",
+      "modulo": "76 cm ancho · 189 cm alto",
       "dimensiones": "68 × 34 × H 185.7 - 194.5 cm (altura por confirmar)",
       "material": "Hierro + MDF",
       "acabado": "Gris hierro",
@@ -3035,7 +3068,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_tecnica": "El documento de origen registra la altura como \"H18575-1945\"; el dato presenta una inconsistencia tipográfica y debe confirmarse antes de fabricación o instalación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "73 cm (Medida interna)"
+      "modulo_interno": "73 cm ancho · 186 cm alto (Medida interna)",
+      "tolerancia": "15 cm de más en ancho"
     },
     "benefits": [
       {
@@ -3095,7 +3129,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "07DL-600",
       "aplicacion": "Clóset",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho · 19 cm alto",
       "dimensiones": "56.4 × 40.2 × 15.2 cm",
       "material": "Cuero",
       "acabado": "Gris",
@@ -3103,7 +3137,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm ancho · 16 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en alto"
     },
     "benefits": [
       {
@@ -3163,7 +3198,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "07DL-600",
       "aplicacion": "Clóset",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho · 19 cm alto",
       "dimensiones": "56.4 × 40.2 × 15.2 cm",
       "material": "Cuero",
       "acabado": "Blanco",
@@ -3171,7 +3206,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm ancho · 16 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en alto"
     },
     "benefits": [
       {
@@ -3231,7 +3267,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "07DL-600",
       "aplicacion": "Clóset",
-      "modulo": "60 cm",
+      "modulo": "60 cm ancho · 19 cm alto",
       "dimensiones": "56.4 × 40.2 × 15.2 cm",
       "material": "Cuero",
       "acabado": "Naranja",
@@ -3239,7 +3275,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "57 cm (Medida interna)"
+      "modulo_interno": "57 cm ancho · 16 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en alto"
     },
     "benefits": [
       {
@@ -3299,7 +3336,7 @@ export const OFFICIAL_PRODUCTS: Product[] = [
     "technical_specs": {
       "ref_fabricante": "07WW-803",
       "aplicacion": "Clóset",
-      "modulo": "80 cm",
+      "modulo": "80 cm ancho · 44 cm alto",
       "dimensiones": "76 × 43.8 × 40.1 cm",
       "material": "No especificado en el documento de origen",
       "acabado": "Gris",
@@ -3308,7 +3345,8 @@ export const OFFICIAL_PRODUCTS: Product[] = [
       "nota_tecnica": "KDJ-103 confirmado por Daniel. Altura del conjunto: 40.1 cm según la importación. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
       "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
       "garantia": "2 meses por defectos de fabricación",
-      "modulo_interno": "77 cm (Medida interna)"
+      "modulo_interno": "77 cm ancho · 41 cm alto (Medida interna)",
+      "tolerancia": "5 cm de más en alto"
     },
     "benefits": [
       {
