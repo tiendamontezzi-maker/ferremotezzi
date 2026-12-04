@@ -1,0 +1,3513 @@
+[
+ {
+  "id": "prod-kdj-65",
+  "code": "KDJ-65",
+  "name": "Canasta estrecha tipo B de 2 niveles",
+  "slug": "kdj-65-canasta-estrecha-tipo-b-de-2-niveles",
+  "brand_collection": null,
+  "description": "Canasta estrecha extraíble para módulos de 150 mm con cierre suave.",
+  "short_description": "Canasta estrecha extraíble para módulos de 150 mm con cierre suave.",
+  "full_description": "Canasta estrecha extraíble para módulos de 150 mm con cierre suave.",
+  "price": 141526,
+  "original_price": null,
+  "category": "Condimenteros & Portaplatos",
+  "category_id": "cat-cocina-condimenteros",
+  "category_name": "Condimenteros & Portaplatos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 22,
+  "warehouse_stock": 13,
+  "store_stock": 4,
+  "web_stock": 5,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-65-1-1794262801646-qmso2.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-65-1-1794262801646-qmso2.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-65-1-1794262823016-8ej6b.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "150mm",
+   "acabado": "Cromado",
+   "material": "Canasta en hierro",
+   "mecanismo": "Corredera de balineras con cierre suave",
+   "aplicacion": "Cocina",
+   "dimensiones": "108 × 460 × 480 mm",
+   "configuracion": "2 niveles",
+   "ref_fabricante": "08NB-150"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 150mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "2 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Canasta en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Corredera de balineras con cierre suave"
+   }
+  ],
+  "sku": "08NB-150",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:20:26.472+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-198",
+  "code": "KDJ-198",
+  "name": "Juego de canastas extraíbles SS201: plana y portaplatos",
+  "slug": "kdj-198-juego-de-canastas-extraibles-ss201-plana-y-portaplatos",
+  "brand_collection": null,
+  "description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla.",
+  "short_description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla.",
+  "full_description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla.",
+  "price": 393932,
+  "original_price": null,
+  "category": "Condimenteros & Portaplatos",
+  "category_id": "cat-cocina-condimenteros",
+  "category_name": "Condimenteros & Portaplatos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 20,
+  "warehouse_stock": 12,
+  "store_stock": 4,
+  "web_stock": 4,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-198-1-1794265067226-iunp7.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-198-1-1794265067226-iunp7.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-198-1-1794265078831-rrnnl.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "600mm",
+   "acabado": "Pulido",
+   "material": "Acero inoxidable 201",
+   "mecanismo": "Canastas extraíbles",
+   "aplicacion": "Cocina",
+   "dimensiones": "564 × 425 × 165 mm",
+   "configuracion": "Juego de 2 canastas: plana + portaplatos",
+   "ref_fabricante": "FS502601/FS502602"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 600mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Juego de 2 canastas: plana + portaplatos"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Acero inoxidable 201"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Canastas extraíbles"
+   }
+  ],
+  "sku": "FS502601/FS502602",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:57:59.316+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-66",
+  "code": "KDJ-66",
+  "name": "Canasta estrecha tipo C de 3 niveles",
+  "slug": "kdj-66-canasta-estrecha-tipo-c-de-3-niveles",
+  "brand_collection": null,
+  "description": "Canasta estrecha extraíble para módulos de 150 mm con cierre suave.",
+  "short_description": "Canasta estrecha extraíble para módulos de 150 mm con cierre suave.",
+  "full_description": "Canasta estrecha extraíble para módulos de 150 mm con cierre suave.",
+  "price": 138446,
+  "original_price": null,
+  "category": "Condimenteros & Portaplatos",
+  "category_id": "cat-cocina-condimenteros",
+  "category_name": "Condimenteros & Portaplatos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 26,
+  "warehouse_stock": 15,
+  "store_stock": 5,
+  "web_stock": 6,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-66-1-1794262861871-a8qmo.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-66-1-1794262861871-a8qmo.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-66-1-1794262875011-o3nxf.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "150mm",
+   "acabado": "Cromado",
+   "material": "Canasta en hierro",
+   "mecanismo": "Corredera de balineras con cierre suave",
+   "aplicacion": "Cocina",
+   "dimensiones": "110 × 460 × 475 mm",
+   "configuracion": "3 niveles",
+   "ref_fabricante": "08NC-150"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 150mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "3 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Canasta en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Corredera de balineras con cierre suave"
+   }
+  ],
+  "sku": "08NC-150",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:21:15.84+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-199",
+  "code": "KDJ-199",
+  "name": "Juego de canastas extraíbles SS201: plana y portaplatos",
+  "slug": "kdj-199-juego-de-canastas-extraibles-ss201-plana-y-portaplatos",
+  "brand_collection": null,
+  "description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla.",
+  "short_description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla.",
+  "full_description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla.",
+  "price": 428890,
+  "original_price": null,
+  "category": "Condimenteros & Portaplatos",
+  "category_id": "cat-cocina-condimenteros",
+  "category_name": "Condimenteros & Portaplatos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 15,
+  "warehouse_stock": 9,
+  "store_stock": 3,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-199-1-1794265094836-86yip.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-199-1-1794265094836-86yip.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-199-1-1794265103061-jnyqf.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "700mm",
+   "acabado": "Pulido",
+   "material": "Acero inoxidable 201",
+   "mecanismo": "Canastas extraíbles",
+   "aplicacion": "Cocina",
+   "dimensiones": "664 × 425 × 165 mm",
+   "configuracion": "Juego de 2 canastas: plana + portaplatos",
+   "ref_fabricante": "FS502701/FS502702"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 700mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Juego de 2 canastas: plana + portaplatos"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Acero inoxidable 201"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Canastas extraíbles"
+   }
+  ],
+  "sku": "FS502701/FS502702",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:58:23.522+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-70",
+  "code": "KDJ-70",
+  "name": "Despensa de vidrio de 6 niveles",
+  "slug": "kdj-70-despensa-de-vidrio-de-6-niveles",
+  "brand_collection": null,
+  "description": "Despensa extraíble premium de seis niveles con canastas en vidrio templado.",
+  "short_description": "Despensa extraíble premium de seis niveles con canastas en vidrio templado.",
+  "full_description": "Despensa extraíble premium de seis niveles con canastas en vidrio templado.",
+  "price": 1034880,
+  "original_price": null,
+  "category": "Alacenas & Columnas",
+  "category_id": "cat-cocina-alacenas",
+  "category_name": "Alacenas & Columnas",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 7,
+  "warehouse_stock": 4,
+  "store_stock": 1,
+  "web_stock": 2,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-70-1-1794263126730-47bbg.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-70-1-1794263126730-47bbg.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-70-1-1794263144997-3uz5z.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "450mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Vidrio templado + aluminio + base en acero inoxidable 201 + MDF; estructura en hierro",
+   "mecanismo": "Sistema extraíble vertical",
+   "aplicacion": "Cocina",
+   "dimensiones": "391 × 512 × (1920-2220) mm",
+   "configuracion": "6 niveles",
+   "ref_fabricante": "04PG-456"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 450mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "6 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Vidrio templado + aluminio + base en acero inoxidable 201 + MDF; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble vertical"
+   }
+  ],
+  "sku": "04PG-456",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:25:45.704+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-71",
+  "code": "KDJ-71",
+  "name": "Torre extraíble de vidrio de 6 niveles",
+  "slug": "kdj-71-torre-extraible-de-vidrio-de-6-niveles",
+  "brand_collection": null,
+  "description": "Torre extraíble de seis niveles para módulo angosto.",
+  "short_description": "Torre extraíble de seis niveles para módulo angosto.",
+  "full_description": "Torre extraíble de seis niveles para módulo angosto.",
+  "price": 862400,
+  "original_price": null,
+  "category": "Alacenas & Columnas",
+  "category_id": "cat-cocina-alacenas",
+  "category_name": "Alacenas & Columnas",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 9,
+  "warehouse_stock": 5,
+  "store_stock": 1,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-71-1-1794263184665-tzsui.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-71-1-1794263184665-tzsui.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-71-1-1794263199497-ww64g.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "200mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Vidrio templado + aluminio + base antideslizante + MDF; estructura en hierro",
+   "mecanismo": "Sistema extraíble vertical",
+   "aplicacion": "Cocina",
+   "dimensiones": "140 × 485 × (1800-2100) mm",
+   "configuracion": "6 niveles",
+   "ref_fabricante": "04TG-206"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 200mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "6 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Vidrio templado + aluminio + base antideslizante + MDF; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble vertical"
+   }
+  ],
+  "sku": "04TG-206",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:26:40.296+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-201",
+  "code": "KDJ-201",
+  "name": "Cubertero ABS plateado",
+  "slug": "kdj-201-cubertero-abs-plateado",
+  "brand_collection": null,
+  "description": "Organizador de cubiertos en ABS para cajones de cocina.",
+  "short_description": "Organizador de cubiertos en ABS para cajones de cocina.",
+  "full_description": "Organizador de cubiertos en ABS para cajones de cocina.",
+  "price": 33110,
+  "original_price": null,
+  "category": "Cuberteros & Accesorios",
+  "category_id": "cat-cocina-cuberteros",
+  "category_name": "Cuberteros & Accesorios",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 40,
+  "warehouse_stock": 24,
+  "store_stock": 8,
+  "web_stock": 8,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-201-1-1794265788549-pbpof.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-201-1-1794265788549-pbpof.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-201-1-1794265800356-hbsiz.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "600mm",
+   "acabado": "Plateado; superficie con liner",
+   "material": "ABS",
+   "mecanismo": "Instalación interior de cajón",
+   "aplicacion": "Cocina",
+   "dimensiones": "535 × 485 × 60 mm",
+   "configuracion": "Cubertero",
+   "ref_fabricante": "K-600"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 600mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Cubertero"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "ABS"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Instalación interior de cajón"
+   }
+  ],
+  "sku": "K-600",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T23:10:01.151+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-72",
+  "code": "KDJ-72",
+  "name": "Torre extraíble de alambre de 6 niveles",
+  "slug": "kdj-72-torre-extraible-de-alambre-de-6-niveles",
+  "brand_collection": null,
+  "description": "Sistema tipo despensa/torre con seis niveles de almacenamiento.",
+  "short_description": "Sistema tipo despensa/torre con seis niveles de almacenamiento.",
+  "full_description": "Sistema tipo despensa/torre con seis niveles de almacenamiento.",
+  "price": 754600,
+  "original_price": null,
+  "category": "Alacenas & Columnas",
+  "category_id": "cat-cocina-alacenas",
+  "category_name": "Alacenas & Columnas",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 11,
+  "warehouse_stock": 6,
+  "store_stock": 2,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-72-1-1794263228381-o20om.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-72-1-1794263228381-o20om.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-72-1-1794263239203-764su.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "200mm",
+   "acabado": "Canastas cromadas; estructura con pintura electrostática",
+   "material": "Canastas de alambre redondo en hierro; estructura en hierro",
+   "mecanismo": "Sistema extraíble vertical",
+   "aplicacion": "Cocina",
+   "dimensiones": "140 × 485 × (1800-2100) mm",
+   "configuracion": "6 niveles",
+   "ref_fabricante": "04PR-206"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 200mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "6 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Canastas de alambre redondo en hierro; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble vertical"
+   }
+  ],
+  "sku": "04PR-206",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:27:19.967+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-202",
+  "code": "KDJ-202",
+  "name": "Cubertero ABS plateado",
+  "slug": "kdj-202-cubertero-abs-plateado",
+  "brand_collection": null,
+  "description": "Organizador de cubiertos en ABS para cajones de cocina.",
+  "short_description": "Organizador de cubiertos en ABS para cajones de cocina.",
+  "full_description": "Organizador de cubiertos en ABS para cajones de cocina.",
+  "price": 38962,
+  "original_price": null,
+  "category": "Cuberteros & Accesorios",
+  "category_id": "cat-cocina-cuberteros",
+  "category_name": "Cuberteros & Accesorios",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 35,
+  "warehouse_stock": 21,
+  "store_stock": 7,
+  "web_stock": 7,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-202-1-1794265816857-1urfp.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-202-1-1794265816857-1urfp.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-202-1-1794265826906-vtu49.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "700mm",
+   "acabado": "Plateado; superficie con liner",
+   "material": "ABS",
+   "mecanismo": "Instalación interior de cajón",
+   "aplicacion": "Cocina",
+   "dimensiones": "635 × 485 × 60 mm",
+   "configuracion": "Cubertero",
+   "ref_fabricante": "K-700"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 700mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Cubertero"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "ABS"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Instalación interior de cajón"
+   }
+  ],
+  "sku": "K-700",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T23:10:27.751+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-75",
+  "code": "KDJ-75",
+  "name": "Esquinero universal de alambre",
+  "slug": "kdj-75-esquinero-universal-de-alambre",
+  "brand_collection": null,
+  "description": "Esquinero universal de alambre para módulos de esquina.",
+  "short_description": "Esquinero universal de alambre para módulos de esquina.",
+  "full_description": "Esquinero universal de alambre para módulos de esquina.",
+  "price": 634942,
+  "original_price": null,
+  "category": "Esquinas Mágicas",
+  "category_id": "cat-cocina-esquinas",
+  "category_name": "Esquinas Mágicas",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 16,
+  "warehouse_stock": 9,
+  "store_stock": 3,
+  "web_stock": 4,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-75-1-1794263370706-r6ylj.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-75-1-1794263370706-r6ylj.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-75-1-1794263396794-ct4af.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "800-900mm",
+   "acabado": "Canasta cromada; estructura con pintura electrostática",
+   "material": "Canasta en hierro; estructura en hierro",
+   "mecanismo": "Sistema extraíble para esquina",
+   "aplicacion": "Cocina",
+   "dimensiones": "648 × 462 × 585 mm",
+   "configuracion": "Esquinero universal",
+   "ref_fabricante": "04UR"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 800-900mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Esquinero universal"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Canasta en hierro; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble para esquina"
+   }
+  ],
+  "sku": "04UR",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:29:57.561+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-95",
+  "code": "KDJ-95",
+  "name": "Pantalonero lateral izquierdo con cierre suave",
+  "slug": "kdj-95-pantalonero-lateral-izquierdo-con-cierre-suave",
+  "brand_collection": null,
+  "description": "Pantalonero lateral extraíble con amortiguación.",
+  "short_description": "Pantalonero lateral extraíble con amortiguación.",
+  "full_description": "Pantalonero lateral extraíble con amortiguación.",
+  "price": 175770,
+  "original_price": null,
+  "category": "Pantaloneros & Percheros",
+  "category_id": "cat-closet-pantaloneros",
+  "category_name": "Pantaloneros & Percheros",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 18,
+  "warehouse_stock": 10,
+  "store_stock": 3,
+  "web_stock": 5,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-95-1-1794266277156-zp6h8.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-95-1-1794266277156-zp6h8.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-95-1-1794266288014-0cgom.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "400mm",
+   "acabado": "Gris oscuro",
+   "material": "Aluminio + hierro",
+   "mecanismo": "Sistema extraíble amortiguado",
+   "aplicacion": "Clóset",
+   "dimensiones": "360 × 450 × 120 mm",
+   "configuracion": "Lateral izquierdo",
+   "ref_fabricante": "YL-12B-L"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 400mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Lateral izquierdo"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Aluminio + hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble amortiguado"
+   }
+  ],
+  "sku": "YL-12B-L",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T23:18:08.653+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-78",
+  "code": "KDJ-78",
+  "name": "Basurero doble con tapa de 20 + 20 litros",
+  "slug": "kdj-78-basurero-doble-con-tapa-de-20-20-litros",
+  "brand_collection": null,
+  "description": "Basurero doble extraíble con tapa para módulo de cocina.",
+  "short_description": "Basurero doble extraíble con tapa para módulo de cocina.",
+  "full_description": "Basurero doble extraíble con tapa para módulo de cocina.",
+  "price": 264880,
+  "original_price": null,
+  "category": "Basureros Ecológicos",
+  "category_id": "cat-cocina-basureros",
+  "category_name": "Basureros Ecológicos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 25,
+  "warehouse_stock": 15,
+  "store_stock": 5,
+  "web_stock": 5,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-78-1-1794263476778-tmpuy.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-78-1-1794263476778-tmpuy.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-78-1-1794263488896-elxpw.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "400mm",
+   "acabado": "No especificado",
+   "material": "ABS",
+   "mecanismo": "Corredera de balineras con cierre suave",
+   "aplicacion": "Cocina",
+   "dimensiones": "335 × 500 × 470mm",
+   "configuracion": "2 recipientes: 20 L + 20 L, con tapa",
+   "ref_fabricante": "06DD-220W"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 400mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "2 recipientes: 20 L + 20 L, con tapa"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "ABS"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Corredera de balineras con cierre suave"
+   }
+  ],
+  "sku": "06DD-220W",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:31:29.613+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-79",
+  "code": "KDJ-79",
+  "name": "Basurero doble gris de 10 + 20 litros",
+  "slug": "kdj-79-basurero-doble-gris-de-10-20-litros",
+  "brand_collection": null,
+  "description": "Basurero doble extraíble para clasificación de residuos.",
+  "short_description": "Basurero doble extraíble para clasificación de residuos.",
+  "full_description": "Basurero doble extraíble para clasificación de residuos.",
+  "price": 329560,
+  "original_price": null,
+  "category": "Basureros Ecológicos",
+  "category_id": "cat-cocina-basureros",
+  "category_name": "Basureros Ecológicos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 18,
+  "warehouse_stock": 10,
+  "store_stock": 3,
+  "web_stock": 5,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-79-1-1794263515284-9gimf.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-79-1-1794263515284-9gimf.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-79-1-1794263524319-qcenz.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "300mm",
+   "acabado": "Gris",
+   "material": "ABS + hierro",
+   "mecanismo": "Sistema extraíble; tipo de corredera no especificado",
+   "aplicacion": "Cocina",
+   "dimensiones": "263 × 490 × 424 mm",
+   "configuracion": "2 recipientes: 10 L + 20 L",
+   "ref_fabricante": "06DD-1020"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 300mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "2 recipientes: 10 L + 20 L"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "ABS + hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble; tipo de corredera no especificado"
+   }
+  ],
+  "sku": "06DD-1020",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:32:04.847+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-94",
+  "code": "KDJ-94",
+  "name": "Pantalonero lateral derecho con cierre suave",
+  "slug": "kdj-94-pantalonero-lateral-derecho-con-cierre-suave",
+  "brand_collection": null,
+  "description": "Pantalonero lateral extraíble con amortiguación.",
+  "short_description": "Pantalonero lateral extraíble con amortiguación.",
+  "full_description": "Pantalonero lateral extraíble con amortiguación.",
+  "price": 175770,
+  "original_price": null,
+  "category": "Pantaloneros & Percheros",
+  "category_id": "cat-closet-pantaloneros",
+  "category_name": "Pantaloneros & Percheros",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 18,
+  "warehouse_stock": 10,
+  "store_stock": 3,
+  "web_stock": 5,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-94-1-1794267022799-qdcvh.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-94-1-1794267022799-qdcvh.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-94-1-1794266693554-q9ico.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "400mm",
+   "acabado": "Gris oscuro",
+   "material": "Aluminio + hierro",
+   "mecanismo": "Sistema extraíble amortiguado",
+   "aplicacion": "Clóset",
+   "dimensiones": "360 × 450 × 120 mm",
+   "configuracion": "Lateral derecho",
+   "ref_fabricante": "YL-12B-R"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 400mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Lateral derecho"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Aluminio + hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble amortiguado"
+   }
+  ],
+  "sku": "YL-12B-R",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T23:30:29.297+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-93",
+  "code": "KDJ-93",
+  "name": "Pantalonero extraíble con marco de aluminio",
+  "slug": "kdj-93-pantalonero-extraible-con-marco-de-aluminio",
+  "brand_collection": null,
+  "description": "Pantalonero de marco de aluminio para módulo de clóset.",
+  "short_description": "Pantalonero de marco de aluminio para módulo de clóset.",
+  "full_description": "Pantalonero de marco de aluminio para módulo de clóset.",
+  "price": 211950,
+  "original_price": null,
+  "category": "Pantaloneros & Percheros",
+  "category_id": "cat-closet-pantaloneros",
+  "category_name": "Pantaloneros & Percheros",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 20,
+  "warehouse_stock": 12,
+  "store_stock": 4,
+  "web_stock": 4,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-93-1-1794263625956-yyuh7.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-93-1-1794263625956-yyuh7.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-93-1-1794263637031-1bjwd.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "600mm",
+   "acabado": "Gris oscuro / Mocha",
+   "material": "Marco de aluminio",
+   "mecanismo": "Sistema extraíble",
+   "aplicacion": "Clóset",
+   "dimensiones": "(510-614) × 450 × 60 mm",
+   "configuracion": "Pantalonero extraíble",
+   "ref_fabricante": "YD-01-TR600"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 600mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Pantalonero extraíble"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Marco de aluminio"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble"
+   }
+  ],
+  "sku": "YD-01-TR600",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:33:57.769+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-91",
+  "code": "KDJ-91",
+  "name": "Joyero extraíble con cierre suave · variante 1",
+  "slug": "kdj-91-joyero-extraible-con-cierre-suave-variante-1",
+  "brand_collection": null,
+  "description": "Joyero extraíble revestido en cuero para organización de accesorios. Nota: La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación.",
+  "short_description": "Joyero extraíble revestido en cuero para organización de accesorios.",
+  "full_description": "Joyero extraíble revestido en cuero para organización de accesorios. Nota: La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación.",
+  "price": 340171,
+  "original_price": null,
+  "category": "Joyeros & Bandejas",
+  "category_id": "cat-closet-joyeros",
+  "category_name": "Joyeros & Bandejas",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 16,
+  "warehouse_stock": 9,
+  "store_stock": 3,
+  "web_stock": 4,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-91-1-1794267728353-e7qjl.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-91-1-1794267728353-e7qjl.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-91-1-1794267738274-e3e7f.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "600mm",
+   "acabado": "Acabados de familia informados: Serenity Blue / Mocha",
+   "material": "Aluminio + cuero",
+   "mecanismo": "Sistema amortiguado / cierre suave",
+   "aplicacion": "Clóset",
+   "dimensiones": "(510-614) × 450 × 80 mm",
+   "nota_tecnica": "La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación.",
+   "configuracion": "Joyero extraíble",
+   "ref_fabricante": "YD-04D-JB600"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 600mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Joyero extraíble"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Aluminio + cuero"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema amortiguado / cierre suave"
+   }
+  ],
+  "sku": "YD-04D-JB600",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T23:42:18.825+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-97",
+  "code": "KDJ-97",
+  "name": "Elevador de ropa con doble cierre suave · mocha",
+  "slug": "kdj-97-elevador-de-ropa-con-doble-cierre-suave-mocha",
+  "brand_collection": null,
+  "description": "Elevador de ropa para aprovechar zonas altas del clóset.",
+  "short_description": "Elevador de ropa para aprovechar zonas altas del clóset.",
+  "full_description": "Elevador de ropa para aprovechar zonas altas del clóset.",
+  "price": 181960,
+  "original_price": null,
+  "category": "Elevadores de Ropa",
+  "category_id": "cat-closet-elevadores",
+  "category_name": "Elevadores de Ropa",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 22,
+  "warehouse_stock": 13,
+  "store_stock": 4,
+  "web_stock": 5,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-97-1-1794263675708-ovdrw.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-97-1-1794263675708-ovdrw.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-97-1-1794263710250-q0wl2.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "510-660mm",
+   "acabado": "Mocha",
+   "material": "Aluminio + plástico",
+   "mecanismo": "Doble cierre suave",
+   "aplicacion": "Clóset",
+   "dimensiones": "450-600 mm",
+   "configuracion": "Elevador de ropa",
+   "ref_fabricante": "YG-05-LCH550"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 510-660mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Elevador de ropa"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Aluminio + plástico"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Doble cierre suave"
+   }
+  ],
+  "sku": "YG-05-LCH550",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:35:12.613+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-68",
+  "code": "KDJ-68",
+  "name": "Despensa de alambre de 6 niveles",
+  "slug": "kdj-68-despensa-de-alambre-de-6-niveles",
+  "brand_collection": null,
+  "description": "Sistema tipo despensa/torre con seis niveles de almacenamiento.",
+  "short_description": "Sistema tipo despensa/torre con seis niveles de almacenamiento.",
+  "full_description": "Sistema tipo despensa/torre con seis niveles de almacenamiento.",
+  "price": 628320,
+  "original_price": null,
+  "category": "Alacenas & Columnas",
+  "category_id": "cat-cocina-alacenas",
+  "category_name": "Alacenas & Columnas",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 10,
+  "warehouse_stock": 6,
+  "store_stock": 2,
+  "web_stock": 2,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-68-1-1794435210930-hwg8i.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-68-1-1794435210930-hwg8i.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-68-1-1794435223174-3fh24.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "450mm",
+   "acabado": "Canastas cromadas; estructura con pintura electrostática",
+   "material": "Canastas de alambre redondo en hierro; estructura en hierro",
+   "mecanismo": "Sistema extraíble vertical",
+   "aplicacion": "Cocina",
+   "dimensiones": "391 × 512 × (1920-2220) mm",
+   "configuracion": "6 niveles",
+   "ref_fabricante": "04PR-456"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 450mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "6 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Canastas de alambre redondo en hierro; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble vertical"
+   }
+  ],
+  "sku": "04PR-456",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-11T22:13:43.707+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-98",
+  "code": "KDJ-98",
+  "name": "Canasta extraíble de ratán · gris oscuro",
+  "slug": "kdj-98-canasta-extraible-de-ratan-gris-oscuro",
+  "brand_collection": null,
+  "description": "Canasta extraíble de ratán para almacenamiento en clóset.",
+  "short_description": "Canasta extraíble de ratán para almacenamiento en clóset.",
+  "full_description": "Canasta extraíble de ratán para almacenamiento en clóset.",
+  "price": 346574,
+  "original_price": null,
+  "category": "Organizadores & Canastas Clóset",
+  "category_id": "cat-closet-organizadores",
+  "category_name": "Organizadores & Canastas Clóset",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 15,
+  "warehouse_stock": 9,
+  "store_stock": 3,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-98-1-1794263734780-b2bjg.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-98-1-1794263734780-b2bjg.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-98-1-1794263785064-03zqw.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "600mm",
+   "acabado": "Gris oscuro",
+   "material": "Aluminio + ratán",
+   "mecanismo": "Sistema amortiguado",
+   "aplicacion": "Clóset",
+   "dimensiones": "564 × 450 × 200 mm",
+   "configuracion": "Canasta de almacenamiento extraíble",
+   "ref_fabricante": "XYH-06-RB600"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 600mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Canasta de almacenamiento extraíble"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Aluminio + ratán"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema amortiguado"
+   }
+  ],
+  "sku": "XYH-06-RB600",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:36:26.081+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-100",
+  "code": "KDJ-100",
+  "name": "Cajón con clave revestido en cuero · gris",
+  "slug": "kdj-100-cajon-con-clave-revestido-en-cuero-gris",
+  "brand_collection": null,
+  "description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales.",
+  "short_description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales.",
+  "full_description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales.",
+  "price": 1216600,
+  "original_price": null,
+  "category": "Cajones con Clave & Relojes",
+  "category_id": "cat-closet-seguridad",
+  "category_name": "Cajones con Clave & Relojes",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 6,
+  "warehouse_stock": 3,
+  "store_stock": 1,
+  "web_stock": 2,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "/images/products/kdj-100.jpg",
+  "gallery_urls": [
+   "/images/products/kdj-100.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "600mm",
+   "acabado": "Gris",
+   "material": "Cuero",
+   "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
+   "aplicacion": "Clóset",
+   "dimensiones": "564 × 402 × 152 mm",
+   "configuracion": "Cajón con clave",
+   "ref_fabricante": "07DL-600"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 600mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Cajón con clave"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Cuero"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema de bloqueo por clave; mecanismo de corredera no especificado"
+   }
+  ],
+  "sku": "07DL-600",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-17T22:22:55.071+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-99",
+  "code": "KDJ-99",
+  "name": "Zapatero giratorio de 12 niveles",
+  "slug": "kdj-99-zapatero-giratorio-de-12-niveles",
+  "brand_collection": null,
+  "description": "Zapatero giratorio de doce niveles para organización vertical. Nota: El documento de origen registra la altura como \"H18575-1945\"; el dato presenta una inconsistencia tipográfica y debe confirmarse antes de fabricación o instalación.",
+  "short_description": "Zapatero giratorio de doce niveles para organización vertical.",
+  "full_description": "Zapatero giratorio de doce niveles para organización vertical. Nota: El documento de origen registra la altura como \"H18575-1945\"; el dato presenta una inconsistencia tipográfica y debe confirmarse antes de fabricación o instalación.",
+  "price": 1185800,
+  "original_price": null,
+  "category": "Zapateros Giratorios",
+  "category_id": "cat-closet-zapateros",
+  "category_name": "Zapateros Giratorios",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 8,
+  "warehouse_stock": 4,
+  "store_stock": 1,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-99-1-1794263810850-n4ie5.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-99-1-1794263810850-n4ie5.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-99-1-1794263818819-bdgic.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "760mm",
+   "acabado": "Gris hierro",
+   "material": "Hierro + MDF",
+   "mecanismo": "Sistema giratorio",
+   "aplicacion": "Clóset",
+   "dimensiones": "680 × 340 × H18575-1945 mm (dato de origen; altura por confirmar)",
+   "nota_tecnica": "El documento de origen registra la altura como \"H18575-1945\"; el dato presenta una inconsistencia tipográfica y debe confirmarse antes de fabricación o instalación.",
+   "configuracion": "12 niveles",
+   "ref_fabricante": "YK-02-RSR12"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 760mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "12 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Hierro + MDF"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema giratorio"
+   }
+  ],
+  "sku": "YK-02-RSR12",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:37:00.202+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-103",
+  "code": "KDJ-103",
+  "name": "Cajón con clave y mecanismo para relojes · Módulo 80 cm · 2 niveles, gris",
+  "slug": "kdj-103-cajon-con-clave-y-mecanismo-para-relojes-2-niveles-gris",
+  "brand_collection": null,
+  "description": "Cajón con clave y mecanismo para relojes, dispuesto en dos niveles. Módulo de medida externa para muebles en aglomerado de 1.5 cm. Nota: KDJ-103 confirmado por Daniel. Altura del conjunto: 401 mm según la importación.",
+  "short_description": "Cajón con clave y mecanismo para relojes, dispuesto en dos niveles. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+  "full_description": "Cajón con clave y mecanismo para relojes, dispuesto en dos niveles. Módulo de medida externa para muebles en aglomerado de 1.5 cm. Nota: KDJ-103 confirmado por Daniel. Altura del conjunto: 401 mm según la importación.",
+  "price": 4737040,
+  "original_price": null,
+  "category": "Cajones con Clave & Relojes",
+  "category_id": "cat-closet-seguridad",
+  "category_name": "Cajones con Clave & Relojes",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 3,
+  "warehouse_stock": 1,
+  "store_stock": 0,
+  "web_stock": 2,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "/images/products/kdj-103.jpg",
+  "gallery_urls": [
+   "/images/products/kdj-103.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "80 cm ancho · 44 cm alto",
+   "acabado": "Gris",
+   "garantia": "2 meses por defectos de fabricación",
+   "material": "No especificado en el documento de origen",
+   "mecanismo": "Cajón con clave y mecanismo para relojes",
+   "aplicacion": "Clóset",
+   "tolerancia": "5 cm de más en alto",
+   "dimensiones": "76 × 43.8 × 40.1 cm",
+   "nota_tecnica": "KDJ-103 confirmado por Daniel. Altura del conjunto: 401 mm según la importación.",
+   "configuracion": "2 niveles",
+   "modulo_interno": "77 cm ancho · 41 cm alto (Medida interna)",
+   "ref_fabricante": "07WW-803"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 80 cm ancho · 44 cm alto"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "2 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "No especificado en el documento de origen"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Cajón con clave y mecanismo para relojes"
+   }
+  ],
+  "sku": "07WW-803",
+  "boxes_count": 1,
+  "warranty": "2 meses por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-12-03T22:45:19.113+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-63",
+  "code": "KDJ-63",
+  "name": "Especiero multifunción de vidrio de 3 niveles",
+  "slug": "kdj-63-especiero-multifuncion-de-vidrio-de-3-niveles",
+  "brand_collection": null,
+  "description": "Sistema extraíble de vidrio para organización de botellas, especias y accesorios de cocina.",
+  "short_description": "Sistema extraíble de vidrio para organización de botellas, especias y accesorios de cocina.",
+  "full_description": "Sistema extraíble de vidrio para organización de botellas, especias y accesorios de cocina.",
+  "price": 372676,
+  "original_price": null,
+  "category": "Condimenteros & Portaplatos",
+  "category_id": "cat-cocina-condimenteros",
+  "category_name": "Condimenteros & Portaplatos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 12,
+  "warehouse_stock": 7,
+  "store_stock": 2,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-63-1-1794262244043-gy5tx.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-63-1-1794262244043-gy5tx.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "350mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Vidrio templado + aluminio con borde oxidado + acero inoxidable 201 + base de madera; estructura en hierro",
+   "mecanismo": "Correderas ocultas con amortiguación",
+   "aplicacion": "Cocina",
+   "dimensiones": "300 × 435 × 495 mm",
+   "configuracion": "3 niveles",
+   "ref_fabricante": "03DG-350"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 350mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "3 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Vidrio templado + aluminio con borde oxidado + acero inoxidable 201 + base de madera; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Correderas ocultas con amortiguación"
+   }
+  ],
+  "sku": "03DG-350",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:10:47.251+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-83",
+  "code": "KDJ-83",
+  "name": "Canasta elevable de vidrio",
+  "slug": "kdj-83-canasta-elevable-de-vidrio",
+  "brand_collection": null,
+  "description": "Canasta elevable de vidrio para módulos superiores de cocina.",
+  "short_description": "Canasta elevable de vidrio para módulos superiores de cocina.",
+  "full_description": "Canasta elevable de vidrio para módulos superiores de cocina.",
+  "price": 662732,
+  "original_price": null,
+  "category": "Sistemas Elevables & Loceros",
+  "category_id": "cat-cocina-elevables",
+  "category_name": "Sistemas Elevables & Loceros",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 12,
+  "warehouse_stock": 7,
+  "store_stock": 2,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-83-1-1794263874941-xit22.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-83-1-1794263874941-xit22.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-83-1-1794263888935-h47fl.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "600mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro",
+   "mecanismo": "Sistema mecánico elevable",
+   "aplicacion": "Cocina",
+   "dimensiones": "564 × 260 × 542 mm",
+   "configuracion": "Canasta elevable",
+   "ref_fabricante": "04LG-600"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 600mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Canasta elevable"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema mecánico elevable"
+   }
+  ],
+  "sku": "04LG-600",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:38:09.663+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-62",
+  "code": "KDJ-62",
+  "name": "Canasta lateral de vidrio de 3 niveles",
+  "slug": "kdj-62-canasta-lateral-de-vidrio-de-3-niveles",
+  "brand_collection": null,
+  "description": "Sistema extraíble de vidrio para organización de botellas, especias y accesorios de cocina.",
+  "short_description": "Sistema extraíble de vidrio para organización de botellas, especias y accesorios de cocina.",
+  "full_description": "Sistema extraíble de vidrio para organización de botellas, especias y accesorios de cocina.",
+  "price": 273504,
+  "original_price": null,
+  "category": "Condimenteros & Portaplatos",
+  "category_id": "cat-cocina-condimenteros",
+  "category_name": "Condimenteros & Portaplatos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 15,
+  "warehouse_stock": 9,
+  "store_stock": 3,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-62-1-1794262179529-je5s7.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-62-1-1794262179529-je5s7.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-62-1-1794262192009-h71kz.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "200mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Vidrio templado + aluminio con borde oxidado + acero inoxidable 201 + base de madera; estructura en hierro",
+   "mecanismo": "Correderas ocultas con amortiguación",
+   "aplicacion": "Cocina",
+   "dimensiones": "149 × 480 × 672 mm",
+   "configuracion": "3 niveles",
+   "ref_fabricante": "04SG-02-200"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 200mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "3 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Vidrio templado + aluminio con borde oxidado + acero inoxidable 201 + base de madera; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Correderas ocultas con amortiguación"
+   }
+  ],
+  "sku": "04SG-02-200",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:09:52.47+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-69",
+  "code": "KDJ-69",
+  "name": "Despensa en acero al carbono y madera de 6 niveles",
+  "slug": "kdj-69-despensa-en-acero-al-carbono-y-madera-de-6-niveles",
+  "brand_collection": null,
+  "description": "Sistema tipo despensa/torre con seis niveles y bases de madera/MDF.",
+  "short_description": "Sistema tipo despensa/torre con seis niveles y bases de madera/MDF.",
+  "full_description": "Sistema tipo despensa/torre con seis niveles y bases de madera/MDF.",
+  "price": 854700,
+  "original_price": null,
+  "category": "Alacenas & Columnas",
+  "category_id": "cat-cocina-alacenas",
+  "category_name": "Alacenas & Columnas",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 8,
+  "warehouse_stock": 4,
+  "store_stock": 1,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-69-1-1794435244534-2tspp.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-69-1-1794435244534-2tspp.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-69-1-1794435255853-9x0lv.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "450mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Acero al carbono + base antideslizante + MDF; estructura en hierro",
+   "mecanismo": "Sistema extraíble vertical",
+   "aplicacion": "Cocina",
+   "dimensiones": "391 × 512 × (1920-2220) mm",
+   "configuracion": "6 niveles",
+   "ref_fabricante": "04PB-456"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 450mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "6 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Acero al carbono + base antideslizante + MDF; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble vertical"
+   }
+  ],
+  "sku": "04PB-456",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-17T22:41:19.116+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-67",
+  "code": "KDJ-67",
+  "name": "Especiero de alambre de 3 niveles",
+  "slug": "kdj-67-especiero-de-alambre-de-3-niveles",
+  "brand_collection": null,
+  "description": "Especiero extraíble de alambre para módulo de 300 mm.",
+  "short_description": "Especiero extraíble de alambre para módulo de 300 mm.",
+  "full_description": "Especiero extraíble de alambre para módulo de 300 mm.",
+  "price": 324422,
+  "original_price": null,
+  "category": "Condimenteros & Portaplatos",
+  "category_id": "cat-cocina-condimenteros",
+  "category_name": "Condimenteros & Portaplatos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 19,
+  "warehouse_stock": 11,
+  "store_stock": 3,
+  "web_stock": 5,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-67-1-1794267319477-yyr4j.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-67-1-1794267319477-yyr4j.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-67-1-1794267332741-a0a23.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "300mm",
+   "acabado": "Cromado",
+   "material": "Canasta de alambre redondo en hierro",
+   "mecanismo": "Correderas ocultas con amortiguación",
+   "aplicacion": "Cocina",
+   "dimensiones": "245 × 460 × 515 mm",
+   "configuracion": "2 niveles",
+   "ref_fabricante": "08ND-300"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 300mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "2 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Canasta de alambre redondo en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Correderas ocultas con amortiguación"
+   }
+  ],
+  "sku": "08ND-300",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T23:35:33.498+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-73",
+  "code": "KDJ-73",
+  "name": "Torre extraíble en acero al carbono y madera de 6 niveles",
+  "slug": "kdj-73-torre-extraible-en-acero-al-carbono-y-madera-de-6-niveles",
+  "brand_collection": null,
+  "description": "Sistema tipo despensa/torre con seis niveles y bases de madera/MDF.",
+  "short_description": "Sistema tipo despensa/torre con seis niveles y bases de madera/MDF.",
+  "full_description": "Sistema tipo despensa/torre con seis niveles y bases de madera/MDF.",
+  "price": 907060,
+  "original_price": null,
+  "category": "Alacenas & Columnas",
+  "category_id": "cat-cocina-alacenas",
+  "category_name": "Alacenas & Columnas",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 8,
+  "warehouse_stock": 4,
+  "store_stock": 1,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-73-1-1794263288810-he2tu.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-73-1-1794263288810-he2tu.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-73-1-1794263297035-q49bt.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "300mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Acero al carbono + base antideslizante + MDF; estructura en hierro",
+   "mecanismo": "Sistema extraíble vertical",
+   "aplicacion": "Cocina",
+   "dimensiones": "240 × 485 × (1800-2100) mm",
+   "configuracion": "6 niveles",
+   "ref_fabricante": "04TB-306"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 300mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "6 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Acero al carbono + base antideslizante + MDF; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble vertical"
+   }
+  ],
+  "sku": "04TB-306",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:28:17.594+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-74",
+  "code": "KDJ-74",
+  "name": "Esquinero universal de vidrio",
+  "slug": "kdj-74-esquinero-universal-de-vidrio",
+  "brand_collection": null,
+  "description": "Esquinero universal de vidrio para aprovechar módulos de esquina.",
+  "short_description": "Esquinero universal de vidrio para aprovechar módulos de esquina.",
+  "full_description": "Esquinero universal de vidrio para aprovechar módulos de esquina.",
+  "price": 759220,
+  "original_price": null,
+  "category": "Esquinas Mágicas",
+  "category_id": "cat-cocina-esquinas",
+  "category_name": "Esquinas Mágicas",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 14,
+  "warehouse_stock": 8,
+  "store_stock": 2,
+  "web_stock": 4,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-74-1-1794263321133-remrh.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-74-1-1794263321133-remrh.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-74-1-1794263342329-zuzes.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "800-900mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Vidrio templado + aluminio + base en acero inoxidable 201 + MDF; estructura en hierro",
+   "mecanismo": "Sistema extraíble para esquina",
+   "aplicacion": "Cocina",
+   "dimensiones": "648 × 462 × 585 mm",
+   "configuracion": "Esquinero universal",
+   "ref_fabricante": "04UG"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 800-900mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Esquinero universal"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Vidrio templado + aluminio + base en acero inoxidable 201 + MDF; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble para esquina"
+   }
+  ],
+  "sku": "04UG",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:29:02.878+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-77",
+  "code": "KDJ-77",
+  "name": "Esquinero giratorio derecho o izquierdo · Módulo 90-100 cm",
+  "slug": "kdj-77-esquinero-giratorio-derecho-o-izquierdo",
+  "brand_collection": null,
+  "description": "Magic corner reversible para apertura hacia derecha o izquierda. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+  "short_description": "Magic corner reversible para apertura hacia derecha o izquierda. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+  "full_description": "Magic corner reversible para apertura hacia derecha o izquierda. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+  "price": 877678,
+  "original_price": null,
+  "category": "Esquinas Mágicas",
+  "category_id": "cat-cocina-esquinas",
+  "category_name": "Esquinas Mágicas",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 12,
+  "warehouse_stock": 7,
+  "store_stock": 2,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "/images/products/kdj-77.jpg",
+  "gallery_urls": [
+   "/images/products/kdj-77.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "91-100 cm ancho",
+   "acabado": "Estructura con pintura electrostática",
+   "garantia": "2 meses por defectos de fabricación",
+   "material": "Acero al carbono + base antideslizante + MDF; estructura en hierro",
+   "mecanismo": "Sistema extraíble/giratorio para esquina",
+   "aplicacion": "Cocina",
+   "dimensiones": "76 × 50 × 53 cm",
+   "configuracion": "Giro a derecha o izquierda",
+   "modulo_interno": "38 cm ancho de la puerta donde se extrae el herraje",
+   "ref_fabricante": "04MB"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 91-100 cm ancho"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Giro a derecha o izquierda"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Acero al carbono + base antideslizante + MDF; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble/giratorio para esquina"
+   }
+  ],
+  "sku": "04MB",
+  "boxes_count": 1,
+  "warranty": "2 meses por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-12-03T22:45:45.265+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-76",
+  "code": "KDJ-76",
+  "name": "Esquinero universal en acero al carbono y madera",
+  "slug": "kdj-76-esquinero-universal-en-acero-al-carbono-y-madera",
+  "brand_collection": null,
+  "description": "Esquinero universal con base de madera/MDF y estructura metálica.",
+  "short_description": "Esquinero universal con base de madera/MDF y estructura metálica.",
+  "full_description": "Esquinero universal con base de madera/MDF y estructura metálica.",
+  "price": 760541,
+  "original_price": null,
+  "category": "Esquinas Mágicas",
+  "category_id": "cat-cocina-esquinas",
+  "category_name": "Esquinas Mágicas",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 10,
+  "warehouse_stock": 6,
+  "store_stock": 2,
+  "web_stock": 2,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-76-1-1794265936304-fw3e1.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-76-1-1794265936304-fw3e1.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-76-1-1794265947379-buds6.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "800-900mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Acero al carbono + base antideslizante + MDF; estructura en hierro",
+   "mecanismo": "Sistema extraíble para esquina",
+   "aplicacion": "Cocina",
+   "dimensiones": "648 × 462 × 585 mm",
+   "configuracion": "Esquinero universal",
+   "ref_fabricante": "04UB"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 800-900mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Esquinero universal"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Acero al carbono + base antideslizante + MDF; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble para esquina"
+   }
+  ],
+  "sku": "04UB",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T23:12:28.179+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-80",
+  "code": "KDJ-80",
+  "name": "Basurero doble gris de 20 + 20 litros",
+  "slug": "kdj-80-basurero-doble-gris-de-20-20-litros",
+  "brand_collection": null,
+  "description": "Basurero doble extraíble para módulo de 400 mm.",
+  "short_description": "Basurero doble extraíble para módulo de 400 mm.",
+  "full_description": "Basurero doble extraíble para módulo de 400 mm.",
+  "price": 407728,
+  "original_price": null,
+  "category": "Basureros Ecológicos",
+  "category_id": "cat-cocina-basureros",
+  "category_name": "Basureros Ecológicos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 14,
+  "warehouse_stock": 8,
+  "store_stock": 2,
+  "web_stock": 4,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "/images/products/kdj-80.jpg",
+  "gallery_urls": [
+   "/images/products/kdj-80.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "400mm",
+   "acabado": "Gris",
+   "material": "ABS + hierro",
+   "mecanismo": "Sistema extraíble; tipo de corredera no especificado",
+   "aplicacion": "Cocina",
+   "dimensiones": "342 × 490 × 424 mm",
+   "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+   "configuracion": "2 recipientes: 20 L + 20 L",
+   "ref_fabricante": "06DD-220"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 400mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "2 recipientes: 20 L + 20 L"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "ABS + hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble; tipo de corredera no especificado"
+   }
+  ],
+  "sku": "06DD-220",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T21:06:29.226+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-81",
+  "code": "KDJ-81",
+  "name": "Basurero de 14 litros en inoxidable 304",
+  "slug": "kdj-81-basurero-de-14-litros-en-inoxidable-304",
+  "brand_collection": null,
+  "description": "Basurero compacto de 14 litros con componentes en acero inoxidable 304.",
+  "short_description": "Basurero compacto de 14 litros con componentes en acero inoxidable 304.",
+  "full_description": "Basurero compacto de 14 litros con componentes en acero inoxidable 304.",
+  "price": 150920,
+  "original_price": null,
+  "category": "Basureros Ecológicos",
+  "category_id": "cat-cocina-basureros",
+  "category_name": "Basureros Ecológicos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 28,
+  "warehouse_stock": 16,
+  "store_stock": 5,
+  "web_stock": 7,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-81-1-1794263546877-25b88.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-81-1-1794263546877-25b88.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-81-1-1794263559584-3tevm.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "400mm",
+   "acabado": "Acero inoxidable pulido",
+   "material": "Plástico + acero inoxidable SUS304",
+   "mecanismo": "Sistema extraíble",
+   "aplicacion": "Cocina",
+   "dimensiones": "365 × 289 × 370 mm",
+   "configuracion": "Capacidad 14 L",
+   "ref_fabricante": "SWG1-430"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 400mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Capacidad 14 L"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Plástico + acero inoxidable SUS304"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble"
+   }
+  ],
+  "sku": "SWG1-430",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:32:40.349+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-200",
+  "code": "KDJ-200",
+  "name": "Juego de canastas extraíbles SS201: plana y portaplatos",
+  "slug": "kdj-200-juego-de-canastas-extraibles-ss201-plana-y-portaplatos",
+  "brand_collection": null,
+  "description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla.",
+  "short_description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla.",
+  "full_description": "Juego de canastas de tres lados para almacenamiento y organización de vajilla.",
+  "price": 4664660,
+  "original_price": null,
+  "category": "Condimenteros & Portaplatos",
+  "category_id": "cat-cocina-condimenteros",
+  "category_name": "Condimenteros & Portaplatos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 6,
+  "warehouse_stock": 3,
+  "store_stock": 1,
+  "web_stock": 2,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-200-1-1794265118013-dr9zl.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-200-1-1794265118013-dr9zl.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-200-1-1794265124528-5w0tj.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "800mm",
+   "acabado": "Pulido",
+   "material": "Acero inoxidable 201",
+   "mecanismo": "Canastas extraíbles",
+   "aplicacion": "Cocina",
+   "dimensiones": "764 × 425 × 165 mm",
+   "configuracion": "Juego de 2 canastas: plana + portaplatos",
+   "ref_fabricante": "FS502801/FS502802"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 800mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Juego de 2 canastas: plana + portaplatos"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Acero inoxidable 201"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Canastas extraíbles"
+   }
+  ],
+  "sku": "FS502801/FS502802",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:58:46.886+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-85",
+  "code": "KDJ-85",
+  "name": "Canasta elevable de vidrio",
+  "slug": "kdj-85-canasta-elevable-de-vidrio",
+  "brand_collection": null,
+  "description": "Canasta elevable de vidrio para módulos superiores de cocina.",
+  "short_description": "Canasta elevable de vidrio para módulos superiores de cocina.",
+  "full_description": "Canasta elevable de vidrio para módulos superiores de cocina.",
+  "price": 786464,
+  "original_price": null,
+  "category": "Sistemas Elevables & Loceros",
+  "category_id": "cat-cocina-elevables",
+  "category_name": "Sistemas Elevables & Loceros",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 8,
+  "warehouse_stock": 4,
+  "store_stock": 1,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-85-1-1794263953866-dts4a.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-85-1-1794263953866-dts4a.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-85-1-1794263961804-0duz6.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "800mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro",
+   "mecanismo": "Sistema mecánico elevable",
+   "aplicacion": "Cocina",
+   "dimensiones": "764 × 260 × 542 mm",
+   "configuracion": "Canasta elevable",
+   "ref_fabricante": "04LG-800"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 800mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Canasta elevable"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema mecánico elevable"
+   }
+  ],
+  "sku": "04LG-800",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:39:22.345+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-87",
+  "code": "KDJ-87",
+  "name": "Locero elevable SS304 con portacubiertos",
+  "slug": "kdj-87-locero-elevable-ss304-con-portacubiertos",
+  "brand_collection": null,
+  "description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos.",
+  "short_description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos.",
+  "full_description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos.",
+  "price": 796087,
+  "original_price": null,
+  "category": "Sistemas Elevables & Loceros",
+  "category_id": "cat-cocina-elevables",
+  "category_name": "Sistemas Elevables & Loceros",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 11,
+  "warehouse_stock": 6,
+  "store_stock": 2,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-87-1-1794263983158-9sw65.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-87-1-1794263983158-9sw65.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-87-1-1794263991314-6mwol.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "700mm",
+   "acabado": "Estructura gris con pintura electrostática",
+   "material": "Canasta en acero inoxidable 304; estructura en hierro",
+   "mecanismo": "Sistema mecánico elevable",
+   "aplicacion": "Cocina",
+   "dimensiones": "664 × 260 × 542 mm",
+   "configuracion": "Canasta plana + portaplatos + caja para cubiertos/palillos",
+   "ref_fabricante": "04L3-700"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 700mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Canasta plana + portaplatos + caja para cubiertos/palillos"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Canasta en acero inoxidable 304; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema mecánico elevable"
+   }
+  ],
+  "sku": "04L3-700",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:39:53.944+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-89",
+  "code": "KDJ-89",
+  "name": "Canasta elevable eléctrica de alambre",
+  "slug": "kdj-89-canasta-elevable-electrica-de-alambre",
+  "brand_collection": null,
+  "description": "Sistema eléctrico elevable para módulo superior de cocina.",
+  "short_description": "Sistema eléctrico elevable para módulo superior de cocina.",
+  "full_description": "Sistema eléctrico elevable para módulo superior de cocina.",
+  "price": 2005803,
+  "original_price": null,
+  "category": "Sistemas Elevables & Loceros",
+  "category_id": "cat-cocina-elevables",
+  "category_name": "Sistemas Elevables & Loceros",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 6,
+  "warehouse_stock": 3,
+  "store_stock": 1,
+  "web_stock": 2,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "/images/products/kdj-89.jpg",
+  "gallery_urls": [
+   "/images/products/kdj-89.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "700mm",
+   "acabado": "Laterales con pintura electrostática",
+   "material": "Acero plano 304 con tratamiento por electrólisis; laterales en hierro",
+   "mecanismo": "Control táctil; elevación y descenso motorizados; sin control por voz",
+   "aplicacion": "Cocina",
+   "dimensiones": "700 × 256 × 700 mm",
+   "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+   "configuracion": "Canasta elevable eléctrica",
+   "ref_fabricante": "04EF-700"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 700mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Canasta elevable eléctrica"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Acero plano 304 con tratamiento por electrólisis; laterales en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Control táctil; elevación y descenso motorizados; sin control por voz"
+   }
+  ],
+  "sku": "04EF-700",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T21:06:29.226+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-90",
+  "code": "KDJ-90",
+  "name": "Condimentero elevable eléctrico de vidrio · Módulo 60 cm",
+  "slug": "kdj-90-canasta-elevable-electrica-de-vidrio",
+  "brand_collection": null,
+  "description": "Condimentero elevable eléctrico de vidrio para módulo superior de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+  "short_description": "Condimentero elevable eléctrico de vidrio para módulo superior de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+  "full_description": "Condimentero elevable eléctrico de vidrio para módulo superior de cocina. Módulo de medida externa para muebles en aglomerado de 1.5 cm.",
+  "price": 2076254,
+  "original_price": null,
+  "category": "Sistemas Elevables & Loceros",
+  "category_id": "cat-cocina-elevables",
+  "category_name": "Sistemas Elevables & Loceros",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 5,
+  "warehouse_stock": 3,
+  "store_stock": 1,
+  "web_stock": 1,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "/images/products/kdj-60.jpg",
+  "gallery_urls": [
+   "/images/products/kdj-60.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "60 cm ancho · 74 cm alto",
+   "acabado": "Laterales con pintura electrostática",
+   "garantia": "2 meses por defectos de fabricación",
+   "material": "Vidrio templado + aluminio; laterales en hierro",
+   "mecanismo": "Control táctil; elevación y descenso motorizados; sin control por voz",
+   "aplicacion": "Cocina",
+   "tolerancia": "5 cm de más en alto",
+   "dimensiones": "60 × 25.6 × 70 cm",
+   "configuracion": "Canasta elevable eléctrica",
+   "modulo_interno": "57 cm ancho · 71 cm alto (Medida interna)",
+   "ref_fabricante": "04EG-600"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 60 cm ancho · 74 cm alto"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Canasta elevable eléctrica"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Vidrio templado + aluminio; laterales en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Control táctil; elevación y descenso motorizados; sin control por voz"
+   }
+  ],
+  "sku": "04EG-600",
+  "boxes_count": 1,
+  "warranty": "2 meses por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-12-03T22:46:05.758+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-92",
+  "code": "KDJ-92",
+  "name": "Joyero extraíble con cierre suave · variante 2",
+  "slug": "kdj-92-joyero-extraible-con-cierre-suave-variante-2",
+  "brand_collection": null,
+  "description": "Joyero extraíble revestido en cuero para organización de accesorios. Nota: La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación.",
+  "short_description": "Joyero extraíble revestido en cuero para organización de accesorios.",
+  "full_description": "Joyero extraíble revestido en cuero para organización de accesorios. Nota: La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación.",
+  "price": 349438,
+  "original_price": null,
+  "category": "Joyeros & Bandejas",
+  "category_id": "cat-closet-joyeros",
+  "category_name": "Joyeros & Bandejas",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 14,
+  "warehouse_stock": 8,
+  "store_stock": 2,
+  "web_stock": 4,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "/images/products/kdj-92.jpg",
+  "gallery_urls": [
+   "/images/products/kdj-92.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "600mm",
+   "acabado": "Acabados de familia informados: Serenity Blue / Mocha",
+   "material": "Aluminio + cuero",
+   "mecanismo": "Sistema amortiguado / cierre suave",
+   "aplicacion": "Clóset",
+   "dimensiones": "(510-614) × 450 × 80 mm",
+   "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+   "nota_tecnica": "La documentación usa la misma referencia de proveedor para dos variantes; confirmar acabado exacto por variante antes de especificar instalación.",
+   "configuracion": "Joyero extraíble",
+   "ref_fabricante": "YD-04D-JB600"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 600mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Joyero extraíble"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Aluminio + cuero"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema amortiguado / cierre suave"
+   }
+  ],
+  "sku": "YD-04D-JB600",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T21:06:29.226+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-96",
+  "code": "KDJ-96",
+  "name": "Pantalonero superior con cierre suave",
+  "slug": "kdj-96-pantalonero-superior-con-cierre-suave",
+  "brand_collection": null,
+  "description": "Pantalonero superior con sistema amortiguado.",
+  "short_description": "Pantalonero superior con sistema amortiguado.",
+  "full_description": "Pantalonero superior con sistema amortiguado.",
+  "price": 225112,
+  "original_price": null,
+  "category": "Pantaloneros & Percheros",
+  "category_id": "cat-closet-pantaloneros",
+  "category_name": "Pantaloneros & Percheros",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 12,
+  "warehouse_stock": 7,
+  "store_stock": 2,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-96-1-1794267219551-whet2.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-96-1-1794267219551-whet2.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-96-1-1794267234213-cxxrw.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "800mm",
+   "acabado": "Gris oscuro",
+   "material": "Aluminio + hierro",
+   "mecanismo": "Sistema extraíble amortiguado",
+   "aplicacion": "Clóset",
+   "dimensiones": "660 × 450 × 120 mm",
+   "configuracion": "Montaje superior",
+   "ref_fabricante": "YL-10"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 800mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Montaje superior"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Aluminio + hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema extraíble amortiguado"
+   }
+  ],
+  "sku": "YL-10",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T23:33:55.102+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-84",
+  "code": "KDJ-84",
+  "name": "Canasta elevable de vidrio",
+  "slug": "kdj-84-canasta-elevable-de-vidrio",
+  "brand_collection": null,
+  "description": "Canasta elevable de vidrio para módulos superiores de cocina.",
+  "short_description": "Canasta elevable de vidrio para módulos superiores de cocina.",
+  "full_description": "Canasta elevable de vidrio para módulos superiores de cocina.",
+  "price": 724560,
+  "original_price": null,
+  "category": "Sistemas Elevables & Loceros",
+  "category_id": "cat-cocina-elevables",
+  "category_name": "Sistemas Elevables & Loceros",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 10,
+  "warehouse_stock": 6,
+  "store_stock": 2,
+  "web_stock": 2,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-84-1-1794263904844-cjivh.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-84-1-1794263904844-cjivh.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-84-1-1794263936166-iri0t.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "700mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro",
+   "mecanismo": "Sistema mecánico elevable",
+   "aplicacion": "Cocina",
+   "dimensiones": "664 × 260 × 542 mm",
+   "configuracion": "Canasta elevable",
+   "ref_fabricante": "04LG-700"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 700mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Canasta elevable"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Vidrio templado + aluminio + base en acero inoxidable 201 + madera; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema mecánico elevable"
+   }
+  ],
+  "sku": "04LG-700",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:38:56.889+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-101",
+  "code": "KDJ-101",
+  "name": "Cajón con clave revestido en cuero · blanco",
+  "slug": "kdj-101-cajon-con-clave-revestido-en-cuero-blanco",
+  "brand_collection": null,
+  "description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales.",
+  "short_description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales.",
+  "full_description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales.",
+  "price": 1216600,
+  "original_price": null,
+  "category": "Cajones con Clave & Relojes",
+  "category_id": "cat-closet-seguridad",
+  "category_name": "Cajones con Clave & Relojes",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 5,
+  "warehouse_stock": 3,
+  "store_stock": 1,
+  "web_stock": 1,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "/images/products/kdj-101.jpg",
+  "gallery_urls": [
+   "/images/products/kdj-101.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "600mm",
+   "acabado": "Blanco",
+   "material": "Cuero",
+   "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
+   "aplicacion": "Clóset",
+   "dimensiones": "564 × 402 × 152 mm",
+   "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+   "configuracion": "Cajón con clave",
+   "ref_fabricante": "07DL-600"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 600mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Cajón con clave"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Cuero"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema de bloqueo por clave; mecanismo de corredera no especificado"
+   }
+  ],
+  "sku": "07DL-600",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T21:06:29.226+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-102",
+  "code": "KDJ-102",
+  "name": "Cajón con clave revestido en cuero · naranja",
+  "slug": "kdj-102-cajon-con-clave-revestido-en-cuero-naranja",
+  "brand_collection": null,
+  "description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales.",
+  "short_description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales.",
+  "full_description": "Cajón revestido en cuero con sistema de clave para almacenamiento de objetos personales.",
+  "price": 1216600,
+  "original_price": null,
+  "category": "Cajones con Clave & Relojes",
+  "category_id": "cat-closet-seguridad",
+  "category_name": "Cajones con Clave & Relojes",
+  "main_collection": "closet",
+  "style": null,
+  "stock": 4,
+  "warehouse_stock": 2,
+  "store_stock": 0,
+  "web_stock": 2,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "/images/products/kdj-102.jpg",
+  "gallery_urls": [
+   "/images/products/kdj-102.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "600mm",
+   "acabado": "Naranja",
+   "material": "Cuero",
+   "mecanismo": "Sistema de bloqueo por clave; mecanismo de corredera no especificado",
+   "aplicacion": "Clóset",
+   "dimensiones": "564 × 402 × 152 mm",
+   "nota_imagen": "Imagen del producto según archivo comercial de Montezzi.",
+   "configuracion": "Cajón con clave",
+   "ref_fabricante": "07DL-600"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 600mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Cajón con clave"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Cuero"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema de bloqueo por clave; mecanismo de corredera no especificado"
+   }
+  ],
+  "sku": "07DL-600",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T21:06:29.226+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-61",
+  "code": "KDJ-61",
+  "name": "Canasta lateral de 2 niveles en acero al carbono",
+  "slug": "kdj-61-canasta-lateral-de-2-niveles-en-acero-al-carbono",
+  "brand_collection": null,
+  "description": "Canasta lateral extraíble en acero al carbono para organización vertical de cocina.",
+  "short_description": "Canasta lateral extraíble en acero al carbono para organización vertical de cocina.",
+  "full_description": "Canasta lateral extraíble en acero al carbono para organización vertical de cocina.",
+  "price": 260650,
+  "original_price": null,
+  "category": "Condimenteros & Portaplatos",
+  "category_id": "cat-cocina-condimenteros",
+  "category_name": "Condimenteros & Portaplatos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 24,
+  "warehouse_stock": 14,
+  "store_stock": 4,
+  "web_stock": 6,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-61-1-1794261041947-ie3w8.webp",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-61-1-1794261041947-ie3w8.webp",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-61-1-1794261069030-vbf3x.webp"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "300mm",
+   "acabado": "",
+   "material": "",
+   "mecanismo": "",
+   "aplicacion": "Cocina",
+   "dimensiones": "",
+   "configuracion": "",
+   "ref_fabricante": "04SB-01-300"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 300mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": ""
+   },
+   {
+    "label": "MATERIAL",
+    "value": ""
+   },
+   {
+    "label": "SISTEMA",
+    "value": ""
+   }
+  ],
+  "sku": "04SB-01-300",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:15:10.869+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-60",
+  "code": "KDJ-60",
+  "name": "Canasta lateral de 2 niveles con base de madera",
+  "slug": "kdj-60-canasta-lateral-de-2-niveles-con-base-de-madera",
+  "brand_collection": null,
+  "description": "Canasta lateral extraíble para módulo angosto, con base de madera/MDF y sistema amortiguado.",
+  "short_description": "Canasta lateral extraíble para módulo angosto, con base de madera/MDF y sistema amortiguado.",
+  "full_description": "Canasta lateral extraíble para módulo angosto, con base de madera/MDF y sistema amortiguado.",
+  "price": 210928,
+  "original_price": null,
+  "category": "Condimenteros & Portaplatos",
+  "category_id": "cat-cocina-condimenteros",
+  "category_name": "Condimenteros & Portaplatos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 18,
+  "warehouse_stock": 10,
+  "store_stock": 3,
+  "web_stock": 5,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-60-1-1794262093174-7wjtm.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-60-1-1794262093174-7wjtm.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-60-1-1794262131841-n8bve.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "200mm",
+   "acabado": "Estructura con pintura electrostática",
+   "material": "Acero plano + base antideslizante + MDF; estructura en hierro",
+   "mecanismo": "Correderas ocultas con amortiguación",
+   "aplicacion": "Cocina",
+   "dimensiones": "145 × 480 × 590 mm",
+   "configuracion": "2 niveles",
+   "ref_fabricante": "04SW-01-200"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 200mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "2 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Acero plano + base antideslizante + MDF; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Correderas ocultas con amortiguación"
+   }
+  ],
+  "sku": "04SW-01-200",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:08:52.601+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-88",
+  "code": "KDJ-88",
+  "name": "Locero elevable SS304 con portacubiertos",
+  "slug": "kdj-88-locero-elevable-ss304-con-portacubiertos",
+  "brand_collection": null,
+  "description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos.",
+  "short_description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos.",
+  "full_description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos.",
+  "price": 856301,
+  "original_price": null,
+  "category": "Sistemas Elevables & Loceros",
+  "category_id": "cat-cocina-elevables",
+  "category_name": "Sistemas Elevables & Loceros",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 9,
+  "warehouse_stock": 5,
+  "store_stock": 1,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-88-1-1794264010573-04sb6.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-88-1-1794264010573-04sb6.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-88-1-1794264019670-wq61q.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "800mm",
+   "acabado": "Estructura gris con pintura electrostática",
+   "material": "Canasta en acero inoxidable 304; estructura en hierro",
+   "mecanismo": "Sistema mecánico elevable",
+   "aplicacion": "Cocina",
+   "dimensiones": "764 × 260 × 542 mm",
+   "configuracion": "Canasta plana + portaplatos + caja para cubiertos/palillos",
+   "ref_fabricante": "04L3-800"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 800mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Canasta plana + portaplatos + caja para cubiertos/palillos"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Canasta en acero inoxidable 304; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema mecánico elevable"
+   }
+  ],
+  "sku": "04L3-800",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:40:20.418+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-86",
+  "code": "KDJ-86",
+  "name": "Locero elevable SS304 con portacubiertos",
+  "slug": "kdj-86-locero-elevable-ss304-con-portacubiertos",
+  "brand_collection": null,
+  "description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos.",
+  "short_description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos.",
+  "full_description": "Locero elevable para módulo superior, diseñado para platos, bowls y cubiertos.",
+  "price": 738075,
+  "original_price": null,
+  "category": "Sistemas Elevables & Loceros",
+  "category_id": "cat-cocina-elevables",
+  "category_name": "Sistemas Elevables & Loceros",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 15,
+  "warehouse_stock": 9,
+  "store_stock": 3,
+  "web_stock": 3,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-86-1-1794264045849-ygt27.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-86-1-1794264045849-ygt27.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-86-1-1794264053101-w4ujs.jpg"
+  ],
+  "colors": [],
+  "is_featured": true,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "600mm",
+   "acabado": "Estructura gris con pintura electrostática",
+   "material": "Canasta en acero inoxidable 304; estructura en hierro",
+   "mecanismo": "Sistema mecánico elevable",
+   "aplicacion": "Cocina",
+   "dimensiones": "564 × 260 × 542 mm",
+   "configuracion": "Canasta plana + portaplatos + caja para cubiertos/palillos",
+   "ref_fabricante": "04L3-600"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 600mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "Canasta plana + portaplatos + caja para cubiertos/palillos"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Canasta en acero inoxidable 304; estructura en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Sistema mecánico elevable"
+   }
+  ],
+  "sku": "04L3-600",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:40:54.814+00:00",
+  "updated_by": null
+ },
+ {
+  "id": "prod-kdj-64",
+  "code": "KDJ-64",
+  "name": "Canasta estrecha tipo A de 2 niveles",
+  "slug": "kdj-64-canasta-estrecha-tipo-a-de-2-niveles",
+  "brand_collection": null,
+  "description": "Canasta estrecha extraíble tipo A para módulos de 150 mm.",
+  "short_description": "Canasta estrecha extraíble tipo A para módulos de 150 mm.",
+  "full_description": "Canasta estrecha extraíble tipo A para módulos de 150 mm.",
+  "price": 160006,
+  "original_price": null,
+  "category": "Condimenteros & Portaplatos",
+  "category_id": "cat-cocina-condimenteros",
+  "category_name": "Condimenteros & Portaplatos",
+  "main_collection": "cocina",
+  "style": null,
+  "stock": 30,
+  "warehouse_stock": 18,
+  "store_stock": 6,
+  "web_stock": 6,
+  "min_stock_alert": 3,
+  "images": [],
+  "image_url": "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-64-1-1794262581121-mugaw.jpg",
+  "gallery_urls": [
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-64-1-1794262581121-mugaw.jpg",
+   "https://ipzgouwqjbxznqxfcoiz.supabase.co/storage/v1/object/public/product-images/products/kdj-64-1-1794262623156-vaxoe.jpg"
+  ],
+  "colors": [],
+  "is_featured": false,
+  "dimensions": null,
+  "materials": [],
+  "technical_specs": {
+   "modulo": "150mm",
+   "acabado": "Cromado",
+   "material": "Canasta en hierro",
+   "mecanismo": "Correderas ocultas con amortiguación",
+   "aplicacion": "Cocina",
+   "dimensiones": "95 × 450 × 500 mm",
+   "configuracion": "2 niveles",
+   "ref_fabricante": "08NA-150"
+  },
+  "benefits": [
+   {
+    "label": "MÓDULO",
+    "value": "Módulo 150mm"
+   },
+   {
+    "label": "CONFIGURACIÓN",
+    "value": "2 niveles"
+   },
+   {
+    "label": "MATERIAL",
+    "value": "Canasta en hierro"
+   },
+   {
+    "label": "SISTEMA",
+    "value": "Correderas ocultas con amortiguación"
+   }
+  ],
+  "sku": "08NA-150",
+  "boxes_count": 1,
+  "warranty": "1 año por defectos de fabricación",
+  "inventory_status": "in_stock",
+  "wholesale_price": null,
+  "wholesale_min_qty": 1,
+  "shipping_returns_info": null,
+  "care_instructions": null,
+  "fast_shipping_badge": false,
+  "returns_policy_badge": true,
+  "created_at": "2026-11-09T18:26:56.326881+00:00",
+  "updated_at": "2026-11-09T22:17:03.998+00:00",
+  "updated_by": null
+ }
+]

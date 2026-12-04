@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, Save, CheckCircle2, Loader2 } from 'lucide-react';
+import { X, Save, CheckCircle2, Loader2, ArrowLeft } from 'lucide-react';
 import { Product, MainCollection } from '../../types/database';
 import { useProducts } from '../../context/ProductContext';
 import { ImageUploadDropzone } from '../../components/ui/ImageUploadDropzone';
@@ -229,48 +229,65 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-black/50 backdrop-blur-xs flex items-center justify-center p-4 font-sans">
-      <div className="bg-white border border-[#EAE7E1] rounded-3xl w-full max-w-3xl overflow-hidden shadow-2xl my-8">
-        {/* Sticky Modal Header with Direct Save Button & Live Status */}
-        <div className="sticky top-0 z-20 px-6 py-4 bg-[#FAF9F7] border-b border-[#F0EFEA] flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-col">
-            <span className="text-sm font-sans font-bold text-[#18181B]">
-              {productToEdit
-                ? `Ficha Técnica ${productToEdit.code} · ${productToEdit.name}`
-                : 'Nueva Ficha Técnica Oficial Montezzi 2026'}
-            </span>
-            {localSaveMessage && (
-              <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#059669] mt-0.5">
-                <CheckCircle2 className="w-3.5 h-3.5" />
-                {localSaveMessage}
+    <div className="fixed inset-0 z-[120] overflow-y-auto bg-[#FAF9F7] font-sans">
+      {/* Sticky Full-Page Header with Back Button & Direct Save */}
+      <div className="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-[#EAE7E1] shadow-2xs">
+        <div className="max-w-6xl mx-auto px-4 sm:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-3 min-w-0">
+            <button
+              type="button"
+              onClick={onClose}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-[#F4F4F5] hover:bg-[#EAEAEA] text-[#18181B] text-xs font-semibold transition-colors cursor-pointer shrink-0"
+              title="Volver a la lista de productos"
+            >
+              <ArrowLeft className="w-4 h-4" />
+              <span className="hidden sm:inline">Volver a Productos</span>
+            </button>
+
+            <div className="flex flex-col min-w-0">
+              <span className="text-sm sm:text-base font-sans font-bold text-[#18181B] truncate">
+                {productToEdit
+                  ? `Editando ${productToEdit.code} · ${productToEdit.name}`
+                  : 'Nueva Ficha Técnica Oficial Montezzi 2026'}
               </span>
-            )}
+              {localSaveMessage && (
+                <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#059669] mt-0.5">
+                  <CheckCircle2 className="w-3.5 h-3.5" />
+                  {localSaveMessage}
+                </span>
+              )}
+            </div>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 shrink-0">
             <button
               type="button"
               disabled={isSaving}
               onClick={handleSubmit}
-              className="px-4 py-2 bg-[#059669] hover:bg-[#047857] text-white font-semibold text-xs flex items-center gap-1.5 rounded-full shadow-xs transition-all cursor-pointer"
+              className="px-4 sm:px-5 py-2.5 bg-[#059669] hover:bg-[#047857] text-white font-semibold text-xs flex items-center gap-1.5 rounded-full shadow-xs transition-all cursor-pointer"
             >
               {isSaving ? (
-                <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                <Loader2 className="w-4 h-4 animate-spin" />
               ) : (
-                <Save className="w-3.5 h-3.5" />
+                <Save className="w-4 h-4" />
               )}
               <span>{isSaving ? 'Guardando...' : 'Guardar Cambios'}</span>
             </button>
             <button
               type="button"
               onClick={onClose}
-              className="p-1.5 rounded-full hover:bg-[#EAEAEA] text-[#71717A] hover:text-black transition-colors cursor-pointer"
-              title="Cerrar ventana"
+              className="p-2 rounded-full hover:bg-[#EAEAEA] text-[#71717A] hover:text-black transition-colors cursor-pointer"
+              title="Cerrar editor"
             >
               <X className="w-5 h-5" />
             </button>
           </div>
         </div>
+      </div>
+
+      {/* Full-Page Body Container */}
+      <div className="max-w-6xl mx-auto px-4 sm:px-8 py-6 sm:py-8">
+        <div className="bg-white border border-[#EAE7E1] rounded-3xl shadow-sm overflow-hidden">
 
         {/* Form Body */}
         <form onSubmit={handleSubmit} className="p-6 space-y-6 text-xs font-sans">
@@ -584,24 +601,25 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
           </div>
 
           {/* Footer Action Buttons */}
-          <div className="flex items-center justify-end gap-3 pt-4 border-t border-[#F0EFEA]">
+          <div className="flex flex-col-reverse sm:flex-row items-stretch sm:items-center justify-end gap-3 pt-5 border-t border-[#F0EFEA]">
             <button
               type="button"
               onClick={onClose}
-              className="px-5 py-2.5 bg-[#F4F4F5] hover:bg-[#EAEAEA] text-[#18181B] font-semibold text-xs rounded-full transition-colors cursor-pointer"
+              className="px-6 py-3 bg-[#F4F4F5] hover:bg-[#EAEAEA] text-[#18181B] font-semibold text-xs rounded-full transition-colors cursor-pointer text-center"
             >
-              Cerrar
+              Volver sin salir / Cancelar
             </button>
             <button
               type="submit"
               disabled={isSaving}
-              className="px-6 py-2.5 bg-[#18181B] text-white font-semibold text-xs hover:bg-black flex items-center gap-2 rounded-full shadow-md transition-all cursor-pointer"
+              className="px-7 py-3 bg-[#18181B] text-white font-semibold text-xs hover:bg-black flex items-center justify-center gap-2 rounded-full shadow-md transition-all cursor-pointer"
             >
               <Save className="w-4 h-4" />
               <span>{isSaving ? 'Guardando en Supabase...' : 'Guardar Ficha Técnica en Supabase'}</span>
             </button>
           </div>
         </form>
+        </div>
       </div>
     </div>
   );

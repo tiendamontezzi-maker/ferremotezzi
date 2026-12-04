@@ -25,6 +25,15 @@
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
     color: #11100F;
   }
+
+  /* Evita el zoom automático en iOS / Android al enfocar buscadores o formularios */
+  @media screen and (max-width: 767px) {
+    input,
+    textarea,
+    select {
+      font-size: 16px !important;
+    }
+  }
 }
 
 /* Custom Minimalist Scrollbar */

@@ -166,7 +166,7 @@ export const CreateOrderModal: React.FC<CreateOrderModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto font-sans">
+    <div className="fixed inset-0 z-[120] bg-black/50 backdrop-blur-xs flex items-start justify-center p-3 sm:p-6 overflow-y-auto font-sans">
       <div className="bg-white border border-[#EAE7E1] shadow-2xl rounded-3xl w-full max-w-4xl my-auto overflow-hidden animate-in fade-in zoom-in-95 duration-150">
         {/* Modal Header */}
         <div className="p-5 border-b border-[#F0EFEA] flex items-center justify-between bg-[#FAF9F7]">
