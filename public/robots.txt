@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /carrito
 
 Sitemap: https://montezzi.com/sitemap.xml
