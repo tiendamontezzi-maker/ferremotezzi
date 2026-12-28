@@ -43,43 +43,24 @@ export const Home: React.FC = () => {
 
   return (
     <div className="bg-white text-obsidian space-y-20 sm:space-y-28">
-      {/* 0. VIDEO HEADER (10 segundos exactos · Colección Arquitectónica Montezzi) */}
-      <section className="relative w-full h-[68vh] min-h-[460px] max-h-[760px] overflow-hidden bg-[#121316]">
-        <video
-          ref={heroVideoRef}
-          src="/videos/hero-montezzi.mp4"
-          autoPlay
-          muted={isVideoMuted}
-          loop
-          playsInline
-          preload="auto"
-          onTimeUpdate={(e) => {
-            if (e.currentTarget.currentTime >= 10) {
-              e.currentTarget.currentTime = 0;
-            }
-          }}
-          className="absolute inset-0 w-full h-full object-cover object-center"
-        />
-
-        {/* Architectural Dark Gradient Overlay for Luxury Legibility */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-black/30 pointer-events-none" />
-
-        {/* Video Header Content Overlay */}
-        <div className="relative z-10 h-full max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 flex flex-col justify-end pb-10 sm:pb-14">
-          <div className="max-w-2xl space-y-4">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20">
+      {/* 0. VIDEO HEADER (10 segundos exactos · Enfoque en Cocina Inteligente Motorizada) */}
+      <section className="bg-[#121316] text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 py-10 sm:py-14 lg:py-16 grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-12">
+          {/* Left Column: Editorial Copy & CTAs */}
+          <div className="lg:col-span-5 space-y-6">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/20">
               <span className="w-1.5 h-1.5 rounded-full bg-[#C89D54] animate-pulse" />
               <span className="text-[10px] uppercase tracking-[0.22em] text-white/95 font-mono font-semibold">
-                Montezzi · Colección 2026
+                Cocina Inteligente · Colección 2026
               </span>
             </div>
 
-            <h1 className="text-2xl sm:text-4xl lg:text-5xl font-sans font-bold text-white uppercase tracking-[0.12em] leading-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-sans font-bold text-white uppercase tracking-[0.12em] leading-[1.15]">
               Detalles que definen lujo
             </h1>
 
-            <p className="text-xs sm:text-sm text-white/80 font-sans max-w-lg leading-relaxed">
-              Herrajes arquitectónicos y sistemas de organización interior de alta gama para cocinas contemporáneas y clósets de autor.
+            <p className="text-xs sm:text-sm text-white/75 font-sans max-w-md leading-relaxed">
+              Descubre la funcionalidad de nuestros sistemas elevables motorizados, loceros eléctricos y organizadores de alta gama diseñados para transformar cocinas contemporáneas y clósets de autor.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -92,30 +73,58 @@ export const Home: React.FC = () => {
               </Link>
               <Link
                 to="/distribucion"
-                className="inline-flex items-center gap-2 text-xs font-sans font-semibold uppercase tracking-[0.18em] text-white border border-white/40 hover:bg-white/10 px-5 py-3.5 rounded-xs transition-all backdrop-blur-xs"
+                className="inline-flex items-center gap-2 text-xs font-sans font-semibold uppercase tracking-[0.18em] text-white border border-white/35 hover:bg-white/10 px-5 py-3.5 rounded-xs transition-all"
               >
                 <span>Aliados & Arquitectos</span>
               </Link>
             </div>
           </div>
-        </div>
 
-        {/* Subtle Sound Toggle Button (Bottom Right) */}
-        <button
-          type="button"
-          onClick={() => {
-            const nextMuted = !isVideoMuted;
-            setIsVideoMuted(nextMuted);
-            if (heroVideoRef.current) {
-              heroVideoRef.current.muted = nextMuted;
-            }
-          }}
-          aria-label={isVideoMuted ? 'Activar sonido del video' : 'Silenciar video'}
-          title={isVideoMuted ? 'Activar sonido' : 'Silenciar'}
-          className="absolute bottom-5 right-5 z-20 w-10 h-10 rounded-full bg-black/50 hover:bg-black/75 text-white border border-white/25 backdrop-blur-md flex items-center justify-center transition-all cursor-pointer"
-        >
-          {isVideoMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-        </button>
+          {/* Right Column: Tall Architectural Video Frame Focused on Smart Kitchen Hardware */}
+          <div className="lg:col-span-7">
+            <div className="relative w-full h-[430px] sm:h-[520px] lg:h-[580px] rounded-2xl overflow-hidden border border-white/15 shadow-2xl bg-black">
+              <video
+                ref={heroVideoRef}
+                src="/videos/hero-montezzi.mp4"
+                autoPlay
+                muted={isVideoMuted}
+                loop
+                playsInline
+                preload="auto"
+                onTimeUpdate={(e) => {
+                  if (e.currentTarget.currentTime >= 10) {
+                    e.currentTarget.currentTime = 0;
+                  }
+                }}
+                className="w-full h-full object-cover object-[90%_42%] scale-[1.22] origin-right"
+              />
+
+              {/* Subtle bottom gradient for badge legibility */}
+              <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/70 to-transparent pointer-events-none" />
+
+              <div className="absolute bottom-4 left-4 z-10 px-3 py-1.5 rounded-full bg-black/55 backdrop-blur-md border border-white/15 text-[10px] font-mono uppercase tracking-wider text-white/90">
+                Sistemas Elevables & Organización Motorizada
+              </div>
+
+              {/* Subtle Sound Toggle Button */}
+              <button
+                type="button"
+                onClick={() => {
+                  const nextMuted = !isVideoMuted;
+                  setIsVideoMuted(nextMuted);
+                  if (heroVideoRef.current) {
+                    heroVideoRef.current.muted = nextMuted;
+                  }
+                }}
+                aria-label={isVideoMuted ? 'Activar sonido del video' : 'Silenciar video'}
+                title={isVideoMuted ? 'Activar sonido' : 'Silenciar'}
+                className="absolute bottom-4 right-4 z-20 w-9 h-9 rounded-full bg-black/55 hover:bg-black/80 text-white border border-white/25 backdrop-blur-md flex items-center justify-center transition-all cursor-pointer"
+              >
+                {isVideoMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+              </button>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* 2. RECENT PRODUCTS (Fiel a la foto: título centrado "Recent Products", retícula 4 columnas con fondos cuadrados suaves y estrellas doradas) */}
