@@ -9,6 +9,23 @@ export const Home: React.FC = () => {
   const [testimonialPage, setTestimonialPage] = useState(0);
   const [isVideoMuted, setIsVideoMuted] = useState(true);
   const heroVideoRef = useRef<HTMLVideoElement | null>(null);
+  const sliderRef = useRef<HTMLDivElement | null>(null);
+
+  // Featured products for the bottom interactive slider
+  const sliderProducts = (products.filter(p => p.is_featured).length >= 6
+    ? products.filter(p => p.is_featured)
+    : products
+  ).slice(0, 10);
+
+  const scrollSlider = (direction: 'left' | 'right') => {
+    if (!sliderRef.current) return;
+    const container = sliderRef.current;
+    const step = Math.max(280, Math.floor(container.clientWidth * 0.75));
+    container.scrollBy({
+      left: direction === 'left' ? -step : step,
+      behavior: 'smooth'
+    });
+  };
 
   // Exactly 12 items for the 3x4 grid seen in the user reference image
   const recentProducts = products.slice(0, 12);
@@ -281,32 +298,54 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* 4. SHOWCASE DE MOBILIARIO ARQUITECTÓNICO (Credenza ranurada en nogal con herrajes ocultos) */}
-      <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-8">
-        <div className="wood-card rounded-2xl p-6 sm:p-10 border border-[#5A3927]/20 shadow-xl flex flex-col items-center justify-center text-center space-y-6">
-          <div className="flex items-center gap-2">
-            <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-[#5A3927] px-3 py-1 rounded-full wood-pill">
-              Nogal Ranurado & Correderas Ocultas
-            </span>
+      {/* 4. SLIDER DE PRODUCTOS DESTACADOS MONTEZZI */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-12">
+        <div className="bg-white/70 backdrop-blur-2xl rounded-3xl p-6 sm:p-10 border border-[#EAE7E1] shadow-[0_20px_50px_-14px_rgba(0,0,0,0.06)] space-y-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div className="space-y-1.5">
+              <span className="inline-block text-[10px] font-mono uppercase tracking-[0.22em] text-[#B68A48] font-bold">
+                Catálogo Real Montezzi
+              </span>
+              <h2 className="font-sans text-xl sm:text-2xl text-obsidian font-bold uppercase tracking-wider">
+                Explora Nuestros Herrajes
+              </h2>
+              <p className="text-xs text-obsidian/60 font-sans">
+                Desliza para ver las referencias disponibles con envío a toda Colombia.
+              </p>
+            </div>
+
+            <div className="flex items-center gap-2 self-start sm:self-auto">
+              <button
+                type="button"
+                onClick={() => scrollSlider('left')}
+                aria-label="Productos anteriores"
+                className="w-10 h-10 rounded-full bg-white border border-black/15 hover:bg-black hover:text-white text-obsidian flex items-center justify-center transition-all shadow-2xs cursor-pointer"
+              >
+                <ArrowLeft className="w-4 h-4" />
+              </button>
+              <button
+                type="button"
+                onClick={() => scrollSlider('right')}
+                aria-label="Siguientes productos"
+                className="w-10 h-10 rounded-full bg-white border border-black/15 hover:bg-black hover:text-white text-obsidian flex items-center justify-center transition-all shadow-2xs cursor-pointer"
+              >
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            </div>
           </div>
 
-          <div className="w-full aspect-[21/9] max-h-[360px] overflow-hidden rounded-xl flex items-center justify-center bg-white/70 border border-[#5A3927]/10 p-4 sm:p-8 shadow-inner">
-            <img
-              src="/images/showcase/showcase_credenza.jpg"
-              alt="Mobiliario Arquitectónico en Nogal con Herrajes Montezzi"
-              loading="lazy"
-              decoding="async"
-              className="w-full h-full object-contain"
-            />
-          </div>
-
-          <div className="max-w-lg space-y-2 text-center">
-            <h3 className="font-sans text-base sm:text-lg text-obsidian font-bold uppercase tracking-wider">
-              Arquitectura en madera maciza y herrajes ocultos
-            </h3>
-            <p className="text-xs text-obsidian/65 font-serif italic leading-relaxed">
-              "La ingeniería de alta gama no compite con el diseño del mueble: se oculta para dejar que la calidez del nogal y la maestría del ebanista sean los verdaderos protagonistas."
-            </p>
+          <div
+            ref={sliderRef}
+            className="flex gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          >
+            {sliderProducts.map((product) => (
+              <div
+                key={product.id}
+                className="min-w-[240px] sm:min-w-[260px] lg:min-w-[280px] snap-start shrink-0"
+              >
+                <ProductCard product={product} showStars={true} />
+              </div>
+            ))}
           </div>
         </div>
       </section>
