@@ -113,6 +113,22 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
 
   const [categories] = useState<Category[]>(OFFICIAL_CATEGORIES);
 
+  // Purge legacy demo caches once so only real product inventory & real Supabase/user records remain
+  if (typeof window !== 'undefined' && !localStorage.getItem('montezzi_clean_dashboard_v1')) {
+    [
+      'montezzi_orders_cache',
+      'montezzi_abandoned_carts',
+      'montezzi_analytics_cache',
+      'montezzi_coupons_cache',
+      'montezzi_reviews_cache',
+      'montezzi_appointments_cache',
+      'montezzi_activity_logs',
+      'montezzi_system_users',
+      'montezzi_electronic_invoices'
+    ].forEach((key) => localStorage.removeItem(key));
+    localStorage.setItem('montezzi_clean_dashboard_v1', '1');
+  }
+
   const [orders, setOrders] = useState<Order[]>(() => {
     const saved = localStorage.getItem('montezzi_orders_cache');
     if (saved) {

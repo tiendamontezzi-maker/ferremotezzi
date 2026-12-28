@@ -3,8 +3,9 @@ import { useProducts } from '../../context/ProductContext';
 import { Megaphone, Mail, Gift, TrendingUp, Sparkles } from 'lucide-react';
 
 export const MarketingTab: React.FC = () => {
-  const { products } = useProducts();
+  const { products, coupons } = useProducts();
   const featuredProducts = products.filter(p => p.is_featured).slice(0, 6);
+  const activeCouponsCount = coupons.filter(c => c.is_active).length;
 
   return (
     <div className="space-y-6 font-sans">
@@ -12,32 +13,31 @@ export const MarketingTab: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div className="bg-white border border-[#EAE7E1] rounded-2xl p-5 flex flex-col justify-between min-h-[120px] shadow-[0_2px_10px_rgba(0,0,0,0.015)]">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-semibold text-[#18181B]">Campañas Activas</span>
+            <span className="text-xs font-semibold text-[#18181B]">Cupones Activos</span>
             <div className="w-8 h-8 rounded-full bg-[#EAF8F0] text-[#059669] flex items-center justify-center">
               <Megaphone className="w-4 h-4" />
             </div>
           </div>
           <div className="text-3xl font-bold text-[#18181B] tracking-tight my-1">
-            3
+            {activeCouponsCount}
           </div>
-          <div className="text-[11px] font-medium text-[#10B981]">
-            Email + Banner Web + Kits B2B
+          <div className="text-[11px] font-medium text-[#71717A]">
+            Promociones activas en tienda
           </div>
         </div>
 
         <div className="bg-white border border-[#EAE7E1] rounded-2xl p-5 flex flex-col justify-between min-h-[120px] shadow-[0_2px_10px_rgba(0,0,0,0.015)]">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-semibold text-[#18181B]">Tasa de Apertura Email</span>
+            <span className="text-xs font-semibold text-[#18181B]">Campañas Email</span>
             <div className="w-8 h-8 rounded-full bg-[#FFF6E9] text-[#B45309] flex items-center justify-center">
               <Mail className="w-4 h-4" />
             </div>
           </div>
           <div className="text-3xl font-bold text-[#18181B] tracking-tight my-1">
-            89.2%
+            0
           </div>
-          <div className="text-[11px] font-medium text-[#10B981] flex items-center gap-1">
-            <TrendingUp className="w-3 h-3" />
-            <span>+6.4% sobre el promedio del sector</span>
+          <div className="text-[11px] font-medium text-[#71717A] flex items-center gap-1">
+            <span>Sin campañas programadas</span>
           </div>
         </div>
 

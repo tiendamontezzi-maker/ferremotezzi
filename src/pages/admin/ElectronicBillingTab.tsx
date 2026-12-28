@@ -23,68 +23,7 @@ interface ElectronicInvoice {
   payment_method_dian: string; // 10: Efectivo, 48: Tarjeta, 30: Transferencia
 }
 
-const INITIAL_INVOICES: ElectronicInvoice[] = [
-  {
-    id: 'inv-1001',
-    consecutive: 'MON-1001',
-    order_id: 'ORD-2026-101',
-    customer_name: 'Estudio Londoño Arquitectos S.A.S.',
-    customer_nit: '901.458.921-3',
-    customer_email: 'facturacion@londonoarquitectos.com',
-    issue_date: '2026-09-02T14:30:00.000Z',
-    subtotal: 1554622,
-    iva_amount: 295378,
-    total: 1850000,
-    cufe: 'a89f4b3c92e10f8821d3e4b7c89a0123fe56d78b901234cde567f8901234abcd1234567890abcdef1234567890abcdef',
-    dian_status: 'aceptada',
-    payment_method_dian: '30 (Transferencia Débito Bancaria)'
-  },
-  {
-    id: 'inv-1002',
-    consecutive: 'MON-1002',
-    order_id: 'ORD-2026-102',
-    customer_name: 'Taller Mobel & Woodwork Ltda.',
-    customer_nit: '800.234.876-1',
-    customer_email: 'contabilidad@mobelwood.co',
-    issue_date: '2026-09-05T10:15:00.000Z',
-    subtotal: 823529,
-    iva_amount: 156471,
-    total: 980000,
-    cufe: 'c34d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b',
-    dian_status: 'aceptada',
-    payment_method_dian: '48 (Tarjeta Crédito Corporativa)'
-  },
-  {
-    id: 'inv-1003',
-    consecutive: 'MON-1003',
-    order_id: 'ORD-2026-103',
-    customer_name: 'Constructora Hábitat Contemporáneo',
-    customer_nit: '900.876.543-9',
-    customer_email: 'pagos@habitat.com.co',
-    issue_date: '2026-09-10T16:45:00.000Z',
-    subtotal: 2689076,
-    iva_amount: 510924,
-    total: 3200000,
-    cufe: 'f1e2d3c4b5a697887766554433221100ffeeddccbbaa99887766554433221100aabbccddeeff00112233445566778899',
-    dian_status: 'aceptada',
-    payment_method_dian: '30 (Transferencia Bancolombia)'
-  },
-  {
-    id: 'inv-1004',
-    consecutive: 'MON-1004',
-    order_id: 'ORD-2026-104',
-    customer_name: 'Arq. Valentina Vélez Diseños',
-    customer_nit: '1.037.654.321-4',
-    customer_email: 'valentina@velezdesign.com',
-    issue_date: '2026-09-13T11:20:00.000Z',
-    subtotal: 487395,
-    iva_amount: 92605,
-    total: 580000,
-    cufe: 'b5a697887766554433221100ffeeddccbbaa99887766554433221100aabbccddeeff00112233445566778899f1e2d3c4',
-    dian_status: 'en_proceso',
-    payment_method_dian: '10 (Efectivo / Recibo Showroom)'
-  }
-];
+const INITIAL_INVOICES: ElectronicInvoice[] = [];
 
 export const ElectronicBillingTab: React.FC = () => {
   const { orders, logActivity } = useProducts();

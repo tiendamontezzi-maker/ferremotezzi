@@ -79,6 +79,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [isLoading, setIsLoading] = useState<boolean>(Boolean(isSupabaseConfigured && supabase));
 
   const [systemUsers, setSystemUsers] = useState<SystemUser[]>(() => {
+    if (!localStorage.getItem('montezzi_clean_dashboard_v1')) {
+      localStorage.removeItem('montezzi_system_users');
+      return INITIAL_SYSTEM_USERS;
+    }
     const saved = localStorage.getItem('montezzi_system_users');
     if (saved) {
       try { return JSON.parse(saved); } catch (e) { return INITIAL_SYSTEM_USERS; }

@@ -10,14 +10,15 @@ export const ProductAnalyticsTab: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [sortBy, setSortBy] = useState<'views' | 'clicks' | 'conversion' | 'sales'>('views');
 
-  // Merge products with their metrics
-  const enrichedProducts = products.map((product, index) => {
+  // Merge products with their real metrics only (0 when no clicks recorded)
+  const enrichedProducts = products.map((product) => {
     const rawMetric = productClickAnalytics.find(m => m.product_id === product.id);
-    const clicks = rawMetric?.clicks ?? (35 + ((index * 17) % 140));
-    const views = clicks * 4 + 48;
-    const add_to_cart_count = rawMetric?.add_to_cart_count ?? Math.max(2, Math.round(clicks * 0.28));
-    const purchases_count = rawMetric?.orders_count ?? Math.max(1, Math.round(add_to_cart_count * 0.35));
-    const conversion_rate = Number(((add_to_cart_count / Math.max(clicks, 1)) * 100).toFixed(1));
+    const clicks = rawMetric?.clicks ?? 0;
+    const views = clicks;
+    const add_to_cart_count = rawMetric?.add_to_cart_count ?? 0;
+    const purchases_count = rawMetric?.orders_count ?? 0;
+    const conversion_rate =
+      clicks > 0 ? Number(((add_to_cart_count / clicks) * 100).toFixed(1)) : 0;
 
     const metric = {
       product_id: product.id,

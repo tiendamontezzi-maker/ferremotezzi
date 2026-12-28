@@ -15,53 +15,103 @@ interface OverviewDashboardProps {
 export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
   onNavigateTab,
 }) => {
-  const { orders } = useProducts();
+  const { orders, abandonedCarts, productClickAnalytics, coupons } = useProducts();
   const { systemUsers } = useAuth();
 
   const [timeRange, setTimeRange] = useState<'Diario' | 'Semanal' | 'Mensual'>('Mensual');
   const [hoveredMonth, setHoveredMonth] = useState<number | null>(null);
 
-  // Calcular métricas reales de pedidos o usar base realista en Pesos Colombianos (COP)
+  // Métricas 100% reales calculadas desde pedidos, usuarios, carritos y analítica real
   const validOrders = orders.filter(o => o.status !== 'cancelado');
-  const totalSalesCOP = validOrders.reduce((sum, o) => sum + o.total_amount, 0) || 54890000;
-  const totalOrdersCount = orders.length || 142;
+  const totalSalesCOP = validOrders.reduce((sum, o) => sum + o.total_amount, 0);
+  const totalOrdersCount = orders.length;
   const averageOrderValueCOP =
-    validOrders.length > 0
-      ? Math.round(totalSalesCOP / validOrders.length)
-      : 1485000;
+    validOrders.length > 0 ? Math.round(totalSalesCOP / validOrders.length) : 0;
 
-  // Datos de ventas en Pesos Colombianos (COP) para la gráfica
-  const monthlySales = [
-    { month: 'Ene', value: 18500000, height: 18 },
-    { month: 'Feb', value: 31000000, height: 31 },
-    { month: 'Mar', value: 68000000, height: 68 },
-    { month: 'Abr', value: 87000000, height: 87 },
-    { month: 'May', value: 72000000, height: 72 },
-    { month: 'Jun', value: 54000000, height: 54 },
-    { month: 'Jul', value: 28000000, height: 28 },
-    { month: 'Ago', value: 78000000, height: 78 },
-    { month: 'Sep', value: 69000000, height: 69 },
-    { month: 'Oct', value: 96000000, height: 96 },
-    { month: 'Nov', value: 84000000, height: 84 },
-    { month: 'Dic', value: 42000000, height: 42 }
-  ];
+  const totalProductViews = productClickAnalytics.reduce(
+    (sum, item) => sum + (item.clicks || 0),
+    0
+  );
 
-  const weeklySales = [
-    { month: 'Sem 1', value: 15200000, height: 52 },
-    { month: 'Sem 2', value: 21800000, height: 78 },
-    { month: 'Sem 3', value: 28400000, height: 94 },
-    { month: 'Sem 4', value: 24100000, height: 81 }
-  ];
+  const totalCheckoutAttempts = orders.length + abandonedCarts.length;
+  const abandonmentRatePct =
+    totalCheckoutAttempts > 0
+      ? ((abandonedCarts.length / totalCheckoutAttempts) * 100).toFixed(1)
+      : '0';
 
-  const dailySales = [
-    { month: 'Lun', value: 4200000, height: 42 },
-    { month: 'Mar', value: 6300000, height: 63 },
-    { month: 'Mié', value: 8900000, height: 89 },
-    { month: 'Jue', value: 7400000, height: 74 },
-    { month: 'Vie', value: 9800000, height: 98 },
-    { month: 'Sáb', value: 6100000, height: 61 },
-    { month: 'Dom', value: 3500000, height: 35 }
-  ];
+  const customerOrdersMap = new Map<string, { name: string; count: number; total: number }>();
+  validOrders.forEach(o => {
+    const key = (o.customer_email || o.customer_name || o.id).toLowerCase();
+    const prev = customerOrdersMap.get(key) || { name: o.customer_name, count: 0, total: 0 };
+    customerOrdersMap.set(key, {
+      name: o.customer_name,
+      count: prev.count + 1,
+      total: prev.total + o.total_amount
+    });
+  });
+
+  const uniqueCustomersCount = customerOrdersMap.size;
+  const recurringCustomersCount = Array.from(customerOrdersMap.values()).filter(c => c.count > 1).length;
+  const recurringCustomersPct =
+    uniqueCustomersCount > 0 ? Math.round((recurringCustomersCount / uniqueCustomersCount) * 100) : 0;
+
+  const topCustomers = Array.from(customerOrdersMap.values())
+    .sort((a, b) => b.total - a.total)
+    .slice(0, 3);
+
+  const vipClientsCount = systemUsers.filter(
+    u => u.role === 'cliente' && (u.total_orders > 0 || u.status === 'activo')
+  ).length;
+  const totalClientsCount = Math.max(systemUsers.filter(u => u.role === 'cliente').length, uniqueCustomersCount);
+
+  // Gráfica dinámica real en Pesos Colombianos (COP)
+  const monthNames = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'];
+  const monthlyTotals = new Array(12).fill(0);
+  validOrders.forEach(o => {
+    const d = new Date(o.created_at);
+    if (!isNaN(d.getTime())) {
+      monthlyTotals[d.getMonth()] += o.total_amount;
+    }
+  });
+  const maxMonthVal = Math.max(...monthlyTotals, 1);
+  const monthlySales = monthNames.map((month, idx) => ({
+    month,
+    value: monthlyTotals[idx],
+    height: monthlyTotals[idx] > 0 ? Math.max(6, Math.round((monthlyTotals[idx] / maxMonthVal) * 100)) : 0
+  }));
+
+  const weeklyTotals = [0, 0, 0, 0];
+  validOrders.forEach(o => {
+    const d = new Date(o.created_at);
+    if (!isNaN(d.getTime())) {
+      const weekIdx = Math.min(3, Math.floor((d.getDate() - 1) / 7));
+      weeklyTotals[weekIdx] += o.total_amount;
+    }
+  });
+  const maxWeekVal = Math.max(...weeklyTotals, 1);
+  const weeklySales = ['Sem 1', 'Sem 2', 'Sem 3', 'Sem 4'].map((month, idx) => ({
+    month,
+    value: weeklyTotals[idx],
+    height: weeklyTotals[idx] > 0 ? Math.max(6, Math.round((weeklyTotals[idx] / maxWeekVal) * 100)) : 0
+  }));
+
+  const dayNames = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
+  const dailyTotals = new Array(7).fill(0);
+  validOrders.forEach(o => {
+    const d = new Date(o.created_at);
+    if (!isNaN(d.getTime())) {
+      dailyTotals[d.getDay()] += o.total_amount;
+    }
+  });
+  const maxDayVal = Math.max(...dailyTotals, 1);
+  const dailySales = ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'].map((label) => {
+    const idx = dayNames.indexOf(label);
+    return {
+      month: label,
+      value: dailyTotals[idx],
+      height: dailyTotals[idx] > 0 ? Math.max(6, Math.round((dailyTotals[idx] / maxDayVal) * 100)) : 0
+    };
+  });
 
   const currentChartData =
     timeRange === 'Mensual' ? monthlySales : timeRange === 'Semanal' ? weeklySales : dailySales;
@@ -150,9 +200,9 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
                 ${totalSalesCOP.toLocaleString('es-CO')}{' '}
                 <span className="text-xs font-normal text-[#71717A]">COP</span>
               </div>
-              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#10B981]">
+              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#71717A]">
                 <TrendingUp className="w-3.5 h-3.5" />
-                <span>+12.5% Este mes</span>
+                <span>{validOrders.length} pedidos válidos</span>
               </div>
             </div>
 
@@ -164,9 +214,9 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
               <div className="text-2xl sm:text-3xl font-bold font-sans text-[#18181B] tracking-tight">
                 {totalOrdersCount.toLocaleString('es-CO')}
               </div>
-              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#10B981]">
+              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#71717A]">
                 <TrendingUp className="w-3.5 h-3.5" />
-                <span>+8.2% Este mes</span>
+                <span>Registros reales</span>
               </div>
             </div>
 
@@ -179,9 +229,9 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
                 ${averageOrderValueCOP.toLocaleString('es-CO')}{' '}
                 <span className="text-xs font-normal text-[#71717A]">COP</span>
               </div>
-              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#10B981]">
+              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#71717A]">
                 <TrendingUp className="w-3.5 h-3.5" />
-                <span>+3.1% Este mes</span>
+                <span>Calculado sobre ventas</span>
               </div>
             </div>
 
@@ -191,11 +241,11 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
                 Clientes Recurrentes
               </span>
               <div className="text-2xl sm:text-3xl font-bold font-sans text-[#18181B] tracking-tight">
-                68%
+                {recurringCustomersPct}%
               </div>
-              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#10B981]">
+              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#71717A]">
                 <TrendingUp className="w-3.5 h-3.5" />
-                <span>+2.4% Este mes</span>
+                <span>{recurringCustomersCount} clientes con +1 pedido</span>
               </div>
             </div>
 
@@ -205,11 +255,11 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
                 Abandono de Carrito
               </span>
               <div className="text-2xl sm:text-3xl font-bold font-sans text-[#18181B] tracking-tight">
-                23.8%
+                {abandonmentRatePct}%
               </div>
-              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#EF4444]">
+              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#71717A]">
                 <TrendingDown className="w-3.5 h-3.5" />
-                <span>-1.8% Este mes</span>
+                <span>{abandonedCarts.length} carritos pendientes</span>
               </div>
             </div>
 
@@ -219,11 +269,11 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
                 Vistas de Productos
               </span>
               <div className="text-2xl sm:text-3xl font-bold font-sans text-[#18181B] tracking-tight">
-                45.210
+                {totalProductViews.toLocaleString('es-CO')}
               </div>
-              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#10B981]">
+              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-medium text-[#71717A]">
                 <TrendingUp className="w-3.5 h-3.5" />
-                <span>+15.3% Este mes</span>
+                <span>Interacciones registradas</span>
               </div>
             </div>
           </div>
@@ -260,12 +310,12 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
             {/* Área de Gráfica */}
             <div className="pt-4">
               <div className="relative h-64 flex items-end justify-between pl-12 pr-2">
-                {/* Eje Y en Millones de Pesos (COP) */}
+                {/* Eje Y dinámico en COP */}
                 <div className="absolute inset-y-0 left-0 flex flex-col justify-between text-[10px] text-[#A1A1AA] font-mono pointer-events-none select-none">
-                  <span>$100M</span>
-                  <span>$75M</span>
-                  <span>$50M</span>
-                  <span>$25M</span>
+                  <span>{totalSalesCOP > 0 ? '100%' : '$0'}</span>
+                  <span>{totalSalesCOP > 0 ? '75%' : ''}</span>
+                  <span>{totalSalesCOP > 0 ? '50%' : ''}</span>
+                  <span>{totalSalesCOP > 0 ? '25%' : ''}</span>
                   <span>$0</span>
                 </div>
 
@@ -335,11 +385,11 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
                     <UserPlus className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-xs font-semibold text-[#18181B]">Nuevos Clientes</div>
-                    <div className="text-[10px] text-[#A1A1AA]">Esta semana</div>
+                    <div className="text-xs font-semibold text-[#18181B]">Clientes con Pedidos</div>
+                    <div className="text-[10px] text-[#A1A1AA]">Únicos registrados</div>
                   </div>
                 </div>
-                <span className="font-sans font-bold text-sm text-[#18181B]">15</span>
+                <span className="font-sans font-bold text-sm text-[#18181B]">{uniqueCustomersCount}</span>
               </div>
 
               <div className="flex items-center justify-between">
@@ -352,7 +402,7 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
                     <div className="text-[10px] text-[#A1A1AA]">Activos</div>
                   </div>
                 </div>
-                <span className="font-sans font-bold text-sm text-[#18181B]">12</span>
+                <span className="font-sans font-bold text-sm text-[#18181B]">{vipClientsCount}</span>
               </div>
 
               <div className="flex items-center justify-between">
@@ -366,7 +416,7 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
                   </div>
                 </div>
                 <span className="font-sans font-bold text-sm text-[#18181B]">
-                  {(systemUsers.length + 2815).toLocaleString('es-CO')}
+                  {totalClientsCount.toLocaleString('es-CO')}
                 </span>
               </div>
             </div>
@@ -376,56 +426,43 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
               <span className="text-xs font-semibold text-[#71717A] block">
                 Mejores Clientes (COP)
               </span>
-              <div className="space-y-2.5">
-                {[
-                  {
-                    name: 'Arq. Mariana Londoño',
-                    orders: '14 pedidos',
-                    total: '$18.450.000 COP',
-                    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80'
-                  },
-                  {
-                    name: 'Estudio Taller Tres S.A.S.',
-                    orders: '11 pedidos',
-                    total: '$14.920.000 COP',
-                    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80'
-                  },
-                  {
-                    name: 'Valentina Vélez Diseños',
-                    orders: '9 pedidos',
-                    total: '$11.680.000 COP',
-                    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80'
-                  }
-                ].map(cust => (
-                  <div key={cust.name} className="flex items-center justify-between text-xs">
-                    <div className="flex items-center gap-2.5">
-                      <img
-                        src={cust.avatar}
-                        alt={cust.name}
-                        className="w-7 h-7 rounded-full object-cover border border-black/10"
-                      />
-                      <div>
-                        <div className="font-semibold text-[#18181B] leading-tight">{cust.name}</div>
-                        <div className="text-[10px] text-[#A1A1AA]">{cust.orders}</div>
+              {topCustomers.length === 0 ? (
+                <p className="text-xs text-[#A1A1AA] py-2">
+                  Sin pedidos registrados todavía.
+                </p>
+              ) : (
+                <div className="space-y-2.5">
+                  {topCustomers.map(cust => (
+                    <div key={cust.name} className="flex items-center justify-between text-xs">
+                      <div className="flex items-center gap-2.5">
+                        <div className="w-7 h-7 rounded-full bg-[#F4F4F5] border border-black/10 flex items-center justify-center font-bold text-[11px] text-[#18181B]">
+                          {cust.name.charAt(0).toUpperCase()}
+                        </div>
+                        <div>
+                          <div className="font-semibold text-[#18181B] leading-tight">{cust.name}</div>
+                          <div className="text-[10px] text-[#A1A1AA]">{cust.count} pedido(s)</div>
+                        </div>
                       </div>
+                      <span className="font-semibold text-[#10B981] text-[11px]">
+                        ${cust.total.toLocaleString('es-CO')} COP
+                      </span>
                     </div>
-                    <span className="font-semibold text-[#10B981] text-[11px]">{cust.total}</span>
-                  </div>
-                ))}
-              </div>
+                  ))}
+                </div>
+              )}
             </div>
 
             {/* Retención de Clientes */}
             <div className="pt-2 border-t border-[#F4F4F5] space-y-2">
               <div className="flex items-center justify-between text-xs">
                 <span className="font-semibold text-[#18181B]">Retención de Clientes</span>
-                <span className="font-bold text-[#10B981]">60%</span>
+                <span className="font-bold text-[#10B981]">{recurringCustomersPct}%</span>
               </div>
               <div className="w-full bg-[#F4F4F5] h-2 rounded-full overflow-hidden">
-                <div className="bg-[#10B981] h-full rounded-full" style={{ width: '60%' }} />
+                <div className="bg-[#10B981] h-full rounded-full" style={{ width: `${recurringCustomersPct}%` }} />
               </div>
               <span className="text-[10px] text-[#A1A1AA] block">
-                +2.4% respecto al mes anterior
+                Basado en pedidos reales completados
               </span>
             </div>
           </div>
@@ -433,32 +470,30 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
           {/* Tarjeta 2: Promociones Activas */}
           <div className="bg-white border border-[#EAE7E1] rounded-2xl p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)] space-y-4">
             <h3 className="font-sans text-base font-semibold text-[#18181B] normal-case">
-              Promociones Activas
+              Cupones Activos
             </h3>
 
-            <div className="space-y-3">
-              {/* Promo 1 */}
-              <div className="flex items-center justify-between p-3 bg-[#FAF9F7] rounded-xl border border-black/5">
-                <div>
-                  <div className="text-xs font-semibold text-[#18181B]">Colección Oficial 2026</div>
-                  <div className="text-[10px] text-[#71717A]">Código: MONTEZZI10 · 234 usos</div>
-                </div>
-                <span className="text-[10px] font-bold text-[#10B981] bg-[#ECFDF5] px-2.5 py-1 rounded-full border border-[#A7F3D0]">
-                  Activa
-                </span>
+            {coupons.filter(c => c.is_active).length === 0 ? (
+              <p className="text-xs text-[#A1A1AA] py-2">
+                No hay cupones activos creados aún.
+              </p>
+            ) : (
+              <div className="space-y-3">
+                {coupons.filter(c => c.is_active).slice(0, 3).map(c => (
+                  <div key={c.id} className="flex items-center justify-between p-3 bg-[#FAF9F7] rounded-xl border border-black/5">
+                    <div>
+                      <div className="text-xs font-semibold text-[#18181B]">{c.code}</div>
+                      <div className="text-[10px] text-[#71717A]">
+                        {c.discount_type === 'percentage' ? `${c.discount_value}%` : `$${c.discount_value.toLocaleString('es-CO')} COP`} · {c.usage_count || 0} usos
+                      </div>
+                    </div>
+                    <span className="text-[10px] font-bold text-[#10B981] bg-[#ECFDF5] px-2.5 py-1 rounded-full border border-[#A7F3D0]">
+                      Activo
+                    </span>
+                  </div>
+                ))}
               </div>
-
-              {/* Promo 2 */}
-              <div className="flex items-center justify-between p-3 bg-[#FAF9F7] rounded-xl border border-black/5">
-                <div>
-                  <div className="text-xs font-semibold text-[#18181B]">Bienvenida Arquitectos B2B</div>
-                  <div className="text-[10px] text-[#71717A]">Campaña Email · 89% tasa de apertura</div>
-                </div>
-                <span className="text-[10px] font-bold text-[#0284C7] bg-[#F0F9FF] px-2.5 py-1 rounded-full border border-[#BAE6FD]">
-                  En Curso
-                </span>
-              </div>
-            </div>
+            )}
           </div>
         </div>
       </div>
