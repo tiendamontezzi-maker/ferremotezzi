@@ -320,7 +320,23 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
           setProducts(normalized);
         }
         if (ordRes.data && !ordRes.error) {
-          setOrders(ordRes.data as Order[]);
+          const statusMap: Record<string, OrderStatus> = {
+            pending: 'pendiente',
+            processing: 'aprobado',
+            shipped: 'enviado',
+            delivered: 'entregado',
+            cancelled: 'cancelado'
+          };
+          const normalizedOrders = (ordRes.data as any[]).map(o => ({
+            ...o,
+            total_amount: Number(o.total_amount ?? o.total ?? 0),
+            subtotal_amount: Number(o.subtotal_amount ?? o.subtotal ?? 0),
+            shipping_cost: Number(o.shipping_cost ?? 0),
+            discount: Number(o.discount ?? 0),
+            items: Array.isArray(o.items) ? o.items : [],
+            status: statusMap[o.status] || o.status || 'pendiente'
+          })) as Order[];
+          setOrders(normalizedOrders);
         }
         if (coupRes.data && coupRes.data.length > 0 && !coupRes.error) {
           setCoupons(coupRes.data as Coupon[]);
@@ -773,7 +789,13 @@ export const ProductProvider: React.FC<{ children: React.ReactNode }> = ({ child
 
     if (isSupabaseConfigured && supabase) {
       try {
-        await supabase.from('orders').insert([newOrder]);
+        const { subtotal_amount, total_amount, ...restOrder } = newOrder;
+        const dbRow = {
+          ...restOrder,
+          subtotal: subtotal_amount,
+          total: total_amount
+        };
+        await supabase.from('orders').insert([dbRow]);
       } catch (err) {
         console.error('Error creating order in Supabase:', err);
       }

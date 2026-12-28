@@ -122,11 +122,11 @@ export const AdminDashboard: React.FC = () => {
     badge?: number | string;
   }[] = [
     { id: 'overview', label: 'Panel Principal', icon: LayoutDashboard },
-    { id: 'orders', label: 'Pedidos', icon: ShoppingBag, badge: orders.length || 24 },
-    { id: 'inventory', label: 'Productos & Stock', icon: Package, badge: products.length || 48 },
+    { id: 'orders', label: 'Pedidos', icon: ShoppingBag, badge: orders.length > 0 ? orders.length : undefined },
+    { id: 'inventory', label: 'Productos & Stock', icon: Package, badge: products.length },
     { id: 'categories', label: 'Categorías', icon: Layers },
-    { id: 'users', label: 'Clientes', icon: Users, badge: 32 },
-    { id: 'reviews', label: 'Reseñas', icon: Star, badge: reviews.length || 14 },
+    { id: 'users', label: 'Clientes', icon: Users, badge: systemUsers.length > 0 ? systemUsers.length : undefined },
+    { id: 'reviews', label: 'Reseñas', icon: Star, badge: reviews.length > 0 ? reviews.length : undefined },
     { id: 'discounts', label: 'Descuentos', icon: Percent },
     { id: 'analytics', label: 'Analítica', icon: BarChart3 },
     { id: 'marketing', label: 'Marketing', icon: Megaphone },

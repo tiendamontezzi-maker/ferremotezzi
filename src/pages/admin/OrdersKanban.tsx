@@ -19,13 +19,30 @@ export const OrdersKanban: React.FC = () => {
   const { orders, products, updateOrderStatus } = useProducts();
   const [selectedOrder, setSelectedOrder] = useState<Order | null>(null);
 
+  const normalizeStatus = (status: string): OrderStatus => {
+    const map: Record<string, OrderStatus> = {
+      pending: 'pendiente',
+      processing: 'aprobado',
+      shipped: 'enviado',
+      delivered: 'entregado',
+      cancelled: 'cancelado'
+    };
+    return map[status] || (status as OrderStatus) || 'pendiente';
+  };
+
+  const getOrderTotal = (o: Order) => Number(o.total_amount ?? (o as any).total ?? 0);
+  const getOrderItems = (o: Order) => (Array.isArray(o.items) ? o.items : []);
+
   // Top KPI Metrics
   const totalOrders = orders.length;
-  const pendingDispatchCount = orders.filter(o => o.status === 'pendiente' || o.status === 'aprobado').length;
-  const deliveredCount = orders.filter(o => o.status === 'entregado').length;
+  const pendingDispatchCount = orders.filter(o => {
+    const st = normalizeStatus(o.status);
+    return st === 'pendiente' || st === 'aprobado';
+  }).length;
+  const deliveredCount = orders.filter(o => normalizeStatus(o.status) === 'entregado').length;
   const totalRevenue = orders
-    .filter(o => o.status !== 'cancelado')
-    .reduce((sum, o) => sum + o.total_amount, 0);
+    .filter(o => normalizeStatus(o.status) !== 'cancelado')
+    .reduce((sum, o) => sum + getOrderTotal(o), 0);
 
   // Helper to resolve product image from catalog by product_id, code, or name
   const resolveItemImage = (item: Order['items'][number]) => {
@@ -76,9 +93,9 @@ export const OrdersKanban: React.FC = () => {
           <div className="text-3xl font-bold text-[#18181B] tracking-tight my-1">
             {totalOrders}
           </div>
-          <div className="flex items-center gap-1 text-[11px] font-medium text-[#10B981]">
+          <div className="flex items-center gap-1 text-[11px] font-medium text-[#71717A]">
             <TrendingUp className="w-3 h-3" />
-            <span>+8.2% Este mes</span>
+            <span>Registros reales</span>
           </div>
         </div>
 
@@ -164,7 +181,7 @@ export const OrdersKanban: React.FC = () => {
       {/* ============================================================ */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
         {COLUMNS.map(col => {
-          const colOrders = orders.filter(o => o.status === col.status);
+          const colOrders = orders.filter(o => normalizeStatus(o.status) === col.status);
           const Icon = col.icon;
 
           return (
@@ -257,17 +274,17 @@ export const OrdersKanban: React.FC = () => {
 
                       <div className="pt-2 border-t border-[#F4F4F5] flex items-center justify-between">
                         <span className="text-[11px] text-[#71717A]">
-                          {order.items.reduce((sum, i) => sum + i.quantity, 0)} unids
+                          {getOrderItems(order).reduce((sum, i) => sum + (i.quantity || 0), 0)} unids
                         </span>
                         <span className="font-sans text-xs font-bold text-[#18181B]">
-                          ${order.total_amount.toLocaleString('es-CO')} COP
+                          ${getOrderTotal(order).toLocaleString('es-CO')} COP
                         </span>
                       </div>
 
                       {/* Status Selector */}
                       <div className="pt-1">
                         <select
-                          value={order.status}
+                          value={normalizeStatus(order.status)}
                           onChange={(e) => updateOrderStatus(order.id, e.target.value as OrderStatus)}
                           className="w-full bg-[#F4F4F5] hover:bg-[#EAEAEA] border border-transparent focus:border-black/20 focus:bg-white rounded-xl px-2.5 py-1.5 text-[11px] font-semibold text-[#18181B] focus:outline-none cursor-pointer transition-all"
                         >
@@ -334,7 +351,7 @@ export const OrdersKanban: React.FC = () => {
                 Productos en el Pedido
               </h4>
               <div className="divide-y divide-[#F4F4F5] border border-[#EAE7E1] rounded-2xl overflow-hidden bg-white">
-                {selectedOrder.items.map((item, idx) => (
+                {getOrderItems(selectedOrder).map((item, idx) => (
                   <div key={idx} className="p-3.5 flex items-center justify-between text-xs gap-3">
                     <div className="flex items-center gap-3 min-w-0">
                       <img
@@ -357,10 +374,10 @@ export const OrdersKanban: React.FC = () => {
                     </div>
                     <div className="text-right font-sans shrink-0">
                       <div className="text-[#71717A] text-[11px]">
-                        {item.quantity} × ${item.price.toLocaleString('es-CO')}
+                        {item.quantity || 1} × ${(item.price || 0).toLocaleString('es-CO')}
                       </div>
                       <div className="text-[#18181B] font-bold">
-                        ${(item.quantity * item.price).toLocaleString('es-CO')} COP
+                        ${((item.quantity || 1) * (item.price || 0)).toLocaleString('es-CO')} COP
                       </div>
                     </div>
                   </div>
@@ -373,14 +390,14 @@ export const OrdersKanban: React.FC = () => {
               <div>
                 <span className="text-xs text-[#71717A] block">Total del Pedido</span>
                 <span className="text-2xl font-sans font-bold text-[#18181B]">
-                  ${selectedOrder.total_amount.toLocaleString('es-CO')} COP
+                  ${getOrderTotal(selectedOrder).toLocaleString('es-CO')} COP
                 </span>
               </div>
 
               <div className="flex items-center gap-2">
                 <span className="text-xs font-medium text-[#71717A]">Estado:</span>
                 <select
-                  value={selectedOrder.status}
+                  value={normalizeStatus(selectedOrder.status)}
                   onChange={(e) => {
                     const nextStatus = e.target.value as OrderStatus;
                     updateOrderStatus(selectedOrder.id, nextStatus);
