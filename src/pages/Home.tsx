@@ -1,6 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, ArrowRight, ArrowLeft, Volume2, VolumeX } from 'lucide-react';
+import { ChevronRight, ArrowRight, ArrowLeft, Volume2, VolumeX, Sparkles, ShieldCheck, Zap } from 'lucide-react';
 import { ProductCard } from '../components/catalog/ProductCard';
 import { useProducts } from '../context/ProductContext';
 
@@ -43,85 +43,116 @@ export const Home: React.FC = () => {
 
   return (
     <div className="bg-white text-obsidian space-y-20 sm:space-y-28">
-      {/* 0. VIDEO HEADER (10 segundos exactos · Enfoque en Cocina Inteligente Motorizada) */}
-      <section className="bg-[#121316] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 py-10 sm:py-14 lg:py-16 grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-12">
-          {/* Left Column: Editorial Copy & CTAs */}
-          <div className="lg:col-span-5 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/20">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#C89D54] animate-pulse" />
-              <span className="text-[10px] uppercase tracking-[0.22em] text-white/95 font-mono font-semibold">
-                Cocina Inteligente · Colección 2026
-              </span>
-            </div>
+      {/* 0. VIDEO HEADER GLASSFORMISTA (10 segundos exactos · Enfoque en Cocina Inteligente Motorizada) */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#FBF9F5] via-[#FFFFFF] to-[#F2ECE2] border-b border-black/[0.06]">
+        {/* Ambient Glassmorphism Refraction Orbs */}
+        <div className="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-[#C89D54]/15 blur-3xl pointer-events-none" />
+        <div className="absolute -bottom-24 right-10 w-[28rem] h-[28rem] rounded-full bg-[#5A3927]/10 blur-3xl pointer-events-none" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[36rem] h-[36rem] rounded-full bg-white/60 blur-3xl pointer-events-none" />
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-sans font-bold text-white uppercase tracking-[0.12em] leading-[1.15]">
-              Detalles que definen lujo
-            </h1>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 py-10 sm:py-14 lg:py-16 grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-12">
+          {/* Left Column: Luxury Glassmorphic Card */}
+          <div className="lg:col-span-5">
+            <div className="bg-white/65 backdrop-blur-2xl border border-white/90 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.08)] rounded-3xl p-6 sm:p-8 lg:p-9 space-y-6">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/85 backdrop-blur-md border border-[#C89D54]/30 shadow-2xs">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#B68A48] animate-pulse" />
+                <span className="text-[10px] uppercase tracking-[0.22em] text-[#5A3927] font-mono font-semibold">
+                  Cocina Inteligente · Colección 2026
+                </span>
+              </div>
 
-            <p className="text-xs sm:text-sm text-white/75 font-sans max-w-md leading-relaxed">
-              Descubre la funcionalidad de nuestros sistemas elevables motorizados, loceros eléctricos y organizadores de alta gama diseñados para transformar cocinas contemporáneas y clósets de autor.
-            </p>
+              <h1 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-sans font-bold text-obsidian uppercase tracking-[0.1em] leading-[1.14]">
+                Detalles que definen lujo
+              </h1>
 
-            <div className="flex flex-wrap items-center gap-3 pt-1">
-              <Link
-                to="/catalogo"
-                className="inline-flex items-center gap-2 text-xs font-sans font-bold uppercase tracking-[0.2em] text-black bg-white hover:bg-[#F3EEE5] px-6 py-3.5 rounded-xs transition-all shadow-lg group"
-              >
-                <span>Explorar Catálogo</span>
-                <ChevronRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-              </Link>
-              <Link
-                to="/distribucion"
-                className="inline-flex items-center gap-2 text-xs font-sans font-semibold uppercase tracking-[0.18em] text-white border border-white/35 hover:bg-white/10 px-5 py-3.5 rounded-xs transition-all"
-              >
-                <span>Aliados & Arquitectos</span>
-              </Link>
+              <p className="text-xs sm:text-sm text-obsidian/75 font-sans leading-relaxed">
+                Descubre la funcionalidad de nuestros sistemas elevables motorizados, loceros eléctricos y organizadores de alta gama diseñados para transformar cocinas contemporáneas y clósets de autor.
+              </p>
+
+              {/* Glassmorphic Feature Pills */}
+              <div className="grid grid-cols-3 gap-2.5 pt-1">
+                <div className="bg-white/75 backdrop-blur-md border border-black/[0.06] rounded-2xl p-2.5 text-center space-y-1 shadow-2xs">
+                  <Zap className="w-3.5 h-3.5 text-[#B68A48] mx-auto" />
+                  <span className="block text-[10px] font-semibold text-obsidian leading-tight">
+                    Elevación Eléctrica
+                  </span>
+                </div>
+                <div className="bg-white/75 backdrop-blur-md border border-black/[0.06] rounded-2xl p-2.5 text-center space-y-1 shadow-2xs">
+                  <Sparkles className="w-3.5 h-3.5 text-[#B68A48] mx-auto" />
+                  <span className="block text-[10px] font-semibold text-obsidian leading-tight">
+                    Luz LED Integrada
+                  </span>
+                </div>
+                <div className="bg-white/75 backdrop-blur-md border border-black/[0.06] rounded-2xl p-2.5 text-center space-y-1 shadow-2xs">
+                  <ShieldCheck className="w-3.5 h-3.5 text-[#B68A48] mx-auto" />
+                  <span className="block text-[10px] font-semibold text-obsidian leading-tight">
+                    Garantía 2 Meses
+                  </span>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-3 pt-1">
+                <Link
+                  to="/catalogo"
+                  className="inline-flex items-center gap-2 text-xs font-sans font-bold uppercase tracking-[0.2em] text-white bg-black hover:bg-black/85 px-6 py-3.5 rounded-full transition-all shadow-md group"
+                >
+                  <span>Explorar Catálogo</span>
+                  <ChevronRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </Link>
+                <Link
+                  to="/distribucion"
+                  className="inline-flex items-center gap-2 text-xs font-sans font-semibold uppercase tracking-[0.16em] text-obsidian bg-white/80 hover:bg-white border border-black/15 px-5 py-3.5 rounded-full backdrop-blur-md transition-all shadow-2xs"
+                >
+                  <span>Aliados & Arquitectos</span>
+                </Link>
+              </div>
             </div>
           </div>
 
-          {/* Right Column: Tall Architectural Video Frame Focused on Smart Kitchen Hardware */}
+          {/* Right Column: Glassmorphic Double-Bezel Video Frame Focused on Smart Kitchen */}
           <div className="lg:col-span-7">
-            <div className="relative w-full h-[430px] sm:h-[520px] lg:h-[580px] rounded-2xl overflow-hidden border border-white/15 shadow-2xl bg-black">
-              <video
-                ref={heroVideoRef}
-                src="/videos/hero-montezzi.mp4"
-                autoPlay
-                muted={isVideoMuted}
-                loop
-                playsInline
-                preload="auto"
-                onTimeUpdate={(e) => {
-                  if (e.currentTarget.currentTime >= 10) {
-                    e.currentTarget.currentTime = 0;
-                  }
-                }}
-                className="w-full h-full object-cover object-[90%_42%] scale-[1.22] origin-right"
-              />
+            <div className="p-2.5 sm:p-3.5 rounded-[28px] bg-white/60 backdrop-blur-2xl border border-white/95 shadow-[0_24px_60px_-14px_rgba(0,0,0,0.14)]">
+              <div className="relative w-full h-[430px] sm:h-[520px] lg:h-[570px] rounded-[20px] overflow-hidden bg-[#18181B]">
+                <video
+                  ref={heroVideoRef}
+                  src="/videos/hero-montezzi.mp4"
+                  autoPlay
+                  muted={isVideoMuted}
+                  loop
+                  playsInline
+                  preload="auto"
+                  onTimeUpdate={(e) => {
+                    if (e.currentTarget.currentTime >= 10) {
+                      e.currentTarget.currentTime = 0;
+                    }
+                  }}
+                  className="w-full h-full object-cover object-[90%_42%] scale-[1.22] origin-right"
+                />
 
-              {/* Subtle bottom gradient for badge legibility */}
-              <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/70 to-transparent pointer-events-none" />
+                {/* Subtle bottom gradient for glass pill legibility */}
+                <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/55 to-transparent pointer-events-none" />
 
-              <div className="absolute bottom-4 left-4 z-10 px-3 py-1.5 rounded-full bg-black/55 backdrop-blur-md border border-white/15 text-[10px] font-mono uppercase tracking-wider text-white/90">
-                Sistemas Elevables & Organización Motorizada
+                <div className="absolute bottom-4 left-4 z-10 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-xl border border-white/35 text-[10px] font-mono uppercase tracking-wider text-white shadow-sm">
+                  Sistemas Elevables & Organización Motorizada
+                </div>
+
+                {/* Glassmorphic Sound Toggle Button */}
+                <button
+                  type="button"
+                  onClick={() => {
+                    const nextMuted = !isVideoMuted;
+                    setIsVideoMuted(nextMuted);
+                    if (heroVideoRef.current) {
+                      heroVideoRef.current.muted = nextMuted;
+                    }
+                  }}
+                  aria-label={isVideoMuted ? 'Activar sonido del video' : 'Silenciar video'}
+                  title={isVideoMuted ? 'Activar sonido' : 'Silenciar'}
+                  className="absolute bottom-4 right-4 z-20 w-10 h-10 rounded-full bg-white/20 hover:bg-white/35 text-white border border-white/35 backdrop-blur-xl flex items-center justify-center transition-all cursor-pointer shadow-sm"
+                >
+                  {isVideoMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+                </button>
               </div>
-
-              {/* Subtle Sound Toggle Button */}
-              <button
-                type="button"
-                onClick={() => {
-                  const nextMuted = !isVideoMuted;
-                  setIsVideoMuted(nextMuted);
-                  if (heroVideoRef.current) {
-                    heroVideoRef.current.muted = nextMuted;
-                  }
-                }}
-                aria-label={isVideoMuted ? 'Activar sonido del video' : 'Silenciar video'}
-                title={isVideoMuted ? 'Activar sonido' : 'Silenciar'}
-                className="absolute bottom-4 right-4 z-20 w-9 h-9 rounded-full bg-black/55 hover:bg-black/80 text-white border border-white/25 backdrop-blur-md flex items-center justify-center transition-all cursor-pointer"
-              >
-                {isVideoMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-              </button>
             </div>
           </div>
         </div>
