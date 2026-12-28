@@ -1,48 +1,14 @@
 import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, ChevronLeft, ArrowRight, ArrowLeft, Volume2, VolumeX } from 'lucide-react';
+import { ChevronRight, ArrowRight, ArrowLeft, Volume2, VolumeX } from 'lucide-react';
 import { ProductCard } from '../components/catalog/ProductCard';
 import { useProducts } from '../context/ProductContext';
 
 export const Home: React.FC = () => {
   const { products } = useProducts();
-  const [currentHeroSlide, setCurrentHeroSlide] = useState(0);
   const [testimonialPage, setTestimonialPage] = useState(0);
   const [isVideoMuted, setIsVideoMuted] = useState(true);
   const heroVideoRef = useRef<HTMLVideoElement | null>(null);
-
-  // 3 Flagship Hero Items for the interactive hero slider (like in the reference image)
-  const heroSlides = [
-    {
-      code: 'KDJ-103',
-      titleLine1: 'Cajón con Clave',
-      titleLine2: '& Watch Winder',
-      watermarkText: 'WINDER',
-      subtitle: 'Seguridad biométrica de 2 niveles con rotores de cuerda para alta relojería mecánica.',
-      image: '/images/products/kdj-103.jpg',
-      link: '/producto/KDJ-103'
-    },
-    {
-      code: 'KDJ-92',
-      titleLine1: 'Bandeja Joyero',
-      titleLine2: 'Terciopelo & Cuero',
-      watermarkText: 'JOYERO',
-      subtitle: 'Organización milimétrica para vestidores de lujo con correderas de extracción total sincronizada.',
-      image: '/images/products/kdj-92.jpg',
-      link: '/producto/KDJ-92'
-    },
-    {
-      code: 'KDJ-90',
-      titleLine1: 'Canasta Elevable',
-      titleLine2: 'Eléctrica de Vidrio',
-      watermarkText: 'COCINA',
-      subtitle: 'Mecanismo motorizado inteligente con paneles de vidrio templado y accionamiento suave.',
-      image: '/images/products/kdj-90.jpg',
-      link: '/producto/KDJ-90'
-    }
-  ];
-
-  const currentSlide = heroSlides[currentHeroSlide];
 
   // Exactly 12 items for the 3x4 grid seen in the user reference image
   const recentProducts = products.slice(0, 12);
@@ -78,7 +44,7 @@ export const Home: React.FC = () => {
   return (
     <div className="bg-white text-obsidian space-y-20 sm:space-y-28">
       {/* 0. VIDEO HEADER (10 segundos exactos · Colección Arquitectónica Montezzi) */}
-      <section className="relative w-full h-[58vh] min-h-[420px] max-h-[680px] overflow-hidden bg-[#121316]">
+      <section className="relative w-full h-[68vh] min-h-[460px] max-h-[760px] overflow-hidden bg-[#121316]">
         <video
           ref={heroVideoRef}
           src="/videos/hero-montezzi.mp4"
@@ -108,9 +74,9 @@ export const Home: React.FC = () => {
               </span>
             </div>
 
-            <h2 className="text-2xl sm:text-4xl lg:text-5xl font-sans font-bold text-white uppercase tracking-[0.12em] leading-tight">
+            <h1 className="text-2xl sm:text-4xl lg:text-5xl font-sans font-bold text-white uppercase tracking-[0.12em] leading-tight">
               Detalles que definen lujo
-            </h2>
+            </h1>
 
             <p className="text-xs sm:text-sm text-white/80 font-sans max-w-lg leading-relaxed">
               Herrajes arquitectónicos y sistemas de organización interior de alta gama para cocinas contemporáneas y clósets de autor.
@@ -150,135 +116,6 @@ export const Home: React.FC = () => {
         >
           {isVideoMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
         </button>
-      </section>
-
-      {/* 1. HERO SECTION (Fiel a la foto de referencia: fondo blanco, título a la izquierda, producto gigante con texto watermark outline, paginador 01/03) */}
-      <section className="relative min-h-[75vh] flex items-center justify-center overflow-hidden px-4 sm:px-8 lg:px-16 pt-4 pb-16">
-        <div className="max-w-7xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 items-center gap-8 relative">
-          
-          {/* Left Column: Headline and Link */}
-          <div className="lg:col-span-5 space-y-6 z-10">
-            {/* Architectural Wood Synergy Pill */}
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full wood-pill shadow-2xs">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#8B5A2B]" />
-              <span className="text-[10px] uppercase tracking-[0.2em] text-[#5A3927] font-mono font-medium">
-                Ebanistería Fina · Nogal & Roble
-              </span>
-            </div>
-
-            <div className="space-y-1">
-              <h1 className="text-3xl sm:text-5xl lg:text-6xl font-sans font-bold text-obsidian tracking-wider leading-[1.12] uppercase">
-                {currentSlide.titleLine1} <br />
-                <span className="text-obsidian font-bold font-sans">
-                  {currentSlide.titleLine2}
-                </span>
-              </h1>
-            </div>
-
-            <p className="text-xs sm:text-sm text-obsidian/70 font-sans max-w-sm leading-relaxed">
-              {currentSlide.subtitle}
-            </p>
-
-            <div>
-              <Link
-                to={currentSlide.link}
-                className="inline-flex items-center gap-2.5 text-xs font-sans font-bold uppercase tracking-[0.2em] text-white bg-black hover:bg-black/85 px-6 py-3.5 rounded-xs transition-all shadow-md group"
-              >
-                <span>Ver esta referencia</span>
-                <ChevronRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-              </Link>
-            </div>
-          </div>
-
-          {/* Center/Right: Giant Product Image + Outline Watermark Behind It */}
-          <div className="lg:col-span-7 relative flex items-center justify-center min-h-[380px] sm:min-h-[460px]">
-            {/* Giant Faint Outline Watermark (Exact like 'CON BOX' in the screenshot) */}
-            <div
-              className="absolute inset-0 flex items-center justify-center select-none pointer-events-none z-0"
-              aria-hidden="true"
-            >
-              <span
-                className="text-7xl sm:text-9xl lg:text-[13rem] font-sans font-black tracking-widest text-transparent opacity-30"
-                style={{
-                  WebkitTextStroke: '1.5px #E8E2D5',
-                  letterSpacing: '0.08em'
-                }}
-              >
-                {currentSlide.watermarkText}
-              </span>
-            </div>
-
-            {/* Ambient Refraction Glow behind Product */}
-            <div className="absolute w-80 h-80 rounded-full bg-gradient-to-tr from-black/[0.03] to-montezzigold/[0.06] blur-3xl pointer-events-none" />
-
-            {/* Hero Isolated Product Photo with 2nd Image Hover Effect */}
-            <div className="group/hero relative z-10 w-full max-w-md sm:max-w-lg aspect-square flex items-center justify-center p-6">
-              {(() => {
-                const heroProduct = products.find((p) => p.code === currentSlide.code);
-                const primary = heroProduct?.image_url || currentSlide.image;
-                const gallery = Array.isArray(heroProduct?.gallery_urls)
-                  ? heroProduct!.gallery_urls.filter(Boolean)
-                  : [];
-                const secondary =
-                  gallery.length >= 2
-                    ? gallery[1] && gallery[1] !== primary
-                      ? gallery[1]
-                      : gallery.find((u) => u !== primary) || null
-                    : null;
-
-                return (
-                  <>
-                    <img
-                      src={primary}
-                      alt={currentSlide.titleLine1}
-                      width={480}
-                      height={480}
-                      fetchPriority="high"
-                      decoding="sync"
-                      className={`w-full h-full object-contain transition-all duration-500 ${
-                        secondary ? 'group-hover/hero:opacity-0 group-hover/hero:scale-95' : 'hover:scale-105'
-                      }`}
-                    />
-                    {secondary && (
-                      <img
-                        src={secondary}
-                        alt={`${currentSlide.titleLine1} - Vista 2`}
-                        width={480}
-                        height={480}
-                        loading="lazy"
-                        decoding="async"
-                        className="absolute inset-0 w-full h-full p-6 object-contain opacity-0 scale-95 group-hover/hero:opacity-100 group-hover/hero:scale-105 transition-all duration-500 pointer-events-none"
-                      />
-                    )}
-                  </>
-                );
-              })()}
-            </div>
-
-            {/* Slider Controls with Reinforced Glassmorphism Pill */}
-            <div className="absolute bottom-2 right-4 sm:right-8 flex items-center gap-3 text-xs font-mono z-20 glass-pill px-4 py-2 rounded-full shadow-md border border-white/80">
-              <span className="text-obsidian/70 tracking-wider font-semibold">
-                0{currentHeroSlide + 1} <span className="text-obsidian/30">/</span> 0{heroSlides.length}
-              </span>
-              <div className="flex items-center gap-1">
-                <button
-                  onClick={() => setCurrentHeroSlide(prev => (prev === 0 ? heroSlides.length - 1 : prev - 1))}
-                  className="p-1.5 hover:bg-black hover:text-white text-obsidian rounded-full transition-all"
-                  aria-label="Slide anterior"
-                >
-                  <ChevronLeft className="w-3.5 h-3.5" />
-                </button>
-                <button
-                  onClick={() => setCurrentHeroSlide(prev => (prev === heroSlides.length - 1 ? 0 : prev + 1))}
-                  className="p-1.5 hover:bg-black hover:text-white text-obsidian rounded-full transition-all"
-                  aria-label="Slide siguiente"
-                >
-                  <ChevronRight className="w-3.5 h-3.5" />
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
       </section>
 
       {/* 2. RECENT PRODUCTS (Fiel a la foto: título centrado "Recent Products", retícula 4 columnas con fondos cuadrados suaves y estrellas doradas) */}
